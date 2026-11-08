@@ -29,9 +29,15 @@ Done 100000 runs in 66 second(s)
 | C0 | 2 | 150,000 | 67 秒 | 131 / 799 | `20261108-123932-1362655f` |
 | C0 | 3 | 150,000 | 72 秒 | 131 / 805 | `20261108-123932-17139bd2` |
 | C1 | 4 | 100,000 | 46 秒 | 131 / 804 | `20261108-124832-83d17290` |
+| C1 | 5 | 250,000 | 107 秒 | 131 / 805 | `20261108-140709-041b8b34` |
+| C1 | 6 | 250,000 | 103 秒 | 131 / 802 | `20261108-140709-32d60025` |
 
-上表目录位于工作区 `.tools\paxos-fuzz` 下。四轮运行均成功退出，失败输入目录为空。C0 的旧快照在重新开始提议后触发 ASan 释放后读取。C1 的拥有式快照通过 GCC 及 ASan/UBSan 回归，固定场景仍为 6 个、75 步、642 行一致。
+上表目录位于工作区 `.tools\paxos-fuzz` 下。六轮运行均成功退出，失败输入目录为空。C0 的旧快照在重新开始提议后触发 ASan 释放后读取。C1 的拥有式快照通过 GCC 及 ASan/UBSan 回归，固定场景为 6 个、75 步、642 行一致。
 
-C0 语料与 Go 对照得到 534 个输入、10,942 步、266,611 行一致。将 C0 和 C1 留存语料与原始种子去重后，C1 的 ASan/UBSan 回放得到 693 个输入、14,400 步、354,558 行一致。累计 500,000 次 fuzz 输入执行属于 C 端随机验证，逐步差分的范围以回放计数为准。
+C0 语料与 Go 对照得到 534 个输入、10,942 步、266,611 行一致。前四轮保留语料去重后，C1 的 ASan/UBSan 回放得到 693 个输入、14,400 步、354,558 行一致。加入第 5、6 轮保留的文件后，再做 C1 的 ASan/UBSan 回放，得到 1,027 个输入、21,248 步、520,392 行一致。累计 1,000,000 次 libFuzzer 执行发生在 C 端，其中 600,000 次使用 C1。
 
-证据包位于工作区 `.tools\paxos-fuzz\part-a-evidence-20261108\part-a-evidence.zip`。包中包含 `inputs/`、`manifest.csv`、`logs/` 和 `audit/`。ZIP 的 SHA-256 为 `4003187d99e829bc4429bd19145d78334ba081bde6573c820938c3366b2bc3b6`。从仓库根目录用 `c/tests/compare.ps1 -CorpusPath` 指向解压后的 `inputs` 目录可重放。
+随机差分轮次使用种子 `6863` 生成 4,096 份按字节去重的输入，跳过 126 个重复候选。全部输入分别在 Go 和 GCC 构建的 C1 执行，96,287 步、3,227,676 行一致。比较耗时 125.69 秒。完整日志和生成参数在工作区 `.tools\paxos-diff\random-4096-d65dc9c6`。
+
+首批证据包位于工作区 `.tools\paxos-fuzz\part-a-evidence-20261108\part-a-evidence.zip`。包中包含 `inputs/`、`manifest.csv`、`logs/` 和 `audit/`。ZIP 的 SHA-256 为 `4003187d99e829bc4429bd19145d78334ba081bde6573c820938c3366b2bc3b6`。
+
+扩展证据包位于 `.tools\paxos-fuzz\part-a-expanded-retained-20261108\expanded-tests-evidence.zip`，SHA-256 为 `2c31b4bc15e614099626bf80cac4b671f2ddba775a5cac5419f1161c65588205`。解压后，用 `c/tests/compare.ps1 -CorpusPath` 指向 `retained/inputs` 或 `random/inputs` 可复跑相应的逐步对照。

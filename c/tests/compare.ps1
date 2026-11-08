@@ -2,7 +2,8 @@ param(
     [string]$Go,
     [string]$CC = 'gcc',
     [string[]]$CFlags = @(),
-    [string[]]$CorpusPath
+    [string[]]$CorpusPath,
+    [string]$ScratchDirectory = $PSScriptRoot
 )
 
 $ErrorActionPreference = 'Stop'
@@ -108,15 +109,18 @@ if (!$Go) {
 }
 
 $runId = [guid]::NewGuid().ToString('N')
-$overlayFile = Join-Path $PSScriptRoot ".trace-$runId.json"
-$cExe = Join-Path $PSScriptRoot ".trace-$runId.exe"
-$snapshotExe = Join-Path $PSScriptRoot ".snapshot-$runId.exe"
+$scratch = Get-Item -LiteralPath $ScratchDirectory
+if (!$scratch.PSIsContainer) { throw 'ScratchDirectory must be a directory.' }
+$ScratchDirectory = $scratch.FullName
+$overlayFile = Join-Path $ScratchDirectory ".trace-$runId.json"
+$cExe = Join-Path $ScratchDirectory ".trace-$runId.exe"
+$snapshotExe = Join-Path $ScratchDirectory ".snapshot-$runId.exe"
 $oracleTarget = Join-Path $baseDir 'pkg\paxos\translation_trace_test.go'
 $oracleSource = Join-Path $PSScriptRoot 'go_oracle_test.go'
 $fixture = Join-Path $PSScriptRoot 'scenarios.txt'
-$batchFile = Join-Path $PSScriptRoot ".trace-$runId-inputs.txt"
-$goTrace = Join-Path $PSScriptRoot ".trace-$runId-go.txt"
-$cTrace = Join-Path $PSScriptRoot ".trace-$runId-c.txt"
+$batchFile = Join-Path $ScratchDirectory ".trace-$runId-inputs.txt"
+$goTrace = Join-Path $ScratchDirectory ".trace-$runId-go.txt"
+$cTrace = Join-Path $ScratchDirectory ".trace-$runId-c.txt"
 $oldFixture = $env:PAXOS_TRACE_FIXTURE
 $oldCorpusTrace = $env:PAXOS_CORPUS_TRACE
 $oldCache = $env:GOCACHE
