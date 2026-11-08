@@ -1,6 +1,7 @@
 param(
     [string]$Go,
-    [string]$CC = 'gcc'
+    [string]$CC = 'gcc',
+    [string[]]$CFlags = @()
 )
 
 $ErrorActionPreference = 'Stop'
@@ -44,7 +45,7 @@ try {
     $expected = @($goOutput | Where-Object { $_.StartsWith('PAXOS_TRACE ') })
     if ($expected.Count -eq 0) { throw 'Go produced an empty trace.' }
 
-    & $CC -std=c11 -Wall -Wextra -Werror -pedantic -I $sourceDir `
+    & $CC -std=c11 -Wall -Wextra -Werror -pedantic @CFlags -I $sourceDir `
         (Join-Path $sourceDir 'paxos.c') (Join-Path $sourceDir 'hash.c') `
         (Join-Path $PSScriptRoot 'trace.c') -o $cExe
     if ($LASTEXITCODE -ne 0) { throw "C compilation failed with exit code $LASTEXITCODE." }
