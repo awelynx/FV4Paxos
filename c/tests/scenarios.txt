@@ -1,0 +1,76 @@
+# init <case> <s1 initial> [s2 initial] [s3 initial] [s4 initial]; - is nil
+# timer <step> <target node> <chosen successor>
+# deliver/duplicate <step> <emitting step> <message index> <chosen successor>
+# command <step> <target node> <value>
+init bfs1 v1 - -
+timer 0 0 0
+deliver 1 0 0 0
+deliver 2 1 0 0
+deliver 3 0 2 0
+deliver 4 3 0 0
+deliver 5 4 1 0
+deliver 6 5 0 0
+deliver 7 4 2 0
+deliver 8 7 0 0
+deliver 9 8 1 0
+
+# Extend the same path to retry timers on nodes that learned a decision.
+deliver 10 8 0 0
+timer 11 0 0
+timer 12 1 0
+command 13 1 v2
+command 14 1 -
+
+# Two proposers compete. Duplicate and stale responses, and choose to wait
+# after a majority, then advance on the last response even though it rejects.
+init retries v1 v2 -
+timer 0 0 0
+deliver 1 0 0 0
+deliver 2 0 1 0
+duplicate 3 1 0 0
+deliver 4 1 0 0
+timer 5 0 0
+deliver 6 2 0 0
+timer 7 1 0
+deliver 8 5 0 0
+deliver 9 7 0 0
+deliver 10 9 0 0
+deliver 11 5 1 0
+deliver 12 11 0 0
+deliver 13 8 0 1
+deliver 14 7 2 0
+deliver 15 5 2 0
+deliver 16 15 0 0
+
+# A one-node majority is one. Both transitions have a single successor.
+init single v1
+timer 0 0 0
+deliver 1 0 0 0
+deliver 2 1 0 0
+deliver 3 2 0 0
+deliver 4 3 0 0
+deliver 5 4 0 0
+
+# A four-node majority is three. A second positive response cannot advance.
+init even v1 - - -
+timer 0 0 0
+deliver 1 0 0 0
+deliver 2 1 0 0
+deliver 3 0 1 0
+deliver 4 3 0 0
+deliver 5 0 2 0
+deliver 6 5 0 0
+
+# s2 starts with v2 but adopts v1 from its earlier AcceptRequest.
+init adopt v1 v2 -
+timer 0 0 0
+deliver 1 0 1 0
+deliver 2 1 0 0
+deliver 3 0 2 0
+deliver 4 3 0 0
+deliver 5 4 1 0
+timer 6 1 0
+deliver 7 6 1 0
+deliver 8 7 0 0
+deliver 9 6 2 0
+deliver 10 9 0 0
