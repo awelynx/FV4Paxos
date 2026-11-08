@@ -124,6 +124,8 @@
 
 C 端复现了支持值域的消息 hash 和节点 hash 的字段及格式。计时器存在时，节点 hash 含当前进程的指针地址。差分回放比较计时器是否存在，节点的其余可观察字段逐项比较。
 
+C1 的 `paxos_server_attribute(server, &snapshot)` 返回持有独立应答数组的快照，供调用方跨步骤读取。调用方保留成员地址和提议值字节的存储，最后用 `paxos_server_attribute_free()` 释放快照自己的数组。
+
 `PaxosSuccessors.is_nil` 区分禁用计时器时的 nil 后继列表和忽略未知消息时的非 nil 空列表。
 
 从仓库根目录运行下面的 PowerShell 命令。它用同一份操作记录执行 Go 原版和 C 版，逐步比较所有候选后继及它们的出站消息，并报告第一处差异。

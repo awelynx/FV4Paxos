@@ -1,10 +1,99 @@
 param(
     [string]$Go,
     [string]$CC = 'gcc',
-    [string[]]$CFlags = @()
+    [string[]]$CFlags = @(),
+    [string[]]$CorpusPath
 )
 
 $ErrorActionPreference = 'Stop'
+
+function Write-CorpusBatch($Files, [string]$Destination) {
+    $writer = [IO.File]::CreateText($Destination)
+    $steps = 0
+    try {
+        # The fuzzer consumes at most 64 two-byte instructions per input.
+        $buffer = [byte[]]::new(128)
+        foreach ($file in $Files) {
+            $inputStream = [IO.File]::OpenRead($file.FullName)
+            try {
+                $size = 0
+                while ($size -lt $buffer.Length) {
+                    $read = $inputStream.Read($buffer, $size, $buffer.Length - $size)
+                    if ($read -eq 0) { break }
+                    $size += $read
+                }
+            } finally {
+                $inputStream.Dispose()
+            }
+            $steps += ($size - $size % 2) / 2
+            if ($size -eq 0) {
+                $writer.WriteLine()
+            } else {
+                $writer.WriteLine([BitConverter]::ToString($buffer, 0, $size).Replace('-', ''))
+            }
+        }
+    } finally {
+        $writer.Dispose()
+    }
+    return $steps
+}
+
+function Compare-CorpusTraces([string]$GoTrace, [string]$CTrace, $Files) {
+    $expected = [IO.File]::OpenText($GoTrace)
+    try {
+        $actual = [IO.File]::OpenText($CTrace)
+        try {
+            $line = 0
+            $steps = 0
+            $cases = 0
+            $inputIndex = -1
+            $step = 'initial'
+            $eventCounts = [int[]]::new(6)
+            $branchCounts = [int[]]::new(2)
+            while ($true) {
+                $goLine = $expected.ReadLine()
+                $cLine = $actual.ReadLine()
+                if ($null -eq $goLine -and $null -eq $cLine) { break }
+                ++$line
+                if ($goLine -cmatch '^PAXOS_TRACE CASE (\d+) ') {
+                    $inputIndex = [int]$Matches[1]
+                    $step = 'initial'
+                    ++$cases
+                }
+                if ($goLine -cmatch '^PAXOS_TRACE STEP (\d+) opcode=\d+ selector=\d+ kind=([0-5]) ') {
+                    $step = $Matches[1]
+                    ++$steps
+                    ++$eventCounts[[int]$Matches[2]]
+                }
+                if ($goLine -cmatch '^PAXOS_TRACE SUCCESSORS 2/false chosen=([01])$') {
+                    ++$branchCounts[[int]$Matches[1]]
+                }
+                if (![string]::Equals($goLine, $cLine, [StringComparison]::Ordinal)) {
+                    $inputFile = if ($inputIndex -ge 0 -and $inputIndex -lt $Files.Count) {
+                        $Files[$inputIndex].FullName
+                    } else { '(unknown input)' }
+                    if ($null -eq $goLine) { $goLine = '(end of trace)' }
+                    if ($null -eq $cLine) { $cLine = '(end of trace)' }
+                    throw "Trace differs for `"$inputFile`" at step $step, line $line.`nGo: $goLine`n C: $cLine"
+                }
+            }
+            if ($cases -ne $Files.Count) {
+                throw "Expected $($Files.Count) inputs, but the traces contain $cases."
+            }
+            return @{
+                Cases = $cases; Steps = $steps; Lines = $line
+                EventCounts = $eventCounts; BranchCounts = $branchCounts
+            }
+        } finally {
+            $actual.Dispose()
+        }
+    } finally {
+        $expected.Dispose()
+    }
+}
+
+$clock = [Diagnostics.Stopwatch]::StartNew()
+$corpusMode = $PSBoundParameters.ContainsKey('CorpusPath')
 $sourceDir = Split-Path -Parent $PSScriptRoot
 $repoDir = Split-Path -Parent $sourceDir
 $workspaceDir = Split-Path -Parent $repoDir
@@ -21,13 +110,46 @@ if (!$Go) {
 $runId = [guid]::NewGuid().ToString('N')
 $overlayFile = Join-Path $PSScriptRoot ".trace-$runId.json"
 $cExe = Join-Path $PSScriptRoot ".trace-$runId.exe"
+$snapshotExe = Join-Path $PSScriptRoot ".snapshot-$runId.exe"
 $oracleTarget = Join-Path $baseDir 'pkg\paxos\translation_trace_test.go'
 $oracleSource = Join-Path $PSScriptRoot 'go_oracle_test.go'
 $fixture = Join-Path $PSScriptRoot 'scenarios.txt'
+$batchFile = Join-Path $PSScriptRoot ".trace-$runId-inputs.txt"
+$goTrace = Join-Path $PSScriptRoot ".trace-$runId-go.txt"
+$cTrace = Join-Path $PSScriptRoot ".trace-$runId-c.txt"
 $oldFixture = $env:PAXOS_TRACE_FIXTURE
+$oldCorpusTrace = $env:PAXOS_CORPUS_TRACE
 $oldCache = $env:GOCACHE
 try {
-    $overlay = @{ Replace = @{ $oracleTarget = $oracleSource } } | ConvertTo-Json
+    $overlayFiles = @{ $oracleTarget = $oracleSource }
+    $goTest = '^TestPaxosTranslationTrace$'
+    $cSources = @(
+        (Join-Path $sourceDir 'paxos.c')
+        (Join-Path $sourceDir 'hash.c')
+        (Join-Path $PSScriptRoot 'trace_format.c')
+    )
+    if ($corpusMode) {
+        $inputs = foreach ($path in $CorpusPath) {
+            $entry = Get-Item -LiteralPath $path -Force
+            if ($entry.PSIsContainer) {
+                Get-ChildItem -LiteralPath $entry.FullName -File
+            } else {
+                $entry
+            }
+        }
+        $inputs = @($inputs | Sort-Object -Property FullName -Unique)
+        if ($inputs.Count -eq 0) { throw 'The selected corpus contains no files.' }
+        $expectedSteps = Write-CorpusBatch $inputs $batchFile
+        $fixture = $batchFile
+        $env:PAXOS_CORPUS_TRACE = $goTrace
+        $corpusTarget = Join-Path $baseDir 'pkg\paxos\translation_corpus_test.go'
+        $overlayFiles[$corpusTarget] = Join-Path $PSScriptRoot 'go_corpus_test.go'
+        $goTest = '^TestPaxosCorpusTrace$'
+        $cSources += (Join-Path $sourceDir 'fuzz\schedule.c'), (Join-Path $PSScriptRoot 'corpus.c')
+    } else {
+        $cSources += Join-Path $PSScriptRoot 'trace.c'
+    }
+    $overlay = @{ Replace = $overlayFiles } | ConvertTo-Json
     [IO.File]::WriteAllText($overlayFile, $overlay)
     $env:PAXOS_TRACE_FIXTURE = $fixture
     $portableCache = Join-Path $workspaceDir '.tools\go-cache'
@@ -37,19 +159,36 @@ try {
 
     Push-Location -LiteralPath $baseDir
     try {
-        $goOutput = & $Go test -overlay $overlayFile ./pkg/paxos -run '^TestPaxosTranslationTrace$' -count=1 -v
+        $goOutput = & $Go test -overlay $overlayFile ./pkg/paxos -run $goTest -count=1 -v
         if ($LASTEXITCODE -ne 0) { throw ($goOutput -join [Environment]::NewLine) }
     } finally {
         Pop-Location
     }
-    $expected = @($goOutput | Where-Object { $_.StartsWith('PAXOS_TRACE ') })
-    if ($expected.Count -eq 0) { throw 'Go produced an empty trace.' }
-
-    & $CC -std=c11 -Wall -Wextra -Werror -pedantic @CFlags -I $sourceDir `
-        (Join-Path $sourceDir 'paxos.c') (Join-Path $sourceDir 'hash.c') `
-        (Join-Path $PSScriptRoot 'trace.c') -o $cExe
+    & $CC -std=c11 -Wall -Wextra -Werror -pedantic @CFlags -I $sourceDir @cSources -o $cExe
     if ($LASTEXITCODE -ne 0) { throw "C compilation failed with exit code $LASTEXITCODE." }
 
+    if ($corpusMode) {
+        & $cExe $fixture $cTrace
+        $replayExitCode = $LASTEXITCODE
+        if (!(Test-Path -LiteralPath $cTrace)) {
+            throw "C corpus replay produced no trace. Exit code $replayExitCode."
+        }
+        $result = Compare-CorpusTraces $goTrace $cTrace $inputs
+        if ($replayExitCode -ne 0) { throw "C corpus replay failed with exit code $replayExitCode." }
+        if ($result.Steps -ne $expectedSteps) {
+            throw "Expected $expectedSteps corpus steps, but the traces contain $($result.Steps)."
+        }
+        $seconds = [Math]::Round($clock.Elapsed.TotalSeconds, 2)
+        Write-Output "Go/C corpus traces match for $($result.Cases) inputs, $($result.Steps) steps and $($result.Lines) trace lines ($seconds s)."
+        $counts = $result.EventCounts
+        $branches = $result.BranchCounts
+        Write-Output "Events: deliver=$($counts[0]), duplicate=$($counts[1]), drop=$($counts[2]), timeout=$($counts[3]), propose-v1=$($counts[4]), propose-v2=$($counts[5])."
+        Write-Output "Two-successor choices: first=$($branches[0]), second=$($branches[1])."
+        return
+    }
+
+    $expected = @($goOutput | Where-Object { $_.StartsWith('PAXOS_TRACE ') })
+    if ($expected.Count -eq 0) { throw 'Go produced an empty trace.' }
     $actual = @(& $cExe $fixture)
     if ($LASTEXITCODE -ne 0) { throw "C replay failed with exit code $LASTEXITCODE." }
     $common = [Math]::Min($expected.Count, $actual.Count)
@@ -65,8 +204,15 @@ try {
     $steps = @($expected | Where-Object { $_.StartsWith('PAXOS_TRACE STEP ') })
     $cases = @($expected | Where-Object { $_.StartsWith('PAXOS_TRACE CASE ') })
     Write-Output "Go/C traces match for $($cases.Count) scenarios, $($steps.Count) steps and $($expected.Count) trace lines."
+
+    & $CC -std=c11 -Wall -Wextra -Werror -pedantic @CFlags -I $sourceDir `
+        (Join-Path $sourceDir 'paxos.c') (Join-Path $PSScriptRoot 'snapshot.c') -o $snapshotExe
+    if ($LASTEXITCODE -ne 0) { throw "Snapshot regression compilation failed with exit code $LASTEXITCODE." }
+    & $snapshotExe
+    if ($LASTEXITCODE -ne 0) { throw "Snapshot regressions failed with exit code $LASTEXITCODE." }
 } finally {
     $env:PAXOS_TRACE_FIXTURE = $oldFixture
+    $env:PAXOS_CORPUS_TRACE = $oldCorpusTrace
     $env:GOCACHE = $oldCache
-    Remove-Item -LiteralPath $overlayFile,$cExe -ErrorAction SilentlyContinue
+    Remove-Item -LiteralPath $overlayFile,$cExe,$snapshotExe,$batchFile,$goTrace,$cTrace -ErrorAction SilentlyContinue
 }

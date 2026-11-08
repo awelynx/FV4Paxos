@@ -1,4 +1,6 @@
-# Part A 首轮验证结果
+# Part A 验证记录
+
+## C0 首轮
 
 测试对象为 `paxos-c0`（`c7c6e1c3cc3ce7a5c52aaa467b50ffb1f9109a98`）的核心源码。实验在 Windows x64 执行，Go 参考端为 1.27.3，普通 C 构建用 GCC 15.2.0，sanitizer 和 libFuzzer 构建用 LLVM-MinGW UCRT Clang 23.1.5。
 
@@ -20,4 +22,16 @@ Done 100000 runs in 66 second(s)
 
 原始日志保存在工作区 `.tools\paxos-fuzz\20261107-230046-e876c8f8`。其中 `fuzzer.log` 记录首轮完整输出，`scenarios.log` 记录该轮启动时的 5 个场景，`scenarios-expanded.log` 记录加入 `TestBasic2` 后的 6 个 sanitizer 场景。构建和重放命令见 [fuzz/README.md](fuzz/README.md)。
 
-随机阶段检查 C 运行时和调度器的表示约束。Go/C 一致性结论限于固定回放的 75 步。按已确认的版本规则，C1 等确认并复现移植差异后建立。
+## 后续迭代
+
+| 版本 | 随机种子 | 运行次数 | 用时 | 最终 `cov` / `ft` | 原始日志目录 |
+| --- | ---: | ---: | ---: | ---: | --- |
+| C0 | 2 | 150,000 | 67 秒 | 131 / 799 | `20261108-123932-1362655f` |
+| C0 | 3 | 150,000 | 72 秒 | 131 / 805 | `20261108-123932-17139bd2` |
+| C1 | 4 | 100,000 | 46 秒 | 131 / 804 | `20261108-124832-83d17290` |
+
+上表目录位于工作区 `.tools\paxos-fuzz` 下。四轮运行均成功退出，失败输入目录为空。C0 的旧快照在重新开始提议后触发 ASan 释放后读取。C1 的拥有式快照通过 GCC 及 ASan/UBSan 回归，固定场景仍为 6 个、75 步、642 行一致。
+
+C0 语料与 Go 对照得到 534 个输入、10,942 步、266,611 行一致。将 C0 和 C1 留存语料与原始种子去重后，C1 的 ASan/UBSan 回放得到 693 个输入、14,400 步、354,558 行一致。累计 500,000 次 fuzz 输入执行属于 C 端随机验证，逐步差分的范围以回放计数为准。
+
+证据包位于工作区 `.tools\paxos-fuzz\part-a-evidence-20261108\part-a-evidence.zip`。包中包含 `inputs/`、`manifest.csv`、`logs/` 和 `audit/`。ZIP 的 SHA-256 为 `4003187d99e829bc4429bd19145d78334ba081bde6573c820938c3366b2bc3b6`。从仓库根目录用 `c/tests/compare.ps1 -CorpusPath` 指向解压后的 `inputs` 目录可重放。

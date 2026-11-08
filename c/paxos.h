@@ -161,7 +161,11 @@ PaxosInt paxos_timer_remaining_time(const PaxosTimeoutTimer *timer);
 void paxos_timer_wait(const PaxosTimeoutTimer *timer, PaxosInt elapsed);
 const char *paxos_phase_name(PaxosPhase phase);
 PaxosStatus paxos_address(const PaxosServer *server, PaxosAddress *address);
-PaxosServerAttribute paxos_server_attribute(const PaxosServer *server);
+
+/* The snapshot owns its response bits and borrows peers and value bytes.
+ * Free it with paxos_server_attribute_free after the final read. */
+PaxosStatus paxos_server_attribute(const PaxosServer *server, PaxosServerAttribute *out);
+void paxos_server_attribute_free(PaxosServerAttribute *attribute);
 
 bool paxos_message_equals(const PaxosMessage *left, const PaxosMessage *right);
 PaxosStatus paxos_server_equals(const PaxosServer *server, const PaxosServer *other, bool *equal);

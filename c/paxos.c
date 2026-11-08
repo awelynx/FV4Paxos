@@ -169,9 +169,27 @@ PaxosStatus paxos_address(const PaxosServer *server, PaxosAddress *address)
     return PAXOS_OK;
 }
 
-PaxosServerAttribute paxos_server_attribute(const PaxosServer *server)
+PaxosStatus paxos_server_attribute(const PaxosServer *server, PaxosServerAttribute *out)
 {
-    return server->attribute;
+    *out = (PaxosServerAttribute){0};
+    PaxosServerAttribute snapshot = server->attribute;
+    if (snapshot.proposer.responses != NULL) {
+        size_t count = snapshot.proposer.responses_count;
+        bool *responses = new_responses(count);
+        if (responses == NULL) {
+            return PAXOS_NO_MEMORY;
+        }
+        memcpy(responses, snapshot.proposer.responses, count * sizeof(*responses));
+        snapshot.proposer.responses = responses;
+    }
+    *out = snapshot;
+    return PAXOS_OK;
+}
+
+void paxos_server_attribute_free(PaxosServerAttribute *attribute)
+{
+    free(attribute->proposer.responses);
+    *attribute = (PaxosServerAttribute){0};
 }
 
 const char *paxos_phase_name(PaxosPhase phase)
