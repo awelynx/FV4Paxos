@@ -1,0 +1,4 @@
+Generated 4096 distinct inputs, 2048 fresh and 2048 mutated, seed 6863, skipped 126 duplicate candidates.
+Go/C corpus traces match for 4096 inputs, 96287 steps and 3227676 trace lines (125.69 s).
+Events: deliver=30459, duplicate=11952, drop=12193, timeout=17765, propose-v1=11475, propose-v2=12443.
+Two-successor choices: first=1673, second=545.

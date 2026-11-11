@@ -1,0 +1,26 @@
+Go old response bit: false
+=================================================================
+==31096==ERROR: AddressSanitizer: heap-use-after-free on address 0x1208a12a0030 at pc 0x7ff673a3b081 bp 0x0053e290f300 sp 0x0053e290f348
+READ of size 1 at 0x1208a12a0030 thread T0
+    #0 0x7ff673a3b080 in main D:\Formal Verif\.tools\attribute-audit-c43a737da1574182ac027d903e44364b/probe.c:10:40
+    #1 0x7ff673a3110c in __tmainCRTStartup /home/runner/work/llvm-mingw/llvm-mingw/mingw-w64/mingw-w64-crt/build-x86_64/../crt/crtexe.c:271:11
+    #2 0x7ffb11bddda6  (C:\WINDOWS\System32\KERNEL32.DLL+0x18002dda6)
+    #3 0x7ffb131bee4b  (C:\WINDOWS\SYSTEM32\ntdll.dll+0x18007ee4b)
+
+0x1208a12a0030 is located 0 bytes inside of 1-byte region [0x1208a12a0030,0x1208a12a0031)
+freed by thread T0 here:
+    #0 0x7ffa208cd861 in free /home/runner/work/llvm-mingw/llvm-mingw/llvm-project/compiler-rt/lib/asan/asan_malloc_win.cpp:78:3
+    #1 0x7ff673a32d92 in paxos_start_propose D:\Formal Verif\.tools\attribute-audit-c43a737da1574182ac027d903e44364b/paxos.c:242:5
+    #2 0x7ff673a3af43 in main D:\Formal Verif\.tools\attribute-audit-c43a737da1574182ac027d903e44364b/probe.c:9:9
+    #3 0x7ff673a3110c in __tmainCRTStartup /home/runner/work/llvm-mingw/llvm-mingw/mingw-w64/mingw-w64-crt/build-x86_64/../crt/crtexe.c:271:11
+    #4 0x7ffb11bddda6  (C:\WINDOWS\System32\KERNEL32.DLL+0x18002dda6)
+    #5 0x7ffb131bee4b  (C:\WINDOWS\SYSTEM32\ntdll.dll+0x18007ee4b)
+
+previously allocated by thread T0 here:
+    #0 0x7ffa208cda86 in calloc /home/runner/work/llvm-mingw/llvm-mingw/llvm-project/compiler-rt/lib/asan/asan_malloc_win.cpp:98:3
+    #1 0x7ff673a31a57 in new_responses D:\Formal Verif\.tools\attribute-audit-c43a737da1574182ac027d903e44364b/paxos.c:71:12
+    #2 0x7ff673a31a57 in paxos_new_server D:\Formal Verif\.tools\attribute-audit-c43a737da1574182ac027d903e44364b/paxos.c:81:23
+    #3 0x7ff673a3af04 in main D:\Formal Verif\.tools\attribute-audit-c43a737da1574182ac027d903e44364b/probe.c:7:9
+    #4 0x7ff673a3110c in __tmainCRTStartup /home/runner/work/llvm-mingw/llvm-mingw/mingw-w64/mingw-w64-crt/build-x86_64/../crt/crtexe.c:271:11
+    #5 0x7ffb11bddda6  (C:\WINDOWS\System32\KERNEL32.DLL+0x18002dda6)
+C probe exit code: 1

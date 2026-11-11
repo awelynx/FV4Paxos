@@ -1,0 +1,12 @@
+{
+  "generator": "fv4paxos-differential-v1",
+  "seed": 6863,
+  "fresh": 2048,
+  "mutated": 2048,
+  "duplicate_candidates_skipped": 126,
+  "seed_sha256": {
+    "bfs1": "5EFA162C6489383E88C27CBBC5FE38F290DAF3089DA1ACBE347A265010F2B8EE",
+    "competing": "D53A47C979C0E3335939EEE52C09F37293AD7F8C0A624453743893E9376F0A37",
+    "postdecision": "8C0A9EA69741F24973E25591DC2D8B1D8E853E56402BDC95A8657578C355688D"
+  }
+}

@@ -1,53 +1,70 @@
-# Paxos 项目 Part A 交接
+# Paxos Go-to-C: Part A
 
-这里是 Yian Fan 的 Go 到 C 移植、场景测试、fuzzing 和 Go/C 行为对照成果。
+Yian Fan's translation and validation handoff. Read [report.pdf](report.pdf) for methodology, model disclosure, state mapping, the C0 bug, and the C1 repair.
 
-**先看 [两页英文报告](交接资料/Part-A-Report.pdf)。** 报告说明方法、模型信息、C0 的问题、C1 的修复及实测结果。
+## Files
 
-## 文件入口
+| Path | Contents |
+| --- | --- |
+| `go_original/` | Original HW5 Go module and tests, unchanged from baseline `848d787` |
+| `c0/` | Initial C core, exactly as frozen at `paxos-c0` (`c7c6e1c`) |
+| `c1/` | Repaired C core, exactly as frozen at `paxos-c1` (`b2e0161`) |
+| `fuzzing/` | libFuzzer entry point, legal-event scheduler, three seeds, build/run script |
+| `tests/` | Go/C replay drivers, snapshot regressions, paired random generator |
+| `results/` | Raw run logs, generation parameters, input manifests, replayable hex inputs |
 
-| 路径 | 内容 | 谁需要 |
-| --- | --- | --- |
-| base/pkg/paxos/ | HW5 的 Go 原版 Paxos 和已有测试 | Yuxuan、需要核对原版行为的组员 |
-| base/pkg/base/ | Go 的节点、消息和计时器模拟器 | 对照测试和模型搭建 |
-| c/paxos.h、c/paxos.c、c/hash.c | C1 的接口、协议核心和哈希 | Shurong、Yuxuan |
-| c/tests/ | 同一输入分别运行 Go/C 的脚本及回归用例 | Yuxuan、所有复跑者 |
-| c/fuzz/ | 合法事件调度器、libFuzzer 入口及三个初始种子 | Shurong、Yuxuan |
-| 交接资料/ | 英文报告、实测日志和完整回放输入 | 教授、所有组员 |
-| backup/ | 原仓库中保留的 HW2–HW4 课程备份 | 早期课程代码参考 |
+## Recorded results
 
-更详细的方法与记录在 [中文实验报告](c/PART_A_REPORT.md)、[行为分析](c/BEHAVIOR.md)、[移植记录](c/TRANSLATION.md) 和 [结果记录](c/RESULTS.md)。
+| Check | Result |
+| --- | --- |
+| Fixed Go/C1 replay | 6 scenarios, 75 steps, 642 matching trace lines |
+| C-only libFuzzer with ASan/UBSan | 1,000,000 executions: 400,000 C0 and 600,000 C1; six successful runs |
+| Retained corpus: Go vs sanitized C1 | 1,027 inputs, 21,248 steps, 520,392 matching lines |
+| Paired random: Go vs GCC-built C1 | 4,096 inputs, 96,287 steps, 3,227,676 matching lines |
+| C0 snapshot lifetime probe | ASan detected heap-use-after-free |
+| C1 snapshot regression | Passed with GCC and ASan/UBSan |
 
-## 先跑一次
+The bounded fuzz setup uses three nodes, one consensus instance, two values, and at most 128 bytes / 64 events per input. libFuzzer runs C directly; retained inputs are replayed on both Go and C. The separate random campaign compares every generated input on both implementations. Repeated fuzz executions are possible. Byte-distinct inputs can still produce the same events.
 
-在仓库根目录打开 PowerShell，确认 Go 和 GCC 在 PATH 中，运行下面的命令。
+Each byte pair is `(opcode, selector)`. `opcode % 6` selects delivery, remote duplication, remote drop, timeout, propose-v1, or propose-v2, respectively. `(opcode / 6) % 2` selects the second successor when available. The selector indexes eligible queued messages or a node, modulo the number available. A network operation with no eligible message becomes a timeout. A trailing unpaired byte is ignored. See `fuzzing/schedule.c` and the independent Go decoder in `tests/go_corpus_test.go`.
 
-~~~powershell
-& .\c\tests\compare.ps1
-~~~
+`results/fuzzing/` holds all six fuzz logs. `results/retained/` and `results/random/` each contain the comparison log and `inputs.hex`: one input per line, two hex characters per byte, including blank lines for empty inputs. `inputs.csv` maps each line to its original filename and SHA-256. The retained manifest records input origins; `random/campaign.json` records seed 6863, the 2,048 fresh / 2,048 mutated split, and 126 rejected duplicate candidates. `results/snapshot/` holds the C0 failure and C1 regression logs. These are recorded measurements; tests cover the executions compared, not every possible Paxos execution.
 
-预期结果是 6 个场景、75 步、642 行 Go/C 记录一致，以及快照回归通过。可用 -Go 和 -CC 指定可执行文件路径。
+## Run
 
-下面的命令重新生成并比较全部 4,096 个随机输入。
+Run from the repository root in PowerShell with Go and GCC on PATH. Validated toolchains were Go 1.27.3, GCC 15.2.0, and LLVM-MinGW UCRT Clang 23.1.5 on Windows x64. `compare.ps1` accepts `-Go` and `-CC` for explicit compiler paths.
 
-~~~powershell
-& .\c\tests\run_random.ps1 -Count 4096 -Seed 6863
-~~~
+```powershell
+# Fixed scenarios, Go snapshot check, and C1 snapshot regression
+& .\tests\compare.ps1
 
-复跑已保存的输入时，先解压 [扩展实验与输入](交接资料/测试证据/扩展实验与输入.zip)，再将其中的 retained/inputs 或 random/inputs 路径交给 compare.ps1 -CorpusPath。构建 sanitizer 和 libFuzzer 的命令见 [fuzzing 说明](c/fuzz/README.md)。
+# Replay every saved input on Go and C1
+& .\tests\compare.ps1 -BatchPath .\results\retained\inputs.hex
+& .\tests\compare.ps1 -BatchPath .\results\random\inputs.hex
 
-## C0、C1 与交接
+# Regenerate and compare all 4,096 inputs
+& .\tests\run_random.ps1 -Count 4096 -Seed 6863
 
-- paxos-c0 标签固定最初的 C 版本，提交 c7c6e1c。
-- paxos-c1 标签固定快照所有权修复，提交 b2e0161。当前工作树使用该核心和后续测试脚本。
-- 上面的命令默认验证 C1。C0 的快照接口与 C1 不同，不能直接替换后沿用当前快照回归测试。
-- Shurong 可以从 C1 接口及事件调度器接入静态分析和 CBMC，另行定义独立的协议断言。
-- Yuxuan 可以使用 Go 原版、回放脚本和归档输入继续做差分与反例回放。独立 AI 审查的上下文应只包含约定的代码和规格。
+# C1 libFuzzer + ASan/UBSan; replace the LLVM-MinGW path
+& .\fuzzing\run.ps1 -LlvmBin 'C:\path\to\llvm-mingw\bin' -Runs 250000 -Seed 5
+```
 
-C1 的状态快照拥有自己的应答数组，使用后调用 paxos_server_attribute_free()。成员地址和提议值字节由调用方保持存活。
+The saved retained replay used ASan/UBSan; the replay commands above use GCC by default. To instrument replay, put LLVM-MinGW's `bin` on PATH and pass `-CC clang -CFlags @('-fsanitize=address,undefined','-fno-sanitize-recover=undefined','-O1','-g')` to `compare.ps1`. New fuzz and random campaigns write to the ignored `runs/` directory. `-CorpusPath` also accepts raw input files/directories; `fuzzing/run.ps1 -InputFile <file> -LlvmBin <bin>` replays one raw input.
 
-## 结果范围
+On Linux/macOS with a compatible Clang installation:
 
-六轮 libFuzzer 共执行 1,000,000 次 C 端输入。Go/C1 对照通过 1,027 份保留语料和另行生成的全部 4,096 份随机输入。主要配置为三节点、一次共识、两个候选值，每个输入至多 64 步。逐步一致性结论覆盖已比较的输入。
+```sh
+mkdir -p runs/corpus
+clang -std=c11 -g -O1 -fsanitize=fuzzer,address,undefined -fno-sanitize-recover=all c1/paxos.c c1/hash.c fuzzing/schedule.c fuzzing/fuzz.c -o runs/paxos-fuzz
+./runs/paxos-fuzz runs/corpus fuzzing/corpus -max_len=128 -runs=250000 -seed=5
 
-移植由 OpenAI Codex 的 GPT-6 系列代理直接编写，精确部署标识未记录。GCC、Clang、Go 工具链和 libFuzzer 用于构建及验证。
+# Expected ASan failure in the frozen C0 implementation
+clang -std=c11 -g -fsanitize=address c0/paxos.c tests/snapshot_c0.c -o runs/snapshot-c0
+./runs/snapshot-c0
+```
+
+## Integration
+
+Use `c1/paxos.h`, `c1/paxos.c`, and `c1/hash.c`. A C1 attribute snapshot owns its copied reply bitmap; call `paxos_server_attribute_free()` after use. Peer arrays and address/value bytes remain borrowed and must outlive their uses. C0 has a different snapshot signature, so the default C1 snapshot regression cannot be compiled against C0 unchanged.
+
+Part B can use `fuzzing/schedule.h` to build independent protocol monitors. Part C can reuse the Go baseline, replay drivers, and saved inputs. Keep the translation history and known findings out of the independent AI review context.

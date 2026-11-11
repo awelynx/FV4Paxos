@@ -1,2 +1,2 @@
 *.pdf binary
-*.zip binary
+results/** -text -whitespace

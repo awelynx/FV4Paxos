@@ -1,0 +1,3 @@
+Go/C corpus traces match for 1027 inputs, 21248 steps and 520392 trace lines (33.17 s).
+Events: deliver=8867, duplicate=5058, drop=1020, timeout=4485, propose-v1=739, propose-v2=1079.
+Two-successor choices: first=542, second=447.
