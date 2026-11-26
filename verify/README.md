@@ -1,8 +1,9 @@
 # Part C verification workspace
 
 Branch `yuxuan/part-c-verify`, cut from `yian/part-a-handoff` (`06596fb`).
-The plan is `project/paxos-fv-experiment-design-v3.md` in the course folder;
-experiment ids (R01, R02, ...) and property ids (Q0, Q1, ...) refer to it.
+Experiment ids (R01, R02, ...) and property ids (Q0, Q1, ...) refer to the
+experiment plan `paxos-fv-experiment-design-v3.md`, which is kept outside this
+repository for now.
 
 ## Rules for everything under `verify/`
 
@@ -24,8 +25,12 @@ experiment ids (R01, R02, ...) and property ids (Q0, Q1, ...) refer to it.
 
 | Directory | Experiments | Tool |
 | --- | --- | --- |
-| `equiv/` | R01, R02, R04 (K4, K5) | explicit-state search, Go/C local-transition comparison |
-| `monitor/` | R03, R04 (K1), R05 | explicit-state search with the independent monitor |
-| `cbmc/` | R20, R21, R22 | CBMC 6.11.0 |
+| `equiv/` | R01, R02, R04 (K4, K5), R06, R07, R10, R11 | explicit-state search, Go/C local-transition comparison |
+| `monitor/` | R03, R04 (K1), R05 to R08, R12 | explicit-state search with the independent monitor |
+| `cbmc/` | R20 to R25 | CBMC 6.11.0 |
+| `spin/` | R50 to R53 | SPIN 6.5.2 |
 | `ai_review/` | R40 | blind AI review |
+| `tools/` | | `run_capped.py` and the `cbmc_capped` shim |
 | `reference/` | | throwaway pilots and the replay script, for reference only |
+
+Scenario definitions are in `SCENARIOS.md`.

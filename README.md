@@ -1,8 +1,27 @@
-# Paxos Go-to-C: Part A
+# Paxos Go-to-C: Part C (verification and evaluation)
+
+This is Yuxuan Lin's experiment branch, `yuxuan/part-c-verify`. It is cut from Yian Fan's Part A handoff (`yian/part-a-handoff`, `06596fb`) and adds one directory, [`verify/`](verify/README.md). The Part A files are unchanged.
+
+## Part C: `verify/`
+
+Baseline runs on the unmodified code. Each directory's `RESULTS.md` gives the commands, numbers and limits.
+
+| Path | Method | Baseline result |
+| --- | --- | --- |
+| `verify/equiv/` | Go/C equivalence on every distinct local transition of ten exhaustively explored scenarios | 18,862 transitions, 0 mismatches |
+| `verify/monitor/` | Independent protocol monitor with acceptance history | no violation in ten scenarios, up to 6,127,873 states |
+| `verify/cbmc/` | CBMC 6.11.0: single-step handler contracts and bounded runs from the initial state | five contracts pass; 1, 2 and (split) 3 steps pass; 3 steps as one formula did not finish at the 8 GB cap |
+| `verify/spin/` | SPIN 6.5.2 model checked against the Go state graph | 883 states / 2,842 edges on S0 reproduced; liveness holds only under three stated assumptions; a livelock cycle found and replayed on the Go handlers |
+| `verify/ai_review/` | Blind AI review of the C1 sources | 15 hypotheses: 9 confirmed, 6 refuted, no safety violation |
+| `verify/tools/` | `run_capped.py`: one heavy run at a time with hard memory and time caps | |
+
+The fault-injection evaluation has not been run yet.
+
+## Part A (inherited, unchanged)
 
 Yian Fan's translation and validation handoff. Read [report.pdf](report.pdf) for methodology, model disclosure, state mapping, the C0 bug, and the C1 repair.
 
-## Files
+### Files
 
 | Path | Contents |
 | --- | --- |
@@ -13,7 +32,7 @@ Yian Fan's translation and validation handoff. Read [report.pdf](report.pdf) for
 | `tests/` | Go/C replay drivers, snapshot regressions, paired random generator |
 | `results/` | Raw run logs, generation parameters, input manifests, replayable hex inputs |
 
-## Recorded results
+### Recorded results
 
 | Check | Result |
 | --- | --- |
