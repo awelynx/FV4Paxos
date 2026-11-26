@@ -1,0 +1,14 @@
+@@ -463,10 +463,9 @@
+             return status;
+         }
+         out->count = 1;
+-        if (proposer->response_count == (PaxosInt)total) {
+-            paxos_server_free(&current);
+-            return PAXOS_OK;
+-        }
++        /* MUTANT K5: the "keep waiting" successor is never returned. */
++        paxos_server_free(&current);
++        return PAXOS_OK;
+     }
+     out->nodes[out->count++] = current;
+     return PAXOS_OK;

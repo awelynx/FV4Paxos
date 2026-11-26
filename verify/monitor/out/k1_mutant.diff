@@ -1,0 +1,8 @@
+172c172
+< 			if cur.proposer.SuccessCount >= (total/2)+1 {
+---
+> 			if cur.proposer.SuccessCount >= (total/2) {
+237c237
+< 			if cur.proposer.SuccessCount >= (total/2)+1 {
+---
+> 			if cur.proposer.SuccessCount >= (total/2) {

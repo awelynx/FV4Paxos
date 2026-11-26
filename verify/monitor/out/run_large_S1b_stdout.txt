@@ -1,0 +1,33 @@
+date: 2026-11-26T04:33:47Z  mode: only-large  large scenarios: S1b
+go: go version go1.25.1 darwin/arm64
+commit: 06596fb9cdf0b0f6ec3e90125321fb6956b7719b (yuxuan/part-c-verify)
+frozen dirs dirty (expect empty): 
+sha256 server.go:           93ff4b5aa0c992d9d1480e1c929b7becc8e06ac01d57feee526d3c8331d17e8c
+sha256 server_k1.go:        4e82789949ebb5478540b8b7501cb5ee562c3b4a107f41452d88722711ab7de7
+sha256 monitor.go:          e7f99d34c03331c8edc5f4965c04012a1146178314f9f9aa0880cc6c67cbf142
+sha256 search_driver.go:    36ab2734be0d68c450adc32b0a7f4af3a0fac20c4d0c445dbb9f33f14bed083c
+sha256 monitor_selftest.go: cb36b6cc8f22140d119948e106bcf0e08aa7f76f81311a0e2910a2c09924b83e
+== 4. million-state scenarios: lean search, one at a time, each through verify/tools/run_capped.py (8 GB, 900 s) ==
+== scenario S1b (capped, lean) ==
+MON S1b/with-history FINISHED states=3061306 edges=18279531 max_depth=31 max_frontier=401417 max_pending=10 zero_successor_deliveries=0 time=120.76s peak_rss=1551MB mode=lean (hashed visited set only)
+MON S1b/with-history projection: protocol_states=2305022 (MATCHES pilot 2305022) protocol_edges=14283573 (MATCHES pilot 14283573) distinct_monitor_histories=1354
+MON S1b/with-history terminal states: total=31 by_number_of_learned_nodes: 0=4 1=0 2=0 3=27
+MON S1b/with-history alarm_edges=0
+MON S1b/with-history ALARMS: none (Q2a Q2b Q3 Q4 Q5a Q5b accept-evidence-mismatch H1 H2 H3)
+MON S1b process peak_rss=1551MB
+--- PASS: TestMonitorSearch (120.76s)
+ok  	coms4113/hw5/pkg/paxos	120.886s
+run_capped: finished wall=121.5s peak_rss=1.54GB cap=8GB limit=900s
+exit=0
+MON S1b/with-history progress: depth=32 states=3061306 edges=18279531 next_frontier=0 elapsed=121s peak_rss=1551MB
+== 5. bounded searches with parent indices that stop at the first hit (example paths only) ==
+-- a terminal state in which nobody has learned, in S1b --
+MON S1b/hunt:terminal0 stopped_early=true states_discovered=97262 edges_generated=349817 depth_reached=14 time=2.10s peak_rss=149MB alarm_edges_so_far=0
+MON S1b/hunt:terminal0 shortest example (14 events): timer s1; prepare s1->s2; promise s2->s1; prepare s1->s3; promise s3->s1 #1/2; timer s1; prepare s1->s1; promise s1->s1; prepare s1->s3; promise s3->s1; prepare s1->s2; promise s2->s1; prepare s1->s1; promis
+--- PASS: TestMonitorSearch (2.10s)
+ok  	coms4113/hw5/pkg/paxos	2.162s
+run_capped: finished wall=2.8s peak_rss=0.17GB cap=8GB limit=900s
+exit=0
+MON S1b/with-history progress: depth=14 states=64676 edges=228286 next_frontier=26913 elapsed=1s peak_rss=100MB
+== frozen dirs after the run (expect empty) ==
+done; logs in verify/monitor/out/

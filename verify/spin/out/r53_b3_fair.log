@@ -1,0 +1,49 @@
+# run: r53_b3_fair
+# generate: spin -o2 -a -DLOCK -DBCAP=3 -DSCAP=3 -DPOOLSZ=8 -DMARKS -DNOWAIT paxos.pml
+# compile:  cc -O2 -w -DMEMLIM=4096 -DNOREDUCE -DNOSTUTTER -o pan pan.c
+# execute:  python3 verify/tools/run_capped.py --mem-gb 6 --time-s 600 -- ./pan -a -m80
+ltl nolock: ! ((([] (<> ((ev==4)))) && ([] (<> ((ev==2))))) && ([] (! ((((agreed[0]!=0)) || ((agreed[1]!=0))) || ((agreed[2]!=0))))))
+error: max search depth too small
+Depth=      79 States=    1e+06 Transitions=  4.5e+06 Memory=   224.582	t=     1.06 R=   9e+05
+Depth=      79 States=    2e+06 Transitions= 8.76e+06 Memory=   317.941	t=     2.12 R=   9e+05
+Depth=      79 States=    3e+06 Transitions=  1.3e+07 Memory=   404.367	t=     3.17 R=   9e+05
+Depth=      79 States=    4e+06 Transitions=  1.7e+07 Memory=   504.562	t=     4.29 R=   9e+05
+Depth=      79 States=    5e+06 Transitions= 2.09e+07 Memory=   593.723	t=     5.38 R=   9e+05
+Depth=      79 States=    6e+06 Transitions= 2.49e+07 Memory=   695.578	t=     6.54 R=   9e+05
+Depth=      79 States=    7e+06 Transitions= 2.92e+07 Memory=   789.133	t=     7.64 R=   9e+05
+Depth=      79 States=    8e+06 Transitions= 3.35e+07 Memory=   882.883	t=     8.79 R=   9e+05
+Depth=      79 States=    9e+06 Transitions= 3.76e+07 Memory=   978.586	t=     9.97 R=   9e+05
+pan:1: acceptance cycle (at depth 30)
+pan: wrote paxos.pml.trail
+
+(Spin Version 6.5.2 -- 6 December 2019)
+Warning: Search not completed
+
+Full statespace search for:
+	never claim         	+ (nolock)
+	assertion violations	+ (if within scope of claim)
+	acceptance   cycles 	+ (fairness disabled)
+	invalid end states	- (disabled by never claim)
+
+State-vector 100 byte, depth reached 79, errors: 1
+  8331225 states, stored (9.4002e+06 visited)
+ 29835770 states, matched
+ 39235972 transitions (= visited+matched)
+        0 atomic steps
+hash conflicts:   2570149 (resolved)
+
+Stats on memory usage (in Megabytes):
+ 1016.995	equivalent memory usage for states (stored*(State-vector + overhead))
+  890.613	actual memory usage for states (compression: 87.57%)
+         	state-vector as stored = 84 byte + 28 byte overhead
+  128.000	memory used for hash table (-w24)
+    0.004	memory used for DFS stack (-m80)
+ 1018.332	total actual memory usage
+
+
+
+pan: elapsed time 10.4 seconds
+pan: rate 900402.49 states/second
+run_capped: finished wall=10.6s peak_rss=1.10GB cap=6GB limit=600s
+# exit status: 0
+# trail: out/r53_b3_fair.trail (replay: tools/replay.sh)

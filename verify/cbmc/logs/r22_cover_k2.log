@@ -1,0 +1,960 @@
+**** WARNING: Use --unwinding-assertions to obtain sound verification results
+**** WARNING: Use --unwinding-assertions to obtain sound verification results
+CBMC version 6.11.0 (cbmc-6.11.0) 64-bit arm64 macos
+Type-checking paxos
+Type-checking r22_schedule
+Type-checking schedule
+Generating GOTO Program
+Adding CPROVER library (arm64)
+Removal of function pointers and virtual functions
+Removing unused functions
+Dropping 21 of 72 functions (51 used)
+Generic Property Instrumentation
+Rewriting existing assertions as assumptions
+Ignoring block 9 location 1980 paxos_server_copy (missing source location)
+Ignoring block 10 location 1993 paxos_server_copy (missing source location)
+Ignoring block 9 location 2105 paxos_set_response (missing source location)
+Ignoring block 11 location 2124 paxos_set_response (missing source location)
+Running with 16 object bits, 48 offset bits (user-specified)
+Starting Bounded Model Checking
+loop identifier r22_step.3 provided with unwindset does not match any loop
+Unwinding loop strlen.0 iteration 1 file <builtin-library-strlen> line 18 function strlen thread 0
+Unwinding loop strlen.0 iteration 2 file <builtin-library-strlen> line 18 function strlen thread 0
+Unwinding loop paxos_schedule_init.0 iteration 1 file verify/cbmc/sched_small/schedule.c line 17 function paxos_schedule_init thread 0
+Unwinding loop paxos_schedule_init.0 iteration 2 file verify/cbmc/sched_small/schedule.c line 17 function paxos_schedule_init thread 0
+Unwinding loop paxos_schedule_init.0 iteration 3 file verify/cbmc/sched_small/schedule.c line 17 function paxos_schedule_init thread 0
+Unwinding loop paxos_schedule_consistent.0 iteration 1 file verify/cbmc/sched_small/schedule.c line 212 function paxos_schedule_consistent thread 0
+Unwinding loop paxos_schedule_consistent.0 iteration 2 file verify/cbmc/sched_small/schedule.c line 212 function paxos_schedule_consistent thread 0
+Unwinding loop paxos_schedule_consistent.0 iteration 3 file verify/cbmc/sched_small/schedule.c line 212 function paxos_schedule_consistent thread 0
+Unwinding loop paxos_schedule_consistent.1 iteration 1 file verify/cbmc/sched_small/schedule.c line 201 function paxos_schedule_consistent thread 0
+Unwinding loop paxos_schedule_consistent.0 iteration 1 file verify/cbmc/sched_small/schedule.c line 212 function paxos_schedule_consistent thread 0
+Unwinding loop paxos_schedule_consistent.0 iteration 2 file verify/cbmc/sched_small/schedule.c line 212 function paxos_schedule_consistent thread 0
+Unwinding loop paxos_schedule_consistent.0 iteration 3 file verify/cbmc/sched_small/schedule.c line 212 function paxos_schedule_consistent thread 0
+Unwinding loop paxos_schedule_consistent.1 iteration 2 file verify/cbmc/sched_small/schedule.c line 201 function paxos_schedule_consistent thread 0
+Unwinding loop paxos_schedule_consistent.0 iteration 1 file verify/cbmc/sched_small/schedule.c line 212 function paxos_schedule_consistent thread 0
+Unwinding loop paxos_schedule_consistent.0 iteration 2 file verify/cbmc/sched_small/schedule.c line 212 function paxos_schedule_consistent thread 0
+Unwinding loop paxos_schedule_consistent.0 iteration 3 file verify/cbmc/sched_small/schedule.c line 212 function paxos_schedule_consistent thread 0
+Unwinding loop paxos_schedule_consistent.1 iteration 3 file verify/cbmc/sched_small/schedule.c line 201 function paxos_schedule_consistent thread 0
+Unwinding loop r22_step.2 iteration 1 file verify/cbmc/r22_schedule.c line 121 function r22_step thread 0
+Unwinding loop r22_step.2 iteration 2 file verify/cbmc/r22_schedule.c line 121 function r22_step thread 0
+Unwinding loop r22_step.2 iteration 3 file verify/cbmc/r22_schedule.c line 121 function r22_step thread 0
+Unwinding loop broadcast.0 iteration 1 file c1/paxos.c line 229 function broadcast thread 0
+Unwinding loop broadcast.0 iteration 2 file c1/paxos.c line 229 function broadcast thread 0
+Unwinding loop broadcast.0 iteration 3 file c1/paxos.c line 229 function broadcast thread 0
+Unwinding loop append_pending.0 iteration 1 file verify/cbmc/sched_small/schedule.c line 105 function append_pending thread 0
+Unwinding loop append_pending.0 iteration 2 file verify/cbmc/sched_small/schedule.c line 105 function append_pending thread 0
+Unwinding loop append_pending.0 iteration 3 file verify/cbmc/sched_small/schedule.c line 105 function append_pending thread 0
+Unwinding loop paxos_successors_free.0 iteration 1 file c1/paxos.c line 156 function paxos_successors_free thread 0
+Unwinding loop r22_step.1 iteration 1 file verify/cbmc/r22_schedule.c line 129 function r22_step thread 0
+Unwinding loop paxos_successors_free.0 iteration 1 file c1/paxos.c line 156 function paxos_successors_free thread 0
+Unwinding loop r22_step.1 iteration 2 file verify/cbmc/r22_schedule.c line 129 function r22_step thread 0
+Unwinding loop paxos_successors_free.0 iteration 1 file c1/paxos.c line 156 function paxos_successors_free thread 0
+Unwinding loop r22_step.1 iteration 3 file verify/cbmc/r22_schedule.c line 129 function r22_step thread 0
+Unwinding loop r22_step.2 iteration 4 file verify/cbmc/r22_schedule.c line 121 function r22_step thread 0
+Unwinding loop strlen.0 iteration 1 file <builtin-library-strlen> line 18 function strlen thread 0
+Unwinding loop strlen.0 iteration 2 file <builtin-library-strlen> line 18 function strlen thread 0
+Unwinding loop broadcast.0 iteration 1 file c1/paxos.c line 229 function broadcast thread 0
+Unwinding loop broadcast.0 iteration 2 file c1/paxos.c line 229 function broadcast thread 0
+Unwinding loop broadcast.0 iteration 3 file c1/paxos.c line 229 function broadcast thread 0
+Unwinding loop append_pending.0 iteration 1 file verify/cbmc/sched_small/schedule.c line 105 function append_pending thread 0
+Unwinding loop append_pending.0 iteration 2 file verify/cbmc/sched_small/schedule.c line 105 function append_pending thread 0
+Unwinding loop append_pending.0 iteration 3 file verify/cbmc/sched_small/schedule.c line 105 function append_pending thread 0
+Unwinding loop r22_step.1 iteration 1 file verify/cbmc/r22_schedule.c line 129 function r22_step thread 0
+Unwinding loop strlen.0 iteration 1 file <builtin-library-strlen> line 18 function strlen thread 0
+Unwinding loop strlen.0 iteration 2 file <builtin-library-strlen> line 18 function strlen thread 0
+Unwinding loop broadcast.0 iteration 1 file c1/paxos.c line 229 function broadcast thread 0
+Unwinding loop broadcast.0 iteration 2 file c1/paxos.c line 229 function broadcast thread 0
+Unwinding loop broadcast.0 iteration 3 file c1/paxos.c line 229 function broadcast thread 0
+Unwinding loop append_pending.0 iteration 1 file verify/cbmc/sched_small/schedule.c line 105 function append_pending thread 0
+Unwinding loop append_pending.0 iteration 2 file verify/cbmc/sched_small/schedule.c line 105 function append_pending thread 0
+Unwinding loop append_pending.0 iteration 3 file verify/cbmc/sched_small/schedule.c line 105 function append_pending thread 0
+Unwinding loop r22_step.1 iteration 2 file verify/cbmc/r22_schedule.c line 129 function r22_step thread 0
+Unwinding loop strlen.0 iteration 1 file <builtin-library-strlen> line 18 function strlen thread 0
+Unwinding loop strlen.0 iteration 2 file <builtin-library-strlen> line 18 function strlen thread 0
+Unwinding loop broadcast.0 iteration 1 file c1/paxos.c line 229 function broadcast thread 0
+Unwinding loop broadcast.0 iteration 2 file c1/paxos.c line 229 function broadcast thread 0
+Unwinding loop broadcast.0 iteration 3 file c1/paxos.c line 229 function broadcast thread 0
+Unwinding loop append_pending.0 iteration 1 file verify/cbmc/sched_small/schedule.c line 105 function append_pending thread 0
+Unwinding loop append_pending.0 iteration 2 file verify/cbmc/sched_small/schedule.c line 105 function append_pending thread 0
+Unwinding loop append_pending.0 iteration 3 file verify/cbmc/sched_small/schedule.c line 105 function append_pending thread 0
+Unwinding loop r22_step.1 iteration 3 file verify/cbmc/r22_schedule.c line 129 function r22_step thread 0
+Unwinding loop r22_step.2 iteration 5 file verify/cbmc/r22_schedule.c line 121 function r22_step thread 0
+Unwinding loop strlen.0 iteration 1 file <builtin-library-strlen> line 18 function strlen thread 0
+Unwinding loop strlen.0 iteration 2 file <builtin-library-strlen> line 18 function strlen thread 0
+Unwinding loop broadcast.0 iteration 1 file c1/paxos.c line 229 function broadcast thread 0
+Unwinding loop broadcast.0 iteration 2 file c1/paxos.c line 229 function broadcast thread 0
+Unwinding loop broadcast.0 iteration 3 file c1/paxos.c line 229 function broadcast thread 0
+Unwinding loop append_pending.0 iteration 1 file verify/cbmc/sched_small/schedule.c line 105 function append_pending thread 0
+Unwinding loop append_pending.0 iteration 2 file verify/cbmc/sched_small/schedule.c line 105 function append_pending thread 0
+Unwinding loop append_pending.0 iteration 3 file verify/cbmc/sched_small/schedule.c line 105 function append_pending thread 0
+Unwinding loop r22_step.1 iteration 1 file verify/cbmc/r22_schedule.c line 129 function r22_step thread 0
+Unwinding loop strlen.0 iteration 1 file <builtin-library-strlen> line 18 function strlen thread 0
+Unwinding loop strlen.0 iteration 2 file <builtin-library-strlen> line 18 function strlen thread 0
+Unwinding loop broadcast.0 iteration 1 file c1/paxos.c line 229 function broadcast thread 0
+Unwinding loop broadcast.0 iteration 2 file c1/paxos.c line 229 function broadcast thread 0
+Unwinding loop broadcast.0 iteration 3 file c1/paxos.c line 229 function broadcast thread 0
+Unwinding loop append_pending.0 iteration 1 file verify/cbmc/sched_small/schedule.c line 105 function append_pending thread 0
+Unwinding loop append_pending.0 iteration 2 file verify/cbmc/sched_small/schedule.c line 105 function append_pending thread 0
+Unwinding loop append_pending.0 iteration 3 file verify/cbmc/sched_small/schedule.c line 105 function append_pending thread 0
+Unwinding loop r22_step.1 iteration 2 file verify/cbmc/r22_schedule.c line 129 function r22_step thread 0
+Unwinding loop strlen.0 iteration 1 file <builtin-library-strlen> line 18 function strlen thread 0
+Unwinding loop strlen.0 iteration 2 file <builtin-library-strlen> line 18 function strlen thread 0
+Unwinding loop broadcast.0 iteration 1 file c1/paxos.c line 229 function broadcast thread 0
+Unwinding loop broadcast.0 iteration 2 file c1/paxos.c line 229 function broadcast thread 0
+Unwinding loop broadcast.0 iteration 3 file c1/paxos.c line 229 function broadcast thread 0
+Unwinding loop append_pending.0 iteration 1 file verify/cbmc/sched_small/schedule.c line 105 function append_pending thread 0
+Unwinding loop append_pending.0 iteration 2 file verify/cbmc/sched_small/schedule.c line 105 function append_pending thread 0
+Unwinding loop append_pending.0 iteration 3 file verify/cbmc/sched_small/schedule.c line 105 function append_pending thread 0
+Unwinding loop r22_step.1 iteration 3 file verify/cbmc/r22_schedule.c line 129 function r22_step thread 0
+Unwinding loop r22_step.2 iteration 6 file verify/cbmc/r22_schedule.c line 121 function r22_step thread 0
+Unwinding loop paxos_schedule_consistent.0 iteration 1 file verify/cbmc/sched_small/schedule.c line 212 function paxos_schedule_consistent thread 0
+Unwinding loop paxos_schedule_consistent.0 iteration 2 file verify/cbmc/sched_small/schedule.c line 212 function paxos_schedule_consistent thread 0
+Unwinding loop paxos_schedule_consistent.0 iteration 3 file verify/cbmc/sched_small/schedule.c line 212 function paxos_schedule_consistent thread 0
+Unwinding loop paxos_schedule_consistent.1 iteration 1 file verify/cbmc/sched_small/schedule.c line 201 function paxos_schedule_consistent thread 0
+Unwinding loop paxos_schedule_consistent.0 iteration 1 file verify/cbmc/sched_small/schedule.c line 212 function paxos_schedule_consistent thread 0
+Unwinding loop paxos_schedule_consistent.0 iteration 2 file verify/cbmc/sched_small/schedule.c line 212 function paxos_schedule_consistent thread 0
+Unwinding loop paxos_schedule_consistent.0 iteration 3 file verify/cbmc/sched_small/schedule.c line 212 function paxos_schedule_consistent thread 0
+Unwinding loop paxos_schedule_consistent.1 iteration 2 file verify/cbmc/sched_small/schedule.c line 201 function paxos_schedule_consistent thread 0
+Unwinding loop paxos_schedule_consistent.0 iteration 1 file verify/cbmc/sched_small/schedule.c line 212 function paxos_schedule_consistent thread 0
+Unwinding loop paxos_schedule_consistent.0 iteration 2 file verify/cbmc/sched_small/schedule.c line 212 function paxos_schedule_consistent thread 0
+Unwinding loop paxos_schedule_consistent.0 iteration 3 file verify/cbmc/sched_small/schedule.c line 212 function paxos_schedule_consistent thread 0
+Unwinding loop paxos_schedule_consistent.1 iteration 3 file verify/cbmc/sched_small/schedule.c line 201 function paxos_schedule_consistent thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 1 file verify/cbmc/sched_small/schedule.c line 47 function peer_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 2 file verify/cbmc/sched_small/schedule.c line 47 function peer_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 3 file verify/cbmc/sched_small/schedule.c line 47 function peer_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 1 file verify/cbmc/sched_small/schedule.c line 47 function peer_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 2 file verify/cbmc/sched_small/schedule.c line 47 function peer_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 3 file verify/cbmc/sched_small/schedule.c line 47 function peer_index thread 0
+Unwinding loop paxos_schedule_consistent.2 iteration 1 file verify/cbmc/sched_small/schedule.c line 219 function paxos_schedule_consistent thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 1 file verify/cbmc/sched_small/schedule.c line 47 function peer_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 2 file verify/cbmc/sched_small/schedule.c line 47 function peer_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 3 file verify/cbmc/sched_small/schedule.c line 47 function peer_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 1 file verify/cbmc/sched_small/schedule.c line 47 function peer_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 2 file verify/cbmc/sched_small/schedule.c line 47 function peer_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 3 file verify/cbmc/sched_small/schedule.c line 47 function peer_index thread 0
+Unwinding loop paxos_schedule_consistent.2 iteration 2 file verify/cbmc/sched_small/schedule.c line 219 function paxos_schedule_consistent thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 1 file verify/cbmc/sched_small/schedule.c line 47 function peer_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 2 file verify/cbmc/sched_small/schedule.c line 47 function peer_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 3 file verify/cbmc/sched_small/schedule.c line 47 function peer_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 1 file verify/cbmc/sched_small/schedule.c line 47 function peer_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 2 file verify/cbmc/sched_small/schedule.c line 47 function peer_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 3 file verify/cbmc/sched_small/schedule.c line 47 function peer_index thread 0
+Unwinding loop paxos_schedule_consistent.2 iteration 3 file verify/cbmc/sched_small/schedule.c line 219 function paxos_schedule_consistent thread 0
+Unwinding loop main.0 iteration 1 file verify/cbmc/r22_schedule.c line 183 function main thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 3 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Not unwinding loop memcmp.0 iteration 4 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop paxos_schedule_decode.0 iteration 1 file verify/cbmc/sched_small/schedule.c line 73 function paxos_schedule_decode thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 3 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Not unwinding loop memcmp.0 iteration 4 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop paxos_schedule_decode.0 iteration 2 file verify/cbmc/sched_small/schedule.c line 73 function paxos_schedule_decode thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 3 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Not unwinding loop memcmp.0 iteration 4 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop paxos_schedule_decode.0 iteration 3 file verify/cbmc/sched_small/schedule.c line 73 function paxos_schedule_decode thread 0
+Unwinding loop paxos_schedule_decode.0 iteration 4 file verify/cbmc/sched_small/schedule.c line 73 function paxos_schedule_decode thread 0
+Unwinding loop paxos_schedule_decode.0 iteration 5 file verify/cbmc/sched_small/schedule.c line 73 function paxos_schedule_decode thread 0
+Unwinding loop paxos_schedule_decode.0 iteration 6 file verify/cbmc/sched_small/schedule.c line 73 function paxos_schedule_decode thread 0
+Not unwinding loop paxos_schedule_decode.0 iteration 7 file verify/cbmc/sched_small/schedule.c line 73 function paxos_schedule_decode thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 3 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Not unwinding loop memcmp.0 iteration 4 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop paxos_schedule_decode.1 iteration 1 file verify/cbmc/sched_small/schedule.c line 80 function paxos_schedule_decode thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 3 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Not unwinding loop memcmp.0 iteration 4 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop paxos_schedule_decode.1 iteration 2 file verify/cbmc/sched_small/schedule.c line 80 function paxos_schedule_decode thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 3 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Not unwinding loop memcmp.0 iteration 4 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop paxos_schedule_decode.1 iteration 3 file verify/cbmc/sched_small/schedule.c line 80 function paxos_schedule_decode thread 0
+Unwinding loop paxos_schedule_decode.1 iteration 4 file verify/cbmc/sched_small/schedule.c line 80 function paxos_schedule_decode thread 0
+Unwinding loop paxos_schedule_decode.1 iteration 5 file verify/cbmc/sched_small/schedule.c line 80 function paxos_schedule_decode thread 0
+Unwinding loop paxos_schedule_decode.1 iteration 6 file verify/cbmc/sched_small/schedule.c line 80 function paxos_schedule_decode thread 0
+Not unwinding loop paxos_schedule_decode.1 iteration 7 file verify/cbmc/sched_small/schedule.c line 80 function paxos_schedule_decode thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop server_index.0 iteration 1 file c1/paxos.c line 384 function server_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop server_index.0 iteration 2 file c1/paxos.c line 384 function server_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop server_index.0 iteration 3 file c1/paxos.c line 384 function server_index thread 0
+Unwinding loop broadcast.0 iteration 1 file c1/paxos.c line 229 function broadcast thread 0
+Unwinding loop broadcast.0 iteration 2 file c1/paxos.c line 229 function broadcast thread 0
+Unwinding loop broadcast.0 iteration 3 file c1/paxos.c line 229 function broadcast thread 0
+Unwinding loop append_pending.0 iteration 1 file verify/cbmc/sched_small/schedule.c line 105 function append_pending thread 0
+Unwinding loop append_pending.0 iteration 2 file verify/cbmc/sched_small/schedule.c line 105 function append_pending thread 0
+Unwinding loop append_pending.0 iteration 3 file verify/cbmc/sched_small/schedule.c line 105 function append_pending thread 0
+Not unwinding loop append_pending.0 iteration 4 file verify/cbmc/sched_small/schedule.c line 105 function append_pending thread 0
+Unwinding loop paxos_successors_free.0 iteration 1 file c1/paxos.c line 156 function paxos_successors_free thread 0
+Unwinding loop paxos_successors_free.0 iteration 2 file c1/paxos.c line 156 function paxos_successors_free thread 0
+Unwinding loop r22_step.0 iteration 1 file verify/cbmc/r22_schedule.c line 139 function r22_step thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 1 file verify/cbmc/sched_small/schedule.c line 47 function peer_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop server_index.0 iteration 1 file c1/paxos.c line 384 function server_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop server_index.0 iteration 2 file c1/paxos.c line 384 function server_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop server_index.0 iteration 3 file c1/paxos.c line 384 function server_index thread 0
+Unwinding loop broadcast.0 iteration 1 file c1/paxos.c line 229 function broadcast thread 0
+Unwinding loop broadcast.0 iteration 2 file c1/paxos.c line 229 function broadcast thread 0
+Unwinding loop broadcast.0 iteration 3 file c1/paxos.c line 229 function broadcast thread 0
+Unwinding loop append_pending.0 iteration 1 file verify/cbmc/sched_small/schedule.c line 105 function append_pending thread 0
+Unwinding loop append_pending.0 iteration 2 file verify/cbmc/sched_small/schedule.c line 105 function append_pending thread 0
+Unwinding loop append_pending.0 iteration 3 file verify/cbmc/sched_small/schedule.c line 105 function append_pending thread 0
+Not unwinding loop append_pending.0 iteration 4 file verify/cbmc/sched_small/schedule.c line 105 function append_pending thread 0
+Unwinding loop paxos_successors_free.0 iteration 1 file c1/paxos.c line 156 function paxos_successors_free thread 0
+Unwinding loop paxos_successors_free.0 iteration 2 file c1/paxos.c line 156 function paxos_successors_free thread 0
+Unwinding loop r22_step.0 iteration 2 file verify/cbmc/r22_schedule.c line 139 function r22_step thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 1 file verify/cbmc/sched_small/schedule.c line 47 function peer_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 2 file verify/cbmc/sched_small/schedule.c line 47 function peer_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop server_index.0 iteration 1 file c1/paxos.c line 384 function server_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop server_index.0 iteration 2 file c1/paxos.c line 384 function server_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop server_index.0 iteration 3 file c1/paxos.c line 384 function server_index thread 0
+Unwinding loop broadcast.0 iteration 1 file c1/paxos.c line 229 function broadcast thread 0
+Unwinding loop broadcast.0 iteration 2 file c1/paxos.c line 229 function broadcast thread 0
+Unwinding loop broadcast.0 iteration 3 file c1/paxos.c line 229 function broadcast thread 0
+Unwinding loop append_pending.0 iteration 1 file verify/cbmc/sched_small/schedule.c line 105 function append_pending thread 0
+Unwinding loop append_pending.0 iteration 2 file verify/cbmc/sched_small/schedule.c line 105 function append_pending thread 0
+Unwinding loop append_pending.0 iteration 3 file verify/cbmc/sched_small/schedule.c line 105 function append_pending thread 0
+Not unwinding loop append_pending.0 iteration 4 file verify/cbmc/sched_small/schedule.c line 105 function append_pending thread 0
+Unwinding loop paxos_successors_free.0 iteration 1 file c1/paxos.c line 156 function paxos_successors_free thread 0
+Unwinding loop paxos_successors_free.0 iteration 2 file c1/paxos.c line 156 function paxos_successors_free thread 0
+Unwinding loop r22_step.0 iteration 3 file verify/cbmc/r22_schedule.c line 139 function r22_step thread 0
+Unwinding loop r22_step.1 iteration 1 file verify/cbmc/r22_schedule.c line 129 function r22_step thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop server_index.0 iteration 1 file c1/paxos.c line 384 function server_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop server_index.0 iteration 2 file c1/paxos.c line 384 function server_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop server_index.0 iteration 3 file c1/paxos.c line 384 function server_index thread 0
+Unwinding loop broadcast.0 iteration 1 file c1/paxos.c line 229 function broadcast thread 0
+Unwinding loop broadcast.0 iteration 2 file c1/paxos.c line 229 function broadcast thread 0
+Unwinding loop broadcast.0 iteration 3 file c1/paxos.c line 229 function broadcast thread 0
+Unwinding loop append_pending.0 iteration 1 file verify/cbmc/sched_small/schedule.c line 105 function append_pending thread 0
+Unwinding loop append_pending.0 iteration 2 file verify/cbmc/sched_small/schedule.c line 105 function append_pending thread 0
+Unwinding loop append_pending.0 iteration 3 file verify/cbmc/sched_small/schedule.c line 105 function append_pending thread 0
+Not unwinding loop append_pending.0 iteration 4 file verify/cbmc/sched_small/schedule.c line 105 function append_pending thread 0
+Unwinding loop paxos_successors_free.0 iteration 1 file c1/paxos.c line 156 function paxos_successors_free thread 0
+Unwinding loop paxos_successors_free.0 iteration 2 file c1/paxos.c line 156 function paxos_successors_free thread 0
+Unwinding loop r22_step.0 iteration 1 file verify/cbmc/r22_schedule.c line 139 function r22_step thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 1 file verify/cbmc/sched_small/schedule.c line 47 function peer_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop server_index.0 iteration 1 file c1/paxos.c line 384 function server_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop server_index.0 iteration 2 file c1/paxos.c line 384 function server_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop server_index.0 iteration 3 file c1/paxos.c line 384 function server_index thread 0
+Unwinding loop broadcast.0 iteration 1 file c1/paxos.c line 229 function broadcast thread 0
+Unwinding loop broadcast.0 iteration 2 file c1/paxos.c line 229 function broadcast thread 0
+Unwinding loop broadcast.0 iteration 3 file c1/paxos.c line 229 function broadcast thread 0
+Unwinding loop append_pending.0 iteration 1 file verify/cbmc/sched_small/schedule.c line 105 function append_pending thread 0
+Unwinding loop append_pending.0 iteration 2 file verify/cbmc/sched_small/schedule.c line 105 function append_pending thread 0
+Unwinding loop append_pending.0 iteration 3 file verify/cbmc/sched_small/schedule.c line 105 function append_pending thread 0
+Not unwinding loop append_pending.0 iteration 4 file verify/cbmc/sched_small/schedule.c line 105 function append_pending thread 0
+Unwinding loop paxos_successors_free.0 iteration 1 file c1/paxos.c line 156 function paxos_successors_free thread 0
+Unwinding loop paxos_successors_free.0 iteration 2 file c1/paxos.c line 156 function paxos_successors_free thread 0
+Unwinding loop r22_step.0 iteration 2 file verify/cbmc/r22_schedule.c line 139 function r22_step thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 1 file verify/cbmc/sched_small/schedule.c line 47 function peer_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 2 file verify/cbmc/sched_small/schedule.c line 47 function peer_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop server_index.0 iteration 1 file c1/paxos.c line 384 function server_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop server_index.0 iteration 2 file c1/paxos.c line 384 function server_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop server_index.0 iteration 3 file c1/paxos.c line 384 function server_index thread 0
+Unwinding loop broadcast.0 iteration 1 file c1/paxos.c line 229 function broadcast thread 0
+Unwinding loop broadcast.0 iteration 2 file c1/paxos.c line 229 function broadcast thread 0
+Unwinding loop broadcast.0 iteration 3 file c1/paxos.c line 229 function broadcast thread 0
+Unwinding loop append_pending.0 iteration 1 file verify/cbmc/sched_small/schedule.c line 105 function append_pending thread 0
+Unwinding loop append_pending.0 iteration 2 file verify/cbmc/sched_small/schedule.c line 105 function append_pending thread 0
+Unwinding loop append_pending.0 iteration 3 file verify/cbmc/sched_small/schedule.c line 105 function append_pending thread 0
+Not unwinding loop append_pending.0 iteration 4 file verify/cbmc/sched_small/schedule.c line 105 function append_pending thread 0
+Unwinding loop paxos_successors_free.0 iteration 1 file c1/paxos.c line 156 function paxos_successors_free thread 0
+Unwinding loop paxos_successors_free.0 iteration 2 file c1/paxos.c line 156 function paxos_successors_free thread 0
+Unwinding loop r22_step.0 iteration 3 file verify/cbmc/r22_schedule.c line 139 function r22_step thread 0
+Unwinding loop r22_step.1 iteration 2 file verify/cbmc/r22_schedule.c line 129 function r22_step thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop server_index.0 iteration 1 file c1/paxos.c line 384 function server_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop server_index.0 iteration 2 file c1/paxos.c line 384 function server_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop server_index.0 iteration 3 file c1/paxos.c line 384 function server_index thread 0
+Unwinding loop broadcast.0 iteration 1 file c1/paxos.c line 229 function broadcast thread 0
+Unwinding loop broadcast.0 iteration 2 file c1/paxos.c line 229 function broadcast thread 0
+Unwinding loop broadcast.0 iteration 3 file c1/paxos.c line 229 function broadcast thread 0
+Unwinding loop append_pending.0 iteration 1 file verify/cbmc/sched_small/schedule.c line 105 function append_pending thread 0
+Unwinding loop append_pending.0 iteration 2 file verify/cbmc/sched_small/schedule.c line 105 function append_pending thread 0
+Unwinding loop append_pending.0 iteration 3 file verify/cbmc/sched_small/schedule.c line 105 function append_pending thread 0
+Not unwinding loop append_pending.0 iteration 4 file verify/cbmc/sched_small/schedule.c line 105 function append_pending thread 0
+Unwinding loop paxos_successors_free.0 iteration 1 file c1/paxos.c line 156 function paxos_successors_free thread 0
+Unwinding loop paxos_successors_free.0 iteration 2 file c1/paxos.c line 156 function paxos_successors_free thread 0
+Unwinding loop r22_step.0 iteration 1 file verify/cbmc/r22_schedule.c line 139 function r22_step thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 1 file verify/cbmc/sched_small/schedule.c line 47 function peer_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop server_index.0 iteration 1 file c1/paxos.c line 384 function server_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop server_index.0 iteration 2 file c1/paxos.c line 384 function server_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop server_index.0 iteration 3 file c1/paxos.c line 384 function server_index thread 0
+Unwinding loop broadcast.0 iteration 1 file c1/paxos.c line 229 function broadcast thread 0
+Unwinding loop broadcast.0 iteration 2 file c1/paxos.c line 229 function broadcast thread 0
+Unwinding loop broadcast.0 iteration 3 file c1/paxos.c line 229 function broadcast thread 0
+Unwinding loop append_pending.0 iteration 1 file verify/cbmc/sched_small/schedule.c line 105 function append_pending thread 0
+Unwinding loop append_pending.0 iteration 2 file verify/cbmc/sched_small/schedule.c line 105 function append_pending thread 0
+Unwinding loop append_pending.0 iteration 3 file verify/cbmc/sched_small/schedule.c line 105 function append_pending thread 0
+Not unwinding loop append_pending.0 iteration 4 file verify/cbmc/sched_small/schedule.c line 105 function append_pending thread 0
+Unwinding loop paxos_successors_free.0 iteration 1 file c1/paxos.c line 156 function paxos_successors_free thread 0
+Unwinding loop paxos_successors_free.0 iteration 2 file c1/paxos.c line 156 function paxos_successors_free thread 0
+Unwinding loop r22_step.0 iteration 2 file verify/cbmc/r22_schedule.c line 139 function r22_step thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 1 file verify/cbmc/sched_small/schedule.c line 47 function peer_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 2 file verify/cbmc/sched_small/schedule.c line 47 function peer_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop server_index.0 iteration 1 file c1/paxos.c line 384 function server_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop server_index.0 iteration 2 file c1/paxos.c line 384 function server_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop server_index.0 iteration 3 file c1/paxos.c line 384 function server_index thread 0
+Unwinding loop broadcast.0 iteration 1 file c1/paxos.c line 229 function broadcast thread 0
+Unwinding loop broadcast.0 iteration 2 file c1/paxos.c line 229 function broadcast thread 0
+Unwinding loop broadcast.0 iteration 3 file c1/paxos.c line 229 function broadcast thread 0
+Unwinding loop append_pending.0 iteration 1 file verify/cbmc/sched_small/schedule.c line 105 function append_pending thread 0
+Unwinding loop append_pending.0 iteration 2 file verify/cbmc/sched_small/schedule.c line 105 function append_pending thread 0
+Unwinding loop append_pending.0 iteration 3 file verify/cbmc/sched_small/schedule.c line 105 function append_pending thread 0
+Not unwinding loop append_pending.0 iteration 4 file verify/cbmc/sched_small/schedule.c line 105 function append_pending thread 0
+Unwinding loop paxos_successors_free.0 iteration 1 file c1/paxos.c line 156 function paxos_successors_free thread 0
+Unwinding loop paxos_successors_free.0 iteration 2 file c1/paxos.c line 156 function paxos_successors_free thread 0
+Unwinding loop r22_step.0 iteration 3 file verify/cbmc/r22_schedule.c line 139 function r22_step thread 0
+Unwinding loop r22_step.1 iteration 3 file verify/cbmc/r22_schedule.c line 129 function r22_step thread 0
+Unwinding loop r22_step.2 iteration 1 file verify/cbmc/r22_schedule.c line 121 function r22_step thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop server_index.0 iteration 1 file c1/paxos.c line 384 function server_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop server_index.0 iteration 2 file c1/paxos.c line 384 function server_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop server_index.0 iteration 3 file c1/paxos.c line 384 function server_index thread 0
+Unwinding loop broadcast.0 iteration 1 file c1/paxos.c line 229 function broadcast thread 0
+Unwinding loop broadcast.0 iteration 2 file c1/paxos.c line 229 function broadcast thread 0
+Unwinding loop broadcast.0 iteration 3 file c1/paxos.c line 229 function broadcast thread 0
+Unwinding loop append_pending.0 iteration 1 file verify/cbmc/sched_small/schedule.c line 105 function append_pending thread 0
+Unwinding loop append_pending.0 iteration 2 file verify/cbmc/sched_small/schedule.c line 105 function append_pending thread 0
+Unwinding loop append_pending.0 iteration 3 file verify/cbmc/sched_small/schedule.c line 105 function append_pending thread 0
+Not unwinding loop append_pending.0 iteration 4 file verify/cbmc/sched_small/schedule.c line 105 function append_pending thread 0
+Unwinding loop paxos_successors_free.0 iteration 1 file c1/paxos.c line 156 function paxos_successors_free thread 0
+Unwinding loop paxos_successors_free.0 iteration 2 file c1/paxos.c line 156 function paxos_successors_free thread 0
+Unwinding loop r22_step.0 iteration 1 file verify/cbmc/r22_schedule.c line 139 function r22_step thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 1 file verify/cbmc/sched_small/schedule.c line 47 function peer_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop server_index.0 iteration 1 file c1/paxos.c line 384 function server_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop server_index.0 iteration 2 file c1/paxos.c line 384 function server_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop server_index.0 iteration 3 file c1/paxos.c line 384 function server_index thread 0
+Unwinding loop broadcast.0 iteration 1 file c1/paxos.c line 229 function broadcast thread 0
+Unwinding loop broadcast.0 iteration 2 file c1/paxos.c line 229 function broadcast thread 0
+Unwinding loop broadcast.0 iteration 3 file c1/paxos.c line 229 function broadcast thread 0
+Unwinding loop append_pending.0 iteration 1 file verify/cbmc/sched_small/schedule.c line 105 function append_pending thread 0
+Unwinding loop append_pending.0 iteration 2 file verify/cbmc/sched_small/schedule.c line 105 function append_pending thread 0
+Unwinding loop append_pending.0 iteration 3 file verify/cbmc/sched_small/schedule.c line 105 function append_pending thread 0
+Not unwinding loop append_pending.0 iteration 4 file verify/cbmc/sched_small/schedule.c line 105 function append_pending thread 0
+Unwinding loop paxos_successors_free.0 iteration 1 file c1/paxos.c line 156 function paxos_successors_free thread 0
+Unwinding loop paxos_successors_free.0 iteration 2 file c1/paxos.c line 156 function paxos_successors_free thread 0
+Unwinding loop r22_step.0 iteration 2 file verify/cbmc/r22_schedule.c line 139 function r22_step thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 1 file verify/cbmc/sched_small/schedule.c line 47 function peer_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 2 file verify/cbmc/sched_small/schedule.c line 47 function peer_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop server_index.0 iteration 1 file c1/paxos.c line 384 function server_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop server_index.0 iteration 2 file c1/paxos.c line 384 function server_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop server_index.0 iteration 3 file c1/paxos.c line 384 function server_index thread 0
+Unwinding loop broadcast.0 iteration 1 file c1/paxos.c line 229 function broadcast thread 0
+Unwinding loop broadcast.0 iteration 2 file c1/paxos.c line 229 function broadcast thread 0
+Unwinding loop broadcast.0 iteration 3 file c1/paxos.c line 229 function broadcast thread 0
+Unwinding loop append_pending.0 iteration 1 file verify/cbmc/sched_small/schedule.c line 105 function append_pending thread 0
+Unwinding loop append_pending.0 iteration 2 file verify/cbmc/sched_small/schedule.c line 105 function append_pending thread 0
+Unwinding loop append_pending.0 iteration 3 file verify/cbmc/sched_small/schedule.c line 105 function append_pending thread 0
+Not unwinding loop append_pending.0 iteration 4 file verify/cbmc/sched_small/schedule.c line 105 function append_pending thread 0
+Unwinding loop paxos_successors_free.0 iteration 1 file c1/paxos.c line 156 function paxos_successors_free thread 0
+Unwinding loop paxos_successors_free.0 iteration 2 file c1/paxos.c line 156 function paxos_successors_free thread 0
+Unwinding loop r22_step.0 iteration 3 file verify/cbmc/r22_schedule.c line 139 function r22_step thread 0
+Unwinding loop r22_step.1 iteration 1 file verify/cbmc/r22_schedule.c line 129 function r22_step thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop server_index.0 iteration 1 file c1/paxos.c line 384 function server_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop server_index.0 iteration 2 file c1/paxos.c line 384 function server_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop server_index.0 iteration 3 file c1/paxos.c line 384 function server_index thread 0
+Unwinding loop broadcast.0 iteration 1 file c1/paxos.c line 229 function broadcast thread 0
+Unwinding loop broadcast.0 iteration 2 file c1/paxos.c line 229 function broadcast thread 0
+Unwinding loop broadcast.0 iteration 3 file c1/paxos.c line 229 function broadcast thread 0
+Unwinding loop append_pending.0 iteration 1 file verify/cbmc/sched_small/schedule.c line 105 function append_pending thread 0
+Unwinding loop append_pending.0 iteration 2 file verify/cbmc/sched_small/schedule.c line 105 function append_pending thread 0
+Unwinding loop append_pending.0 iteration 3 file verify/cbmc/sched_small/schedule.c line 105 function append_pending thread 0
+Not unwinding loop append_pending.0 iteration 4 file verify/cbmc/sched_small/schedule.c line 105 function append_pending thread 0
+Unwinding loop paxos_successors_free.0 iteration 1 file c1/paxos.c line 156 function paxos_successors_free thread 0
+Unwinding loop paxos_successors_free.0 iteration 2 file c1/paxos.c line 156 function paxos_successors_free thread 0
+Unwinding loop r22_step.0 iteration 1 file verify/cbmc/r22_schedule.c line 139 function r22_step thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 1 file verify/cbmc/sched_small/schedule.c line 47 function peer_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop server_index.0 iteration 1 file c1/paxos.c line 384 function server_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop server_index.0 iteration 2 file c1/paxos.c line 384 function server_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop server_index.0 iteration 3 file c1/paxos.c line 384 function server_index thread 0
+Unwinding loop broadcast.0 iteration 1 file c1/paxos.c line 229 function broadcast thread 0
+Unwinding loop broadcast.0 iteration 2 file c1/paxos.c line 229 function broadcast thread 0
+Unwinding loop broadcast.0 iteration 3 file c1/paxos.c line 229 function broadcast thread 0
+Unwinding loop append_pending.0 iteration 1 file verify/cbmc/sched_small/schedule.c line 105 function append_pending thread 0
+Unwinding loop append_pending.0 iteration 2 file verify/cbmc/sched_small/schedule.c line 105 function append_pending thread 0
+Unwinding loop append_pending.0 iteration 3 file verify/cbmc/sched_small/schedule.c line 105 function append_pending thread 0
+Not unwinding loop append_pending.0 iteration 4 file verify/cbmc/sched_small/schedule.c line 105 function append_pending thread 0
+Unwinding loop paxos_successors_free.0 iteration 1 file c1/paxos.c line 156 function paxos_successors_free thread 0
+Unwinding loop paxos_successors_free.0 iteration 2 file c1/paxos.c line 156 function paxos_successors_free thread 0
+Unwinding loop r22_step.0 iteration 2 file verify/cbmc/r22_schedule.c line 139 function r22_step thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 1 file verify/cbmc/sched_small/schedule.c line 47 function peer_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 2 file verify/cbmc/sched_small/schedule.c line 47 function peer_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop server_index.0 iteration 1 file c1/paxos.c line 384 function server_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop server_index.0 iteration 2 file c1/paxos.c line 384 function server_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop server_index.0 iteration 3 file c1/paxos.c line 384 function server_index thread 0
+Unwinding loop broadcast.0 iteration 1 file c1/paxos.c line 229 function broadcast thread 0
+Unwinding loop broadcast.0 iteration 2 file c1/paxos.c line 229 function broadcast thread 0
+Unwinding loop broadcast.0 iteration 3 file c1/paxos.c line 229 function broadcast thread 0
+Unwinding loop append_pending.0 iteration 1 file verify/cbmc/sched_small/schedule.c line 105 function append_pending thread 0
+Unwinding loop append_pending.0 iteration 2 file verify/cbmc/sched_small/schedule.c line 105 function append_pending thread 0
+Unwinding loop append_pending.0 iteration 3 file verify/cbmc/sched_small/schedule.c line 105 function append_pending thread 0
+Not unwinding loop append_pending.0 iteration 4 file verify/cbmc/sched_small/schedule.c line 105 function append_pending thread 0
+Unwinding loop paxos_successors_free.0 iteration 1 file c1/paxos.c line 156 function paxos_successors_free thread 0
+Unwinding loop paxos_successors_free.0 iteration 2 file c1/paxos.c line 156 function paxos_successors_free thread 0
+Unwinding loop r22_step.0 iteration 3 file verify/cbmc/r22_schedule.c line 139 function r22_step thread 0
+Unwinding loop r22_step.1 iteration 2 file verify/cbmc/r22_schedule.c line 129 function r22_step thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop server_index.0 iteration 1 file c1/paxos.c line 384 function server_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop server_index.0 iteration 2 file c1/paxos.c line 384 function server_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop server_index.0 iteration 3 file c1/paxos.c line 384 function server_index thread 0
+Unwinding loop broadcast.0 iteration 1 file c1/paxos.c line 229 function broadcast thread 0
+Unwinding loop broadcast.0 iteration 2 file c1/paxos.c line 229 function broadcast thread 0
+Unwinding loop broadcast.0 iteration 3 file c1/paxos.c line 229 function broadcast thread 0
+Unwinding loop append_pending.0 iteration 1 file verify/cbmc/sched_small/schedule.c line 105 function append_pending thread 0
+Unwinding loop append_pending.0 iteration 2 file verify/cbmc/sched_small/schedule.c line 105 function append_pending thread 0
+Unwinding loop append_pending.0 iteration 3 file verify/cbmc/sched_small/schedule.c line 105 function append_pending thread 0
+Not unwinding loop append_pending.0 iteration 4 file verify/cbmc/sched_small/schedule.c line 105 function append_pending thread 0
+Unwinding loop paxos_successors_free.0 iteration 1 file c1/paxos.c line 156 function paxos_successors_free thread 0
+Unwinding loop paxos_successors_free.0 iteration 2 file c1/paxos.c line 156 function paxos_successors_free thread 0
+Unwinding loop r22_step.0 iteration 1 file verify/cbmc/r22_schedule.c line 139 function r22_step thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 1 file verify/cbmc/sched_small/schedule.c line 47 function peer_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop server_index.0 iteration 1 file c1/paxos.c line 384 function server_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop server_index.0 iteration 2 file c1/paxos.c line 384 function server_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop server_index.0 iteration 3 file c1/paxos.c line 384 function server_index thread 0
+Unwinding loop broadcast.0 iteration 1 file c1/paxos.c line 229 function broadcast thread 0
+Unwinding loop broadcast.0 iteration 2 file c1/paxos.c line 229 function broadcast thread 0
+Unwinding loop broadcast.0 iteration 3 file c1/paxos.c line 229 function broadcast thread 0
+Unwinding loop append_pending.0 iteration 1 file verify/cbmc/sched_small/schedule.c line 105 function append_pending thread 0
+Unwinding loop append_pending.0 iteration 2 file verify/cbmc/sched_small/schedule.c line 105 function append_pending thread 0
+Unwinding loop append_pending.0 iteration 3 file verify/cbmc/sched_small/schedule.c line 105 function append_pending thread 0
+Not unwinding loop append_pending.0 iteration 4 file verify/cbmc/sched_small/schedule.c line 105 function append_pending thread 0
+Unwinding loop paxos_successors_free.0 iteration 1 file c1/paxos.c line 156 function paxos_successors_free thread 0
+Unwinding loop paxos_successors_free.0 iteration 2 file c1/paxos.c line 156 function paxos_successors_free thread 0
+Unwinding loop r22_step.0 iteration 2 file verify/cbmc/r22_schedule.c line 139 function r22_step thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 1 file verify/cbmc/sched_small/schedule.c line 47 function peer_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 2 file verify/cbmc/sched_small/schedule.c line 47 function peer_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop server_index.0 iteration 1 file c1/paxos.c line 384 function server_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop server_index.0 iteration 2 file c1/paxos.c line 384 function server_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop server_index.0 iteration 3 file c1/paxos.c line 384 function server_index thread 0
+Unwinding loop broadcast.0 iteration 1 file c1/paxos.c line 229 function broadcast thread 0
+Unwinding loop broadcast.0 iteration 2 file c1/paxos.c line 229 function broadcast thread 0
+Unwinding loop broadcast.0 iteration 3 file c1/paxos.c line 229 function broadcast thread 0
+Unwinding loop append_pending.0 iteration 1 file verify/cbmc/sched_small/schedule.c line 105 function append_pending thread 0
+Unwinding loop append_pending.0 iteration 2 file verify/cbmc/sched_small/schedule.c line 105 function append_pending thread 0
+Unwinding loop append_pending.0 iteration 3 file verify/cbmc/sched_small/schedule.c line 105 function append_pending thread 0
+Not unwinding loop append_pending.0 iteration 4 file verify/cbmc/sched_small/schedule.c line 105 function append_pending thread 0
+Unwinding loop paxos_successors_free.0 iteration 1 file c1/paxos.c line 156 function paxos_successors_free thread 0
+Unwinding loop paxos_successors_free.0 iteration 2 file c1/paxos.c line 156 function paxos_successors_free thread 0
+Unwinding loop r22_step.0 iteration 3 file verify/cbmc/r22_schedule.c line 139 function r22_step thread 0
+Unwinding loop r22_step.1 iteration 3 file verify/cbmc/r22_schedule.c line 129 function r22_step thread 0
+Unwinding loop r22_step.2 iteration 2 file verify/cbmc/r22_schedule.c line 121 function r22_step thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 3 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Not unwinding loop memcmp.0 iteration 4 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop r22_step.1 iteration 1 file verify/cbmc/r22_schedule.c line 129 function r22_step thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 3 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Not unwinding loop memcmp.0 iteration 4 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop r22_step.1 iteration 2 file verify/cbmc/r22_schedule.c line 129 function r22_step thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 3 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Not unwinding loop memcmp.0 iteration 4 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop r22_step.1 iteration 3 file verify/cbmc/r22_schedule.c line 129 function r22_step thread 0
+Unwinding loop r22_step.2 iteration 3 file verify/cbmc/r22_schedule.c line 121 function r22_step thread 0
+Unwinding loop broadcast.0 iteration 1 file c1/paxos.c line 229 function broadcast thread 0
+Unwinding loop broadcast.0 iteration 2 file c1/paxos.c line 229 function broadcast thread 0
+Unwinding loop broadcast.0 iteration 3 file c1/paxos.c line 229 function broadcast thread 0
+Unwinding loop append_pending.0 iteration 1 file verify/cbmc/sched_small/schedule.c line 105 function append_pending thread 0
+Unwinding loop append_pending.0 iteration 2 file verify/cbmc/sched_small/schedule.c line 105 function append_pending thread 0
+Unwinding loop append_pending.0 iteration 3 file verify/cbmc/sched_small/schedule.c line 105 function append_pending thread 0
+Unwinding loop paxos_successors_free.0 iteration 1 file c1/paxos.c line 156 function paxos_successors_free thread 0
+Unwinding loop r22_step.1 iteration 1 file verify/cbmc/r22_schedule.c line 129 function r22_step thread 0
+Unwinding loop broadcast.0 iteration 1 file c1/paxos.c line 229 function broadcast thread 0
+Unwinding loop broadcast.0 iteration 2 file c1/paxos.c line 229 function broadcast thread 0
+Unwinding loop broadcast.0 iteration 3 file c1/paxos.c line 229 function broadcast thread 0
+Unwinding loop append_pending.0 iteration 1 file verify/cbmc/sched_small/schedule.c line 105 function append_pending thread 0
+Unwinding loop append_pending.0 iteration 2 file verify/cbmc/sched_small/schedule.c line 105 function append_pending thread 0
+Unwinding loop append_pending.0 iteration 3 file verify/cbmc/sched_small/schedule.c line 105 function append_pending thread 0
+Not unwinding loop append_pending.0 iteration 4 file verify/cbmc/sched_small/schedule.c line 105 function append_pending thread 0
+Unwinding loop paxos_successors_free.0 iteration 1 file c1/paxos.c line 156 function paxos_successors_free thread 0
+Unwinding loop r22_step.1 iteration 2 file verify/cbmc/r22_schedule.c line 129 function r22_step thread 0
+Unwinding loop broadcast.0 iteration 1 file c1/paxos.c line 229 function broadcast thread 0
+Unwinding loop broadcast.0 iteration 2 file c1/paxos.c line 229 function broadcast thread 0
+Unwinding loop broadcast.0 iteration 3 file c1/paxos.c line 229 function broadcast thread 0
+Unwinding loop append_pending.0 iteration 1 file verify/cbmc/sched_small/schedule.c line 105 function append_pending thread 0
+Unwinding loop append_pending.0 iteration 2 file verify/cbmc/sched_small/schedule.c line 105 function append_pending thread 0
+Unwinding loop append_pending.0 iteration 3 file verify/cbmc/sched_small/schedule.c line 105 function append_pending thread 0
+Not unwinding loop append_pending.0 iteration 4 file verify/cbmc/sched_small/schedule.c line 105 function append_pending thread 0
+Unwinding loop paxos_successors_free.0 iteration 1 file c1/paxos.c line 156 function paxos_successors_free thread 0
+Unwinding loop r22_step.1 iteration 3 file verify/cbmc/r22_schedule.c line 129 function r22_step thread 0
+Unwinding loop r22_step.2 iteration 4 file verify/cbmc/r22_schedule.c line 121 function r22_step thread 0
+Unwinding loop strlen.0 iteration 1 file <builtin-library-strlen> line 18 function strlen thread 0
+Unwinding loop strlen.0 iteration 2 file <builtin-library-strlen> line 18 function strlen thread 0
+Unwinding loop broadcast.0 iteration 1 file c1/paxos.c line 229 function broadcast thread 0
+Unwinding loop broadcast.0 iteration 2 file c1/paxos.c line 229 function broadcast thread 0
+Unwinding loop broadcast.0 iteration 3 file c1/paxos.c line 229 function broadcast thread 0
+Unwinding loop append_pending.0 iteration 1 file verify/cbmc/sched_small/schedule.c line 105 function append_pending thread 0
+Unwinding loop append_pending.0 iteration 2 file verify/cbmc/sched_small/schedule.c line 105 function append_pending thread 0
+Unwinding loop append_pending.0 iteration 3 file verify/cbmc/sched_small/schedule.c line 105 function append_pending thread 0
+Unwinding loop r22_step.1 iteration 1 file verify/cbmc/r22_schedule.c line 129 function r22_step thread 0
+Unwinding loop strlen.0 iteration 1 file <builtin-library-strlen> line 18 function strlen thread 0
+Unwinding loop strlen.0 iteration 2 file <builtin-library-strlen> line 18 function strlen thread 0
+Unwinding loop broadcast.0 iteration 1 file c1/paxos.c line 229 function broadcast thread 0
+Unwinding loop broadcast.0 iteration 2 file c1/paxos.c line 229 function broadcast thread 0
+Unwinding loop broadcast.0 iteration 3 file c1/paxos.c line 229 function broadcast thread 0
+Unwinding loop append_pending.0 iteration 1 file verify/cbmc/sched_small/schedule.c line 105 function append_pending thread 0
+Unwinding loop append_pending.0 iteration 2 file verify/cbmc/sched_small/schedule.c line 105 function append_pending thread 0
+Unwinding loop append_pending.0 iteration 3 file verify/cbmc/sched_small/schedule.c line 105 function append_pending thread 0
+Unwinding loop r22_step.1 iteration 2 file verify/cbmc/r22_schedule.c line 129 function r22_step thread 0
+Unwinding loop strlen.0 iteration 1 file <builtin-library-strlen> line 18 function strlen thread 0
+Unwinding loop strlen.0 iteration 2 file <builtin-library-strlen> line 18 function strlen thread 0
+Unwinding loop broadcast.0 iteration 1 file c1/paxos.c line 229 function broadcast thread 0
+Unwinding loop broadcast.0 iteration 2 file c1/paxos.c line 229 function broadcast thread 0
+Unwinding loop broadcast.0 iteration 3 file c1/paxos.c line 229 function broadcast thread 0
+Unwinding loop append_pending.0 iteration 1 file verify/cbmc/sched_small/schedule.c line 105 function append_pending thread 0
+Unwinding loop append_pending.0 iteration 2 file verify/cbmc/sched_small/schedule.c line 105 function append_pending thread 0
+Unwinding loop append_pending.0 iteration 3 file verify/cbmc/sched_small/schedule.c line 105 function append_pending thread 0
+Unwinding loop r22_step.1 iteration 3 file verify/cbmc/r22_schedule.c line 129 function r22_step thread 0
+Unwinding loop r22_step.2 iteration 5 file verify/cbmc/r22_schedule.c line 121 function r22_step thread 0
+Unwinding loop strlen.0 iteration 1 file <builtin-library-strlen> line 18 function strlen thread 0
+Unwinding loop strlen.0 iteration 2 file <builtin-library-strlen> line 18 function strlen thread 0
+Unwinding loop broadcast.0 iteration 1 file c1/paxos.c line 229 function broadcast thread 0
+Unwinding loop broadcast.0 iteration 2 file c1/paxos.c line 229 function broadcast thread 0
+Unwinding loop broadcast.0 iteration 3 file c1/paxos.c line 229 function broadcast thread 0
+Unwinding loop append_pending.0 iteration 1 file verify/cbmc/sched_small/schedule.c line 105 function append_pending thread 0
+Unwinding loop append_pending.0 iteration 2 file verify/cbmc/sched_small/schedule.c line 105 function append_pending thread 0
+Unwinding loop append_pending.0 iteration 3 file verify/cbmc/sched_small/schedule.c line 105 function append_pending thread 0
+Unwinding loop r22_step.1 iteration 1 file verify/cbmc/r22_schedule.c line 129 function r22_step thread 0
+Unwinding loop strlen.0 iteration 1 file <builtin-library-strlen> line 18 function strlen thread 0
+Unwinding loop strlen.0 iteration 2 file <builtin-library-strlen> line 18 function strlen thread 0
+Unwinding loop broadcast.0 iteration 1 file c1/paxos.c line 229 function broadcast thread 0
+Unwinding loop broadcast.0 iteration 2 file c1/paxos.c line 229 function broadcast thread 0
+Unwinding loop broadcast.0 iteration 3 file c1/paxos.c line 229 function broadcast thread 0
+Unwinding loop append_pending.0 iteration 1 file verify/cbmc/sched_small/schedule.c line 105 function append_pending thread 0
+Unwinding loop append_pending.0 iteration 2 file verify/cbmc/sched_small/schedule.c line 105 function append_pending thread 0
+Unwinding loop append_pending.0 iteration 3 file verify/cbmc/sched_small/schedule.c line 105 function append_pending thread 0
+Unwinding loop r22_step.1 iteration 2 file verify/cbmc/r22_schedule.c line 129 function r22_step thread 0
+Unwinding loop strlen.0 iteration 1 file <builtin-library-strlen> line 18 function strlen thread 0
+Unwinding loop strlen.0 iteration 2 file <builtin-library-strlen> line 18 function strlen thread 0
+Unwinding loop broadcast.0 iteration 1 file c1/paxos.c line 229 function broadcast thread 0
+Unwinding loop broadcast.0 iteration 2 file c1/paxos.c line 229 function broadcast thread 0
+Unwinding loop broadcast.0 iteration 3 file c1/paxos.c line 229 function broadcast thread 0
+Unwinding loop append_pending.0 iteration 1 file verify/cbmc/sched_small/schedule.c line 105 function append_pending thread 0
+Unwinding loop append_pending.0 iteration 2 file verify/cbmc/sched_small/schedule.c line 105 function append_pending thread 0
+Unwinding loop append_pending.0 iteration 3 file verify/cbmc/sched_small/schedule.c line 105 function append_pending thread 0
+Unwinding loop r22_step.1 iteration 3 file verify/cbmc/r22_schedule.c line 129 function r22_step thread 0
+Unwinding loop r22_step.2 iteration 6 file verify/cbmc/r22_schedule.c line 121 function r22_step thread 0
+Unwinding loop paxos_schedule_consistent.0 iteration 1 file verify/cbmc/sched_small/schedule.c line 212 function paxos_schedule_consistent thread 0
+Unwinding loop paxos_schedule_consistent.0 iteration 2 file verify/cbmc/sched_small/schedule.c line 212 function paxos_schedule_consistent thread 0
+Unwinding loop paxos_schedule_consistent.0 iteration 3 file verify/cbmc/sched_small/schedule.c line 212 function paxos_schedule_consistent thread 0
+Unwinding loop paxos_schedule_consistent.1 iteration 1 file verify/cbmc/sched_small/schedule.c line 201 function paxos_schedule_consistent thread 0
+Unwinding loop paxos_schedule_consistent.0 iteration 1 file verify/cbmc/sched_small/schedule.c line 212 function paxos_schedule_consistent thread 0
+Unwinding loop paxos_schedule_consistent.0 iteration 2 file verify/cbmc/sched_small/schedule.c line 212 function paxos_schedule_consistent thread 0
+Unwinding loop paxos_schedule_consistent.0 iteration 3 file verify/cbmc/sched_small/schedule.c line 212 function paxos_schedule_consistent thread 0
+Unwinding loop paxos_schedule_consistent.1 iteration 2 file verify/cbmc/sched_small/schedule.c line 201 function paxos_schedule_consistent thread 0
+Unwinding loop paxos_schedule_consistent.0 iteration 1 file verify/cbmc/sched_small/schedule.c line 212 function paxos_schedule_consistent thread 0
+Unwinding loop paxos_schedule_consistent.0 iteration 2 file verify/cbmc/sched_small/schedule.c line 212 function paxos_schedule_consistent thread 0
+Unwinding loop paxos_schedule_consistent.0 iteration 3 file verify/cbmc/sched_small/schedule.c line 212 function paxos_schedule_consistent thread 0
+Unwinding loop paxos_schedule_consistent.1 iteration 3 file verify/cbmc/sched_small/schedule.c line 201 function paxos_schedule_consistent thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 1 file verify/cbmc/sched_small/schedule.c line 47 function peer_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 2 file verify/cbmc/sched_small/schedule.c line 47 function peer_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 3 file verify/cbmc/sched_small/schedule.c line 47 function peer_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 1 file verify/cbmc/sched_small/schedule.c line 47 function peer_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 2 file verify/cbmc/sched_small/schedule.c line 47 function peer_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 3 file verify/cbmc/sched_small/schedule.c line 47 function peer_index thread 0
+Unwinding loop paxos_schedule_consistent.2 iteration 1 file verify/cbmc/sched_small/schedule.c line 219 function paxos_schedule_consistent thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 1 file verify/cbmc/sched_small/schedule.c line 47 function peer_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 2 file verify/cbmc/sched_small/schedule.c line 47 function peer_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 3 file verify/cbmc/sched_small/schedule.c line 47 function peer_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 1 file verify/cbmc/sched_small/schedule.c line 47 function peer_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 2 file verify/cbmc/sched_small/schedule.c line 47 function peer_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 3 file verify/cbmc/sched_small/schedule.c line 47 function peer_index thread 0
+Unwinding loop paxos_schedule_consistent.2 iteration 2 file verify/cbmc/sched_small/schedule.c line 219 function paxos_schedule_consistent thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 1 file verify/cbmc/sched_small/schedule.c line 47 function peer_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 2 file verify/cbmc/sched_small/schedule.c line 47 function peer_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 3 file verify/cbmc/sched_small/schedule.c line 47 function peer_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 1 file verify/cbmc/sched_small/schedule.c line 47 function peer_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 2 file verify/cbmc/sched_small/schedule.c line 47 function peer_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 3 file verify/cbmc/sched_small/schedule.c line 47 function peer_index thread 0
+Unwinding loop paxos_schedule_consistent.2 iteration 3 file verify/cbmc/sched_small/schedule.c line 219 function paxos_schedule_consistent thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 1 file verify/cbmc/sched_small/schedule.c line 47 function peer_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 2 file verify/cbmc/sched_small/schedule.c line 47 function peer_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 3 file verify/cbmc/sched_small/schedule.c line 47 function peer_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 1 file verify/cbmc/sched_small/schedule.c line 47 function peer_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 2 file verify/cbmc/sched_small/schedule.c line 47 function peer_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 3 file verify/cbmc/sched_small/schedule.c line 47 function peer_index thread 0
+Unwinding loop paxos_schedule_consistent.2 iteration 4 file verify/cbmc/sched_small/schedule.c line 219 function paxos_schedule_consistent thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 1 file verify/cbmc/sched_small/schedule.c line 47 function peer_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 2 file verify/cbmc/sched_small/schedule.c line 47 function peer_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 3 file verify/cbmc/sched_small/schedule.c line 47 function peer_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 1 file verify/cbmc/sched_small/schedule.c line 47 function peer_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 2 file verify/cbmc/sched_small/schedule.c line 47 function peer_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 3 file verify/cbmc/sched_small/schedule.c line 47 function peer_index thread 0
+Unwinding loop paxos_schedule_consistent.2 iteration 5 file verify/cbmc/sched_small/schedule.c line 219 function paxos_schedule_consistent thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 1 file verify/cbmc/sched_small/schedule.c line 47 function peer_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 2 file verify/cbmc/sched_small/schedule.c line 47 function peer_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 3 file verify/cbmc/sched_small/schedule.c line 47 function peer_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 1 file verify/cbmc/sched_small/schedule.c line 47 function peer_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 2 file verify/cbmc/sched_small/schedule.c line 47 function peer_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 3 file verify/cbmc/sched_small/schedule.c line 47 function peer_index thread 0
+Unwinding loop paxos_schedule_consistent.2 iteration 6 file verify/cbmc/sched_small/schedule.c line 219 function paxos_schedule_consistent thread 0
+Unwinding loop main.0 iteration 2 file verify/cbmc/r22_schedule.c line 183 function main thread 0
+Unwinding loop paxos_schedule_free.0 iteration 1 file verify/cbmc/sched_small/schedule.c line 31 function paxos_schedule_free thread 0
+Unwinding loop paxos_schedule_free.0 iteration 2 file verify/cbmc/sched_small/schedule.c line 31 function paxos_schedule_free thread 0
+Unwinding loop paxos_schedule_free.0 iteration 3 file verify/cbmc/sched_small/schedule.c line 31 function paxos_schedule_free thread 0
+Runtime Symex: 34.13s
+size of program expression: 396462 steps
+Generated 16 VCC(s), 16 remaining after simplification
+Runtime Postprocess Equation: 0.0514198s
+Passing problem to propositional reduction
+converting SSA
+Runtime Convert SSA: 9.14352s
+Running propositional reduction
+Runtime Post-process: 0.946673s
+17365143 variables, 43488727 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Solver: 43.9405s
+Runtime decision procedure: 53.1159s
+Running propositional reduction
+17365144 variables, 545172 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Solver: 0.0985578s
+Runtime decision procedure: 0.098658s
+Running propositional reduction
+17365145 variables, 545172 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Solver: 0.103906s
+Runtime decision procedure: 0.10399s
+Running propositional reduction
+17365146 variables, 545172 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Solver: 0.103585s
+Runtime decision procedure: 0.103632s
+Running propositional reduction
+17365147 variables, 545172 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Solver: 0.0968194s
+Runtime decision procedure: 0.0968612s
+Running propositional reduction
+17365148 variables, 545172 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Solver: 0.0989649s
+Runtime decision procedure: 0.0990029s
+Running propositional reduction
+17365149 variables, 545172 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Solver: 0.0952733s
+Runtime decision procedure: 0.0953164s
+Running propositional reduction
+17365150 variables, 545172 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Solver: 0.0993001s
+Runtime decision procedure: 0.0993411s
+Running propositional reduction
+17365151 variables, 545171 clauses
+SAT checker: instance is UNSATISFIABLE
+Runtime Solver: 0.596969s
+Runtime decision procedure: 0.597089s
+
+** coverage results:
+[main.coverage.1] file verify/cbmc/r22_schedule.c line 218 function main condition '(signed int)event.kind == 0': SATISFIED
+[main.coverage.2] file verify/cbmc/r22_schedule.c line 219 function main condition '(signed int)event.kind == 1': SATISFIED
+[main.coverage.3] file verify/cbmc/r22_schedule.c line 220 function main condition '(signed int)event.kind == 2': SATISFIED
+[main.coverage.4] file verify/cbmc/r22_schedule.c line 221 function main condition '(signed int)event.kind == 3': SATISFIED
+[main.coverage.5] file verify/cbmc/r22_schedule.c line 222 function main condition '(signed int)event.kind == 4': SATISFIED
+[main.coverage.6] file verify/cbmc/r22_schedule.c line 223 function main condition '(signed int)event.kind == 5': SATISFIED
+[main.coverage.7] file verify/cbmc/r22_schedule.c line 224 function main condition 'schedule.pending_count == (unsigned long int)0': SATISFIED
+[main.coverage.8] file verify/cbmc/r22_schedule.c line 225 function main condition 'schedule.pending_count == (size_t)2 * (unsigned long int)3': SATISFIED
+[main.coverage.9] file verify/cbmc/r22_schedule.c line 226 function main condition 'schedule.nodes[(signed long int)1].attribute.n_p > (signed long int)0': SATISFIED
+[main.coverage.10] file verify/cbmc/r22_schedule.c line 227 function main condition '(signed int)schedule.nodes[(signed long int)2].attribute.proposer.phase == 1': SATISFIED
+[main.coverage.11] file verify/cbmc/r22_schedule.c line 228 function main condition 'schedule.nodes[(signed long int)0].attribute.proposer.response_count > (signed long int)0': FAILED
+[main.coverage.12] file verify/cbmc/r22_schedule.c line 229 function main condition '(signed int)schedule.nodes[(signed long int)0].attribute.proposer.phase == 2': FAILED
+[main.coverage.13] file verify/cbmc/r22_schedule.c line 230 function main condition 'schedule.nodes[(signed long int)1].attribute.n_a > (signed long int)0': FAILED
+[main.coverage.14] file verify/cbmc/r22_schedule.c line 231 function main condition '(signed int)schedule.nodes[(signed long int)0].attribute.proposer.phase == 3': FAILED
+[main.coverage.15] file verify/cbmc/r22_schedule.c line 232 function main condition '(signed int)schedule.nodes[(signed long int)1].attribute.agreed_value.kind != 0': FAILED
+[main.coverage.16] file verify/cbmc/r22_schedule.c line 237 function main condition '1 != 0': SATISFIED
+
+** 11 of 16 covered (68.8%)
+** Used 9 iterations

@@ -1,0 +1,4 @@
+r22_orig_split_k1            PASS                2.53s     229 MB  ** 0 of 1447 failed (1 iterations)
+r22_unwind_probe_k1          FAIL                0.45s      27 MB  ** 1 of 1447 failed (2 iterations) :: [paxos_schedule_init.unwind.0] line 17 unwinding assertion loop 0: FAILURE;
+r22_unwind_probe_k2          FAIL               38.57s    1913 MB  ** 1 of 1451 failed (2 iterations) :: [paxos_schedule_consistent.unwind.2] line 219 unwinding assertion loop 2: FAILURE;
+summary: verify/cbmc/logs/summary.tsv

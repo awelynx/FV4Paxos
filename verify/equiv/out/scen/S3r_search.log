@@ -1,0 +1,5 @@
+EQUIV_SCN name=S3r mode=full finished=true states=1114 edges=2989 expanded=1114 frontier=0 max_depth=22 max_pending=10 terminal=19 deliveries=2766 duplicates=0 drops=0 timer_events=23 two_successor_handler_events=200 distinct_local=399 local_two_successors=25 local_TIMER=15 local_PRQ=46 local_PRS=153 local_ARQ=45 local_ARS=114 local_DRQ=26 node_states=91 messages=48 seconds=0.0 maxrss_mb=14
+EQUIV_PATHS paths=1114 steps=12704
+EQUIV_EQ_GO nodes=91 node_pairs=8281 node_pairs_equal=161 messages=48 message_pairs=2304 message_pairs_equal=54
+PASS
+coverage: 51.2% of statements in ./pkg/paxos

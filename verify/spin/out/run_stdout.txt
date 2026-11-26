@@ -1,0 +1,573 @@
+[r50_S0] # execute:  python3 verify/tools/run_capped.py --mem-gb 6 --time-s 600 -- ./pan -m10000
+[r50_S0] State-vector 84 byte, depth reached 16, errors: 0
+[r50_S0]       883 states, stored
+[r50_S0]      2843 transitions (= stored+matched)
+[r50_S0] pan: elapsed time 0.01 seconds
+[r50_S0] run_capped: finished wall=0.2s peak_rss=0.00GB cap=6GB limit=600s
+[r50_S0] # exit status: 0
+[r50_S1C] # execute:  python3 verify/tools/run_capped.py --mem-gb 6 --time-s 600 -- ./pan -m10000
+[r50_S1C] State-vector 84 byte, depth reached 16, errors: 0
+[r50_S1C]       847 states, stored
+[r50_S1C]      2747 transitions (= stored+matched)
+[r50_S1C] pan: elapsed time 0 seconds
+[r50_S1C] run_capped: finished wall=0.2s peak_rss=0.00GB cap=6GB limit=600s
+[r50_S1C] # exit status: 0
+[r50_S3] # execute:  python3 verify/tools/run_capped.py --mem-gb 6 --time-s 600 -- ./pan -m10000
+[r50_S3] State-vector 84 byte, depth reached 11, errors: 0
+[r50_S3]        23 states, stored
+[r50_S3]        34 transitions (= stored+matched)
+[r50_S3] pan: elapsed time 0 seconds
+[r50_S3] run_capped: finished wall=0.2s peak_rss=0.00GB cap=6GB limit=600s
+[r50_S3] # exit status: 0
+[r50_S2A] # execute:  python3 verify/tools/run_capped.py --mem-gb 6 --time-s 600 -- ./pan -m10000
+[r50_S2A] State-vector 100 byte, depth reached 23, errors: 0
+[r50_S2A]    152462 states, stored
+[r50_S2A]    796737 transitions (= stored+matched)
+[r50_S2A] pan: elapsed time 0.16 seconds
+[r50_S2A] pan: rate  952887.5 states/second
+[r50_S2A] run_capped: finished wall=0.5s peak_rss=0.00GB cap=6GB limit=600s
+[r50_S2A] # exit status: 0
+[r50_S3R] # execute:  python3 verify/tools/run_capped.py --mem-gb 6 --time-s 600 -- ./pan -m10000
+[r50_S3R] State-vector 100 byte, depth reached 22, errors: 0
+[r50_S3R]      1114 states, stored
+[r50_S3R]      2990 transitions (= stored+matched)
+[r50_S3R] pan: elapsed time 0 seconds
+[r50_S3R] run_capped: finished wall=0.2s peak_rss=0.00GB cap=6GB limit=600s
+[r50_S3R] # exit status: 0
+[r50_S0_K1] # execute:  python3 verify/tools/run_capped.py --mem-gb 6 --time-s 600 -- ./pan -m10000
+[r50_S0_K1] State-vector 84 byte, depth reached 16, errors: 0
+[r50_S0_K1]      7927 states, stored
+[r50_S0_K1]     36218 transitions (= stored+matched)
+[r50_S0_K1] pan: elapsed time 0.01 seconds
+[r50_S0_K1] run_capped: finished wall=0.2s peak_rss=0.00GB cap=6GB limit=600s
+[r50_S0_K1] # exit status: 0
+[r50_S0_spin_default] # execute:  python3 verify/tools/run_capped.py --mem-gb 6 --time-s 600 -- ./pan -m10000
+[r50_S0_spin_default] State-vector 76 byte, depth reached 16, errors: 0
+[r50_S0_spin_default]       883 states, stored
+[r50_S0_spin_default]      2843 transitions (= stored+matched)
+[r50_S0_spin_default] pan: elapsed time 0.01 seconds
+[r50_S0_spin_default] run_capped: finished wall=0.2s peak_rss=0.00GB cap=6GB limit=600s
+[r50_S0_spin_default] # exit status: 0
+[r50_S0_dump] # execute:  python3 verify/tools/run_capped.py --mem-gb 6 --time-s 600 -- ./pan -m10000
+[r50_S0_dump] run_capped: finished wall=0.2s peak_rss=0.00GB cap=6GB limit=600s
+[r50_S0_dump] State-vector 84 byte, depth reached 16, errors: 0
+[r50_S0_dump]       883 states, stored
+[r50_S0_dump]      2843 transitions (= stored+matched)
+[r50_S0_dump] pan: elapsed time 0.02 seconds
+[r50_S0_dump] pan: rate     44150 states/second
+[r50_S0_dump] # exit status: 0
+[r50_S1C_dump] # execute:  python3 verify/tools/run_capped.py --mem-gb 6 --time-s 600 -- ./pan -m10000
+[r50_S1C_dump] run_capped: finished wall=0.2s peak_rss=0.00GB cap=6GB limit=600s
+[r50_S1C_dump] State-vector 84 byte, depth reached 16, errors: 0
+[r50_S1C_dump]       847 states, stored
+[r50_S1C_dump]      2747 transitions (= stored+matched)
+[r50_S1C_dump] pan: elapsed time 0.02 seconds
+[r50_S1C_dump] pan: rate     42350 states/second
+[r50_S1C_dump] # exit status: 0
+[r50_S3_dump] # execute:  python3 verify/tools/run_capped.py --mem-gb 6 --time-s 600 -- ./pan -m10000
+[r50_S3_dump] run_capped: finished wall=0.2s peak_rss=0.00GB cap=6GB limit=600s
+[r50_S3_dump] State-vector 84 byte, depth reached 11, errors: 0
+[r50_S3_dump]        23 states, stored
+[r50_S3_dump]        34 transitions (= stored+matched)
+[r50_S3_dump] pan: elapsed time 0 seconds
+[r50_S3_dump] # exit status: 0
+==> verify/spin/out/r50_S0.conf.txt <==
+RESULT: ALL CHECKS PASSED
+
+==> verify/spin/out/r50_S1C.conf.txt <==
+RESULT: ALL CHECKS PASSED
+
+==> verify/spin/out/r50_S3.conf.txt <==
+RESULT: ALL CHECKS PASSED
+[r50_S2A_local] edges (printed transitions): 796736 (reference 796736) MATCH
+[r50_S2A_local] distinct (node state, event) local transitions: 1484 (reference 1484) MATCH
+[r50_S2A_local] local transitions by event: ARQ=108 ARS=96 DRQ=80 PRQ=302 PRS=896 TIMER=2
+[r50_S2A_local] local transitions with two successors: 52; successors in total: 1536
+[r50_S2A_local] Go export: 1484 records; model: 1484 local transitions
+[r50_S2A_local] records only in Go: 0; only in the model: 0; same (state,event) but different successor set: 0
+[r50_S2A_local] local transition relation identical to the Go export (states, events, successor sets, ordered outboxes): True
+[r50_S2A_local] RESULT: ALL CHECKS PASSED
+[r50_S2A_local] # execute:  python3 verify/tools/run_capped.py --mem-gb 6 --time-s 600 -- ./pan -m10000
+[r50_S2A_local] run_capped: finished wall=2.3s peak_rss=0.14GB cap=6GB limit=600s
+[r50_S2A_local] State-vector 100 byte, depth reached 23, errors: 0
+[r50_S2A_local]    152462 states, stored
+[r50_S2A_local]    796737 transitions (= stored+matched)
+[r50_S2A_local] pan: elapsed time 2.17 seconds
+[r50_S2A_local] pan: rate 70258.986 states/second
+[r50_S2A_local] # exit status: see wrapper line
+[r50_S3R_local] edges (printed transitions): 2989 (reference 2989) MATCH
+[r50_S3R_local] distinct (node state, event) local transitions: 399 (reference 399) MATCH
+[r50_S3R_local] local transitions by event: ARQ=45 ARS=114 DRQ=26 PRQ=46 PRS=153 TIMER=15
+[r50_S3R_local] local transitions with two successors: 25; successors in total: 424
+[r50_S3R_local] Go export: 399 records; model: 399 local transitions
+[r50_S3R_local] records only in Go: 0; only in the model: 0; same (state,event) but different successor set: 0
+[r50_S3R_local] local transition relation identical to the Go export (states, events, successor sets, ordered outboxes): True
+[r50_S3R_local] RESULT: ALL CHECKS PASSED
+[r50_S3R_local] # execute:  python3 verify/tools/run_capped.py --mem-gb 6 --time-s 600 -- ./pan -m10000
+[r50_S3R_local] run_capped: finished wall=0.2s peak_rss=0.00GB cap=6GB limit=600s
+[r50_S3R_local] State-vector 100 byte, depth reached 22, errors: 0
+[r50_S3R_local]      1114 states, stored
+[r50_S3R_local]      2990 transitions (= stored+matched)
+[r50_S3R_local] pan: elapsed time 0 seconds
+[r50_S3R_local] # exit status: see wrapper line
+[r50_S1B] # execute:  python3 verify/tools/run_capped.py --mem-gb 6 --time-s 600 -- ./pan -m10000
+[r50_S1B] State-vector 100 byte, depth reached 32, errors: 0
+[r50_S1B]   2305022 states, stored
+[r50_S1B]  14283574 transitions (= stored+matched)
+[r50_S1B] pan: elapsed time 2.97 seconds
+[r50_S1B] pan: rate 776101.68 states/second
+[r50_S1B] run_capped: finished wall=3.2s peak_rss=0.39GB cap=6GB limit=600s
+[r50_S1B] # exit status: 0
+[r50_S2C] # execute:  python3 verify/tools/run_capped.py --mem-gb 6 --time-s 600 -- ./pan -m10000
+[r50_S2C] State-vector 100 byte, depth reached 32, errors: 0
+[r50_S2C]   5149125 states, stored
+[r50_S2C]  31935105 transitions (= stored+matched)
+[r50_S2C] pan: elapsed time 6.41 seconds
+[r50_S2C] pan: rate 803295.63 states/second
+[r50_S2C] run_capped: finished wall=6.5s peak_rss=0.72GB cap=6GB limit=600s
+[r50_S2C] # exit status: 0
+[r50_S1B_local] edges (printed transitions): 14283573 (reference 14283573) MATCH
+[r50_S1B_local] distinct (node state, event) local transitions: 5593 (reference 5593) MATCH
+[r50_S1B_local] local transitions by event: ARQ=251 ARS=1284 DRQ=156 PRQ=373 PRS=3496 TIMER=33
+[r50_S1B_local] local transitions with two successors: 270; successors in total: 5863
+[r50_S1B_local] Go export: 5593 records; model: 5593 local transitions
+[r50_S1B_local] records only in Go: 0; only in the model: 0; same (state,event) but different successor set: 0
+[r50_S1B_local] local transition relation identical to the Go export (states, events, successor sets, ordered outboxes): True
+[r50_S1B_local] RESULT: ALL CHECKS PASSED
+[r50_S1B_local] # execute:  python3 verify/tools/run_capped.py --mem-gb 6 --time-s 600 -- ./pan -m10000
+[r50_S1B_local] run_capped: finished wall=38.6s peak_rss=0.40GB cap=6GB limit=600s
+[r50_S1B_local] State-vector 100 byte, depth reached 32, errors: 0
+[r50_S1B_local]   2305022 states, stored
+[r50_S1B_local]  14283574 transitions (= stored+matched)
+[r50_S1B_local] pan: elapsed time 38.5 seconds
+[r50_S1B_local] pan: rate 59901.819 states/second
+[r50_S1B_local] # exit status: see wrapper line
+[r50_S2C_local] edges (printed transitions): 31935104 (reference 31935104) MATCH
+[r50_S2C_local] distinct (node state, event) local transitions: 13384 (reference 13384) MATCH
+[r50_S2C_local] local transitions by event: ARQ=1188 ARS=1880 DRQ=638 PRQ=1580 PRS=8086 TIMER=12
+[r50_S2C_local] local transitions with two successors: 720; successors in total: 14104
+[r50_S2C_local] Go export: 13384 records; model: 13384 local transitions
+[r50_S2C_local] records only in Go: 0; only in the model: 0; same (state,event) but different successor set: 0
+[r50_S2C_local] local transition relation identical to the Go export (states, events, successor sets, ordered outboxes): True
+[r50_S2C_local] RESULT: ALL CHECKS PASSED
+[r50_S2C_local] # execute:  python3 verify/tools/run_capped.py --mem-gb 6 --time-s 600 -- ./pan -m10000
+[r50_S2C_local] run_capped: finished wall=88.2s peak_rss=0.73GB cap=6GB limit=600s
+[r50_S2C_local] State-vector 100 byte, depth reached 32, errors: 0
+[r50_S2C_local]   5149125 states, stored
+[r50_S2C_local]  31935105 transitions (= stored+matched)
+[r50_S2C_local] pan: elapsed time 88 seconds
+[r50_S2C_local] pan: rate 58546.049 states/second
+[r50_S2C_local] # exit status: see wrapper line
+[r51_S0_all] # execute:  python3 verify/tools/run_capped.py --mem-gb 6 --time-s 600 -- ./pan -m10000
+[r51_S0_all] State-vector 100 byte, depth reached 16, errors: 0
+[r51_S0_all]       883 states, stored
+[r51_S0_all]      2843 transitions (= stored+matched)
+[r51_S0_all] pan: elapsed time 0 seconds
+[r51_S0_all] run_capped: finished wall=0.2s peak_rss=0.00GB cap=6GB limit=600s
+[r51_S0_all] # exit status: 0
+[r51_S1C_all] # execute:  python3 verify/tools/run_capped.py --mem-gb 6 --time-s 600 -- ./pan -m10000
+[r51_S1C_all] State-vector 100 byte, depth reached 16, errors: 0
+[r51_S1C_all]       847 states, stored
+[r51_S1C_all]      2747 transitions (= stored+matched)
+[r51_S1C_all] pan: elapsed time 0 seconds
+[r51_S1C_all] run_capped: finished wall=0.2s peak_rss=0.00GB cap=6GB limit=600s
+[r51_S1C_all] # exit status: 0
+[r51_S2A_all] # execute:  python3 verify/tools/run_capped.py --mem-gb 6 --time-s 600 -- ./pan -m10000
+[r51_S2A_all] State-vector 116 byte, depth reached 23, errors: 0
+[r51_S2A_all]    152462 states, stored
+[r51_S2A_all]    796737 transitions (= stored+matched)
+[r51_S2A_all] pan: elapsed time 0.17 seconds
+[r51_S2A_all] pan: rate 896835.29 states/second
+[r51_S2A_all] run_capped: finished wall=0.5s peak_rss=0.15GB cap=6GB limit=600s
+[r51_S2A_all] # exit status: 0
+[r51_S3R_all] # execute:  python3 verify/tools/run_capped.py --mem-gb 6 --time-s 600 -- ./pan -m10000
+[r51_S3R_all] State-vector 124 byte, depth reached 22, errors: 0
+[r51_S3R_all]      1154 states, stored
+[r51_S3R_all]      3062 transitions (= stored+matched)
+[r51_S3R_all] pan: elapsed time 0 seconds
+[r51_S3R_all] run_capped: finished wall=0.2s peak_rss=0.00GB cap=6GB limit=600s
+[r51_S3R_all] # exit status: 0
+[r51_S1B_all] # execute:  python3 verify/tools/run_capped.py --mem-gb 6 --time-s 600 -- ./pan -m10000
+[r51_S1B_all] State-vector 124 byte, depth reached 32, errors: 0
+[r51_S1B_all]   2791349 states, stored
+[r51_S1B_all]  16894452 transitions (= stored+matched)
+[r51_S1B_all] pan: elapsed time 4.07 seconds
+[r51_S1B_all] pan: rate 685835.14 states/second
+[r51_S1B_all] run_capped: finished wall=4.3s peak_rss=0.52GB cap=6GB limit=600s
+[r51_S1B_all] # exit status: 0
+[r51_S2C_all] # execute:  python3 verify/tools/run_capped.py --mem-gb 6 --time-s 600 -- ./pan -m10000
+[r51_S2C_all] State-vector 124 byte, depth reached 32, errors: 0
+[r51_S2C_all]   5594377 states, stored
+[r51_S2C_all]  34367825 transitions (= stored+matched)
+[r51_S2C_all] pan: elapsed time 8.64 seconds
+[r51_S2C_all] pan: rate 647497.34 states/second
+[r51_S2C_all] run_capped: finished wall=8.8s peak_rss=0.91GB cap=6GB limit=600s
+[r51_S2C_all] # exit status: 0
+[r51_S0_K1_p1] # execute:  python3 verify/tools/run_capped.py --mem-gb 6 --time-s 600 -- ./pan -m10000 -c0
+[r51_S0_K1_p1] State-vector 100 byte, depth reached 16, errors: 0
+[r51_S0_K1_p1]      7927 states, stored
+[r51_S0_K1_p1]     36218 transitions (= stored+matched)
+[r51_S0_K1_p1] pan: elapsed time 0 seconds
+[r51_S0_K1_p1] run_capped: finished wall=0.2s peak_rss=0.00GB cap=6GB limit=600s
+[r51_S0_K1_p1] # exit status: 0
+[r51_S0_K1_p2] # execute:  python3 verify/tools/run_capped.py --mem-gb 6 --time-s 600 -- ./pan -m10000 -c0
+[r51_S0_K1_p2] State-vector 100 byte, depth reached 16, errors: 0
+[r51_S0_K1_p2]      7927 states, stored
+[r51_S0_K1_p2]     36218 transitions (= stored+matched)
+[r51_S0_K1_p2] pan: elapsed time 0.01 seconds
+[r51_S0_K1_p2] run_capped: finished wall=0.2s peak_rss=0.00GB cap=6GB limit=600s
+[r51_S0_K1_p2] # exit status: 0
+[r51_S0_K1_p3] # execute:  python3 verify/tools/run_capped.py --mem-gb 6 --time-s 600 -- ./pan -m10000 -c0
+[r51_S0_K1_p3] State-vector 100 byte, depth reached 16, errors: 0
+[r51_S0_K1_p3]      7927 states, stored
+[r51_S0_K1_p3]     36218 transitions (= stored+matched)
+[r51_S0_K1_p3] pan: elapsed time 0.01 seconds
+[r51_S0_K1_p3] run_capped: finished wall=0.2s peak_rss=0.00GB cap=6GB limit=600s
+[r51_S0_K1_p3] # exit status: 0
+[r51_S0_K1_p4] # execute:  python3 verify/tools/run_capped.py --mem-gb 6 --time-s 600 -- ./pan -m10000 -c0
+[r51_S0_K1_p4] State-vector 100 byte, depth reached 16, errors: 0
+[r51_S0_K1_p4]      7927 states, stored
+[r51_S0_K1_p4]     36218 transitions (= stored+matched)
+[r51_S0_K1_p4] pan: elapsed time 0.01 seconds
+[r51_S0_K1_p4] run_capped: finished wall=0.2s peak_rss=0.00GB cap=6GB limit=600s
+[r51_S0_K1_p4] # exit status: 0
+[r51_S0_K1_p5] # execute:  python3 verify/tools/run_capped.py --mem-gb 6 --time-s 600 -- ./pan -m10000 -c0
+[r51_S0_K1_p5] pan:1: assertion violated (((5!=0)&&(5!=5))||ch[(h_m&3)]) (at depth 5)
+[r51_S0_K1_p5] State-vector 100 byte, depth reached 16, errors: 1011
+[r51_S0_K1_p5]      7927 states, stored
+[r51_S0_K1_p5]     36218 transitions (= stored+matched)
+[r51_S0_K1_p5] pan: elapsed time 0.01 seconds
+[r51_S0_K1_p5] run_capped: finished wall=0.2s peak_rss=0.00GB cap=6GB limit=600s
+[r51_S0_K1_p5] # exit status: 0
+[r51_S0_K1_p6] # execute:  python3 verify/tools/run_capped.py --mem-gb 6 --time-s 600 -- ./pan -m10000 -c0
+[r51_S0_K1_p6] pan:1: assertion violated (((6!=0)&&(6!=6))||((((voted[((pN[h_t]*3)+pV[h_t])]&1)+((voted[((pN[h_t]*3)+pV[h_t])]>>1)&1))+((voted[((pN[h_t]*3)+pV[h_t])]>>2)&1))>=2)) (at depth 4)
+[r51_S0_K1_p6] State-vector 100 byte, depth reached 16, errors: 87
+[r51_S0_K1_p6]      7927 states, stored
+[r51_S0_K1_p6]     36218 transitions (= stored+matched)
+[r51_S0_K1_p6] pan: elapsed time 0.01 seconds
+[r51_S0_K1_p6] run_capped: finished wall=0.2s peak_rss=0.00GB cap=6GB limit=600s
+[r51_S0_K1_p6] # exit status: 0
+[r51_S0_K1_p6_shortest] # execute:  python3 verify/tools/run_capped.py --mem-gb 6 --time-s 600 -- ./pan -i -m10000
+[r51_S0_K1_p6_shortest] pan:1: assertion violated (((6!=0)&&(6!=6))||((((voted[((pN[h_t]*3)+pV[h_t])]&1)+((voted[((pN[h_t]*3)+pV[h_t])]>>1)&1))+((voted[((pN[h_t]*3)+pV[h_t])]>>2)&1))>=2)) (at depth 4)
+[r51_S0_K1_p6_shortest] pan: wrote paxos.pml.trail
+[r51_S0_K1_p6_shortest] pan: reducing search depth to 5
+[r51_S0_K1_p6_shortest] pan: wrote paxos.pml.trail
+[r51_S0_K1_p6_shortest] pan: reducing search depth to 5
+[r51_S0_K1_p6_shortest] pan: wrote paxos.pml.trail
+[r51_S0_K1_p6_shortest] pan: reducing search depth to 5
+[r51_S0_K1_p6_shortest] pan: wrote paxos.pml.trail
+[r51_S0_K1_p6_shortest] pan: reducing search depth to 5
+[r51_S0_K1_p6_shortest] pan: wrote paxos.pml.trail
+[r51_S0_K1_p6_shortest] pan: reducing search depth to 5
+[r51_S0_K1_p6_shortest] pan: wrote paxos.pml.trail
+[r51_S0_K1_p6_shortest] pan: reducing search depth to 5
+[r51_S0_K1_p6_shortest] pan: wrote paxos.pml.trail
+[r51_S0_K1_p6_shortest] pan: reducing search depth to 5
+[r51_S0_K1_p6_shortest] pan: wrote paxos.pml.trail
+[r51_S0_K1_p6_shortest] pan: reducing search depth to 5
+[r51_S0_K1_p6_shortest] pan: wrote paxos.pml.trail
+[r51_S0_K1_p6_shortest] pan: reducing search depth to 5
+[r51_S0_K1_p6_shortest] State-vector 100 byte, depth reached 4, errors: 9
+[r51_S0_K1_p6_shortest]        36 states, stored
+[r51_S0_K1_p6_shortest]       161 transitions (= stored+matched)
+[r51_S0_K1_p6_shortest] pan: elapsed time 0 seconds
+[r51_S0_K1_p6_shortest] run_capped: finished wall=0.2s peak_rss=0.00GB cap=6GB limit=600s
+[r51_S0_K1_p6_shortest] # exit status: 0
+[r51_S0_K1_p6_shortest] # trail: out/r51_S0_K1_p6_shortest.trail (replay: tools/replay.sh)
+  1. TIMER s1: new round N=1, sid=1, V=v1; sends ProposeRequest to s1,s2,s3
+       -> s1[n_p=0 n_a=0 v_a=nil agreed=nil | N=1 phase=propose V=v1 succ=0 resp=0 sid=1]
+  2. deliver ProposeRequest(N=1, sid=1) s1->s1: granted (n_p 0->1)
+       -> s1[n_p=1 n_a=0 v_a=nil agreed=nil | N=1 phase=propose V=v1 succ=0 resp=0 sid=1]
+  3. deliver ProposeResponse(ok, n_p=0, n_a=0, v_a=nil, sid=1) s1->s1: majority, ADVANCE to accept; sends AcceptRequest(V=v1) to s1,s2,s3
+       -> s1[n_p=1 n_a=0 v_a=nil agreed=nil | N=1 phase=accept V=v1 succ=0 resp=0 sid=1]
+  4. deliver AcceptRequest(N=1, V=v1, sid=1) s1->s1: accepted (n_p 1->1, n_a 0->1, v_a=v1)
+       -> s1[n_p=1 n_a=1 v_a=v1 agreed=nil | N=1 phase=accept V=v1 succ=0 resp=0 sid=1]
+  5. deliver AcceptResponse(ok, n_p=1, sid=1) s1->s1: majority, ADVANCE to decide; sends DecideRequest(V=v1) to s1,s2,s3
+       -> s1[n_p=1 n_a=1 v_a=v1 agreed=nil | N=1 phase=decide V=v1 succ=0 resp=0 sid=1]
+       *** ASSERTION VIOLATED during this event (the simulator still shows the rest of the step) ***
+events: 5
+[r51_S0_K1_p5_shortest] # execute:  python3 verify/tools/run_capped.py --mem-gb 6 --time-s 600 -- ./pan -i -m10000
+[r51_S0_K1_p5_shortest] pan:1: assertion violated (((5!=0)&&(5!=5))||ch[(h_m&3)]) (at depth 5)
+[r51_S0_K1_p5_shortest] pan: wrote paxos.pml.trail
+[r51_S0_K1_p5_shortest] pan: reducing search depth to 6
+[r51_S0_K1_p5_shortest] pan: wrote paxos.pml.trail
+[r51_S0_K1_p5_shortest] pan: reducing search depth to 6
+[r51_S0_K1_p5_shortest] pan: wrote paxos.pml.trail
+[r51_S0_K1_p5_shortest] pan: reducing search depth to 6
+[r51_S0_K1_p5_shortest] pan: wrote paxos.pml.trail
+[r51_S0_K1_p5_shortest] pan: reducing search depth to 6
+[r51_S0_K1_p5_shortest] pan: wrote paxos.pml.trail
+[r51_S0_K1_p5_shortest] pan: reducing search depth to 6
+[r51_S0_K1_p5_shortest] pan: wrote paxos.pml.trail
+[r51_S0_K1_p5_shortest] pan: reducing search depth to 6
+[r51_S0_K1_p5_shortest] pan: wrote paxos.pml.trail
+[r51_S0_K1_p5_shortest] pan: reducing search depth to 6
+[r51_S0_K1_p5_shortest] pan: wrote paxos.pml.trail
+[r51_S0_K1_p5_shortest] pan: reducing search depth to 6
+[r51_S0_K1_p5_shortest] pan: wrote paxos.pml.trail
+[r51_S0_K1_p5_shortest] pan: reducing search depth to 6
+[r51_S0_K1_p5_shortest] pan: wrote paxos.pml.trail
+[r51_S0_K1_p5_shortest] pan: reducing search depth to 6
+[r51_S0_K1_p5_shortest] pan: wrote paxos.pml.trail
+[r51_S0_K1_p5_shortest] pan: reducing search depth to 6
+[r51_S0_K1_p5_shortest] pan: wrote paxos.pml.trail
+[r51_S0_K1_p5_shortest] pan: reducing search depth to 6
+[r51_S0_K1_p5_shortest] pan: wrote paxos.pml.trail
+[r51_S0_K1_p5_shortest] pan: reducing search depth to 6
+[r51_S0_K1_p5_shortest] pan: wrote paxos.pml.trail
+[r51_S0_K1_p5_shortest] pan: reducing search depth to 6
+[r51_S0_K1_p5_shortest] pan: wrote paxos.pml.trail
+[r51_S0_K1_p5_shortest] pan: reducing search depth to 6
+[r51_S0_K1_p5_shortest] pan: wrote paxos.pml.trail
+[r51_S0_K1_p5_shortest] pan: reducing search depth to 6
+[r51_S0_K1_p5_shortest] pan: wrote paxos.pml.trail
+[r51_S0_K1_p5_shortest] pan: reducing search depth to 6
+[r51_S0_K1_p5_shortest] pan: wrote paxos.pml.trail
+[r51_S0_K1_p5_shortest] pan: reducing search depth to 6
+[r51_S0_K1_p5_shortest] pan: wrote paxos.pml.trail
+[r51_S0_K1_p5_shortest] pan: reducing search depth to 6
+[r51_S0_K1_p5_shortest] pan: wrote paxos.pml.trail
+[r51_S0_K1_p5_shortest] pan: reducing search depth to 6
+[r51_S0_K1_p5_shortest] pan: wrote paxos.pml.trail
+[r51_S0_K1_p5_shortest] pan: reducing search depth to 6
+[r51_S0_K1_p5_shortest] pan: wrote paxos.pml.trail
+[r51_S0_K1_p5_shortest] pan: reducing search depth to 6
+[r51_S0_K1_p5_shortest] pan: wrote paxos.pml.trail
+[r51_S0_K1_p5_shortest] pan: reducing search depth to 6
+[r51_S0_K1_p5_shortest] pan: wrote paxos.pml.trail
+[r51_S0_K1_p5_shortest] pan: reducing search depth to 6
+[r51_S0_K1_p5_shortest] pan: wrote paxos.pml.trail
+[r51_S0_K1_p5_shortest] pan: reducing search depth to 6
+[r51_S0_K1_p5_shortest] pan: wrote paxos.pml.trail
+[r51_S0_K1_p5_shortest] pan: reducing search depth to 6
+[r51_S0_K1_p5_shortest] pan: wrote paxos.pml.trail
+[r51_S0_K1_p5_shortest] pan: reducing search depth to 6
+[r51_S0_K1_p5_shortest] State-vector 100 byte, depth reached 5, errors: 27
+[r51_S0_K1_p5_shortest]        99 states, stored
+[r51_S0_K1_p5_shortest]       509 transitions (= stored+matched)
+[r51_S0_K1_p5_shortest] pan: elapsed time 0 seconds
+[r51_S0_K1_p5_shortest] run_capped: finished wall=0.2s peak_rss=0.00GB cap=6GB limit=600s
+[r51_S0_K1_p5_shortest] # exit status: 0
+[r51_S0_K1_p5_shortest] # trail: out/r51_S0_K1_p5_shortest.trail (replay: tools/replay.sh)
+  1. TIMER s1: new round N=1, sid=1, V=v1; sends ProposeRequest to s1,s2,s3
+       -> s1[n_p=0 n_a=0 v_a=nil agreed=nil | N=1 phase=propose V=v1 succ=0 resp=0 sid=1]
+  2. deliver ProposeRequest(N=1, sid=1) s1->s1: granted (n_p 0->1)
+       -> s1[n_p=1 n_a=0 v_a=nil agreed=nil | N=1 phase=propose V=v1 succ=0 resp=0 sid=1]
+  3. deliver ProposeResponse(ok, n_p=0, n_a=0, v_a=nil, sid=1) s1->s1: majority, ADVANCE to accept; sends AcceptRequest(V=v1) to s1,s2,s3
+       -> s1[n_p=1 n_a=0 v_a=nil agreed=nil | N=1 phase=accept V=v1 succ=0 resp=0 sid=1]
+  4. deliver AcceptRequest(N=1, V=v1, sid=1) s1->s1: accepted (n_p 1->1, n_a 0->1, v_a=v1)
+       -> s1[n_p=1 n_a=1 v_a=v1 agreed=nil | N=1 phase=accept V=v1 succ=0 resp=0 sid=1]
+  5. deliver AcceptResponse(ok, n_p=1, sid=1) s1->s1: majority, ADVANCE to decide; sends DecideRequest(V=v1) to s1,s2,s3
+       -> s1[n_p=1 n_a=1 v_a=v1 agreed=nil | N=1 phase=decide V=v1 succ=0 resp=0 sid=1]
+  6. deliver DecideRequest(V=v1, sid=1) s1->s1: s1 learns v1
+       -> s1[n_p=1 n_a=1 v_a=v1 agreed=v1 | N=1 phase=decide V=v1 succ=0 resp=0 sid=1]
+       *** ASSERTION VIOLATED during this event (the simulator still shows the rest of the step) ***
+events: 6
+[r52_r2_none] FAILS delivery starved: a deliverable message stays pending forever
+[r52_r2_W] FAILS delivery starved: a deliverable message stays pending forever
+[r52_r2_Q] FAILS delivery starved: a deliverable message stays pending forever
+[r52_r2_QW] FAILS delivery starved: a deliverable message stays pending forever
+[r52_r2_T] FAILS delivery starved: a deliverable message stays pending forever
+[r52_r2_TW] FAILS delivery starved: a deliverable message stays pending forever
+[r52_r2_TQ] FAILS delivery starved: a deliverable message stays pending forever
+[r52_r2_TQW] FAILS delivery starved: a deliverable message stays pending forever
+[r52_r2_D] FAILS the timer never fires again although the network is quiet and retries remain (s1 is waiting with a majority)
+[r52_r2_DW] FAILS the timer never fires again although the network is quiet and retries remain
+[r52_r2_DQ] FAILS the timer never fires again although the network is quiet and retries remain (s1 is waiting with a majority)
+[r52_r2_DQW] holds 
+[r52_r2_DT] FAILS budget ran out while s1 waits with a majority (keep-waiting taken in every round that reached one)
+[r52_r2_DTW] FAILS budget ran out and the last round cannot reach a majority (retries wasted by premature timers)
+[r52_r2_DTQ] FAILS budget ran out while s1 waits with a majority (keep-waiting taken in every round that reached one)
+[r52_r2_DTQW] holds 
+matrix written: <repo>/verify/spin/out/r52_matrix_r2.md
+[r52_r3_none] FAILS delivery starved: a deliverable message stays pending forever
+[r52_r3_W] FAILS delivery starved: a deliverable message stays pending forever
+[r52_r3_Q] FAILS delivery starved: a deliverable message stays pending forever
+[r52_r3_QW] FAILS delivery starved: a deliverable message stays pending forever
+[r52_r3_T] FAILS delivery starved: a deliverable message stays pending forever
+[r52_r3_TW] FAILS delivery starved: a deliverable message stays pending forever
+[r52_r3_TQ] FAILS delivery starved: a deliverable message stays pending forever
+[r52_r3_TQW] FAILS delivery starved: a deliverable message stays pending forever
+[r52_r3_D] FAILS the timer never fires again although the network is quiet and retries remain (s1 is waiting with a majority)
+[r52_r3_DW] FAILS the timer never fires again although the network is quiet and retries remain
+[r52_r3_DQ] FAILS the timer never fires again although the network is quiet and retries remain (s1 is waiting with a majority)
+[r52_r3_DQW] holds 
+[r52_r3_DT] FAILS budget ran out while s1 waits with a majority (keep-waiting taken in every round that reached one)
+[r52_r3_DTW] FAILS budget ran out and the last round cannot reach a majority (retries wasted by premature timers)
+[r52_r3_DTQ] FAILS budget ran out while s1 waits with a majority (keep-waiting taken in every round that reached one)
+[r52_r3_DTQW] holds 
+matrix written: <repo>/verify/spin/out/r52_matrix_r3.md
+[r52x_r2_none] FAILS delivery starved: a deliverable message stays pending forever
+[r52x_r2_W] FAILS delivery starved: a deliverable message stays pending forever
+[r52x_r2_Q] FAILS delivery starved: a deliverable message stays pending forever
+[r52x_r2_QW] FAILS delivery starved: a deliverable message stays pending forever
+[r52x_r2_T] FAILS delivery starved: a deliverable message stays pending forever
+[r52x_r2_TW] FAILS delivery starved: a deliverable message stays pending forever
+[r52x_r2_TQ] FAILS delivery starved: a deliverable message stays pending forever
+[r52x_r2_TQW] FAILS delivery starved: a deliverable message stays pending forever
+[r52x_r2_D] FAILS the timer never fires again although the network is quiet and retries remain (s1 is waiting with a majority)
+[r52x_r2_DW] FAILS the timer never fires again although the network is quiet and retries remain
+[r52x_r2_DQ] FAILS the timer never fires again although the network is quiet and retries remain (s1 is waiting with a majority)
+[r52x_r2_DQW] holds 
+[r52x_r2_DT] FAILS budget ran out while s1 waits with a majority (keep-waiting taken in every round that reached one)
+[r52x_r2_DTW] FAILS budget ran out and the last round cannot reach a majority (retries wasted by premature timers)
+[r52x_r2_DTQ] FAILS budget ran out while s1 waits with a majority (keep-waiting taken in every round that reached one)
+[r52x_r2_DTQW] holds 
+matrix written: <repo>/verify/spin/out/r52x_matrix_r2.md
+[r52_r2_DQ_nowait] # execute:  python3 verify/tools/run_capped.py --mem-gb 6 --time-s 600 -- ./pan -a -f -m100000
+[r52_r2_DQ_nowait] State-vector 164 byte, depth reached 27, errors: 0
+[r52_r2_DQ_nowait]        41 states, stored (228 visited)
+[r52_r2_DQ_nowait]       588 transitions (= visited+matched)
+[r52_r2_DQ_nowait] pan: elapsed time 0 seconds
+[r52_r2_DQ_nowait] run_capped: finished wall=0.2s peak_rss=0.00GB cap=6GB limit=600s
+[r52_r2_DQ_nowait] # exit status: 0
+[r52_r2_D_nowait] # execute:  python3 verify/tools/run_capped.py --mem-gb 6 --time-s 600 -- ./pan -a -f -m100000
+[r52_r2_D_nowait] pan:1: acceptance cycle (at depth 40)
+[r52_r2_D_nowait] pan: wrote paxos.pml.trail
+[r52_r2_D_nowait] State-vector 164 byte, depth reached 67, errors: 1
+[r52_r2_D_nowait]      9061 states, stored (43525 visited)
+[r52_r2_D_nowait]    191993 transitions (= visited+matched)
+[r52_r2_D_nowait] pan: elapsed time 0.06 seconds
+[r52_r2_D_nowait] pan: rate 725416.67 states/second
+[r52_r2_D_nowait] run_capped: finished wall=0.2s peak_rss=0.00GB cap=6GB limit=600s
+[r52_r2_D_nowait] # exit status: 0
+[r52_r2_D_nowait] # trail: out/r52_r2_D_nowait.trail (replay: tools/replay.sh)
+[r52_r3_DQ_nowait] # execute:  python3 verify/tools/run_capped.py --mem-gb 6 --time-s 600 -- ./pan -a -f -m100000
+[r52_r3_DQ_nowait] State-vector 164 byte, depth reached 27, errors: 0
+[r52_r3_DQ_nowait]        41 states, stored (228 visited)
+[r52_r3_DQ_nowait]       588 transitions (= visited+matched)
+[r52_r3_DQ_nowait] pan: elapsed time 0 seconds
+[r52_r3_DQ_nowait] run_capped: finished wall=0.2s peak_rss=0.00GB cap=6GB limit=600s
+[r52_r3_DQ_nowait] # exit status: 0
+[r52_r3_D_nowait] # execute:  python3 verify/tools/run_capped.py --mem-gb 6 --time-s 600 -- ./pan -a -f -m100000
+[r52_r3_D_nowait] pan:1: acceptance cycle (at depth 58)
+[r52_r3_D_nowait] pan: wrote paxos.pml.trail
+[r52_r3_D_nowait] State-vector 164 byte, depth reached 87, errors: 1
+[r52_r3_D_nowait]    527012 states, stored (2.43957e+06 visited)
+[r52_r3_D_nowait]  13793115 transitions (= visited+matched)
+[r52_r3_D_nowait] pan: elapsed time 4.11 seconds
+[r52_r3_D_nowait] pan: rate 593569.59 states/second
+[r52_r3_D_nowait] run_capped: finished wall=4.3s peak_rss=0.23GB cap=6GB limit=600s
+[r52_r3_D_nowait] # exit status: 0
+[r52_r3_D_nowait] # trail: out/r52_r3_D_nowait.trail (replay: tools/replay.sh)
+fixture written: <repo>/verify/spin/out/r52_r2_D_m24.fixture.txt (5 steps, cycle repeated 0 times)
+model steps expected: 5 (prefix 5 + 0 x cycle 0); Go steps replayed: 5
+go test verdict line present ('ok'): True
+steps whose Go successor state differs from the model: 0
+Go successor states with agreedValue != nil: 0
+per-cycle shift taken from the model: ballots +0, s1 sessions +0, s2 sessions +0
+RESULT: path reproduced on the Go handlers for all replayed steps, nobody learned
+fixture written: <repo>/verify/spin/out/r52_r2_DT_m52.fixture.txt (19 steps, cycle repeated 0 times)
+model steps expected: 19 (prefix 19 + 0 x cycle 0); Go steps replayed: 19
+go test verdict line present ('ok'): True
+steps whose Go successor state differs from the model: 0
+Go successor states with agreedValue != nil: 0
+per-cycle shift taken from the model: ballots +0, s1 sessions +0, s2 sessions +0
+RESULT: path reproduced on the Go handlers for all replayed steps, nobody learned
+[r53_b3_fair] # execute:  python3 verify/tools/run_capped.py --mem-gb 6 --time-s 600 -- ./pan -a -m80
+[r53_b3_fair] error: max search depth too small
+[r53_b3_fair] pan:1: acceptance cycle (at depth 30)
+[r53_b3_fair] pan: wrote paxos.pml.trail
+[r53_b3_fair] State-vector 100 byte, depth reached 79, errors: 1
+[r53_b3_fair]   8331225 states, stored (9.4002e+06 visited)
+[r53_b3_fair]  39235972 transitions (= visited+matched)
+[r53_b3_fair] pan: elapsed time 10.4 seconds
+[r53_b3_fair] pan: rate 900402.49 states/second
+[r53_b3_fair] run_capped: finished wall=10.6s peak_rss=1.10GB cap=6GB limit=600s
+[r53_b3_fair] # exit status: 0
+[r53_b3_fair] # trail: out/r53_b3_fair.trail (replay: tools/replay.sh)
+fixture written: <repo>/verify/spin/out/r53_b3_fair.fixture.txt (75 steps, cycle repeated 3 times)
+model steps expected: 75 (prefix 15 + 3 x cycle 20); Go steps replayed: 75
+go test verdict line present ('ok'): True
+steps whose Go successor state differs from the model: 0
+Go successor states with agreedValue != nil: 0
+per-cycle shift taken from the model: ballots +1, s1 sessions +1, s2 sessions +1
+RESULT: path reproduced on the Go handlers for all replayed steps, nobody learned
+[r53_b3_fair_trej] # execute:  python3 verify/tools/run_capped.py --mem-gb 6 --time-s 600 -- ./pan -a -m80
+[r53_b3_fair_trej] error: max search depth too small
+[r53_b3_fair_trej] pan:1: acceptance cycle (at depth 38)
+[r53_b3_fair_trej] pan: wrote paxos.pml.trail
+[r53_b3_fair_trej] State-vector 100 byte, depth reached 79, errors: 1
+[r53_b3_fair_trej]   2006987 states, stored (3.32516e+06 visited)
+[r53_b3_fair_trej]  13074583 transitions (= visited+matched)
+[r53_b3_fair_trej] pan: elapsed time 3.47 seconds
+[r53_b3_fair_trej] pan: rate 958259.65 states/second
+[r53_b3_fair_trej] run_capped: finished wall=3.6s peak_rss=0.35GB cap=6GB limit=600s
+[r53_b3_fair_trej] # exit status: 0
+[r53_b3_fair_trej] # trail: out/r53_b3_fair_trej.trail (replay: tools/replay.sh)
+fixture written: <repo>/verify/spin/out/r53_b3_fair_trej.fixture.txt (79 steps, cycle repeated 3 times)
+model steps expected: 79 (prefix 19 + 3 x cycle 20); Go steps replayed: 79
+go test verdict line present ('ok'): True
+steps whose Go successor state differs from the model: 0
+Go successor states with agreedValue != nil: 0
+per-cycle shift taken from the model: ballots +1, s1 sessions +1, s2 sessions +1
+RESULT: path reproduced on the Go handlers for all replayed steps, nobody learned
+[r53_b3_any] # execute:  python3 verify/tools/run_capped.py --mem-gb 6 --time-s 600 -- ./pan -a -m80
+[r53_b3_any] error: max search depth too small
+[r53_b3_any] pan:1: acceptance cycle (at depth 32)
+[r53_b3_any] pan: wrote paxos.pml.trail
+[r53_b3_any] State-vector 100 byte, depth reached 79, errors: 1
+[r53_b3_any]   4009432 states, stored (6.42199e+06 visited)
+[r53_b3_any]  29901827 transitions (= visited+matched)
+[r53_b3_any] pan: elapsed time 7.41 seconds
+[r53_b3_any] pan: rate 866665.86 states/second
+[r53_b3_any] run_capped: finished wall=7.7s peak_rss=0.60GB cap=6GB limit=600s
+[r53_b3_any] # exit status: 0
+[r53_b3_any] # trail: out/r53_b3_any.trail (replay: tools/replay.sh)
+[r53_b3_quiet] # execute:  python3 verify/tools/run_capped.py --mem-gb 6 --time-s 600 -- ./pan -a -m100000
+[r53_b3_quiet] State-vector 100 byte, depth reached 28, errors: 0
+[r53_b3_quiet]      1698 states, stored
+[r53_b3_quiet]      3828 transitions (= stored+matched)
+[r53_b3_quiet] pan: elapsed time 0 seconds
+[r53_b3_quiet] run_capped: finished wall=0.2s peak_rss=0.00GB cap=6GB limit=600s
+[r53_b3_quiet] # exit status: 0
+[r53_b3_quiet_p12] # execute:  python3 verify/tools/run_capped.py --mem-gb 6 --time-s 600 -- ./pan -a -m100000
+[r53_b3_quiet_p12] State-vector 116 byte, depth reached 28, errors: 0
+[r53_b3_quiet_p12]      1698 states, stored
+[r53_b3_quiet_p12]      3828 transitions (= stored+matched)
+[r53_b3_quiet_p12] pan: elapsed time 0.01 seconds
+[r53_b3_quiet_p12] run_capped: finished wall=0.2s peak_rss=0.00GB cap=6GB limit=600s
+[r53_b3_quiet_p12] # exit status: 0
+[r53_b4_fair] # execute:  python3 verify/tools/run_capped.py --mem-gb 6 --time-s 600 -- ./pan -a -m80
+[r53_b4_fair] error: max search depth too small
+[r53_b4_fair] pan:1: acceptance cycle (at depth 30)
+[r53_b4_fair] pan: wrote paxos.pml.trail
+[r53_b4_fair] State-vector 100 byte, depth reached 79, errors: 1
+[r53_b4_fair]  15903693 states, stored (1.80882e+07 visited)
+[r53_b4_fair]  71898146 transitions (= visited+matched)
+[r53_b4_fair] pan: elapsed time 19.5 seconds
+[r53_b4_fair] pan: rate 925701.38 states/second
+[r53_b4_fair] run_capped: finished wall=19.7s peak_rss=1.98GB cap=6GB limit=600s
+[r53_b4_fair] # exit status: 0
+[r53_b4_fair] # trail: out/r53_b4_fair.trail (replay: tools/replay.sh)
+[r53_b4_fair_trej] # execute:  python3 verify/tools/run_capped.py --mem-gb 6 --time-s 600 -- ./pan -a -m80
+[r53_b4_fair_trej] error: max search depth too small
+[r53_b4_fair_trej] pan:1: acceptance cycle (at depth 32)
+[r53_b4_fair_trej] pan: wrote paxos.pml.trail
+[r53_b4_fair_trej] State-vector 100 byte, depth reached 79, errors: 1
+[r53_b4_fair_trej]   4535740 states, stored (7.98045e+06 visited)
+[r53_b4_fair_trej]  31685222 transitions (= visited+matched)
+[r53_b4_fair_trej] pan: elapsed time 8.4 seconds
+[r53_b4_fair_trej] pan: rate 950053.81 states/second
+[r53_b4_fair_trej] run_capped: finished wall=8.6s peak_rss=0.65GB cap=6GB limit=600s
+[r53_b4_fair_trej] # exit status: 0
+[r53_b4_fair_trej] # trail: out/r53_b4_fair_trej.trail (replay: tools/replay.sh)
+[r53_b4_quiet] # execute:  python3 verify/tools/run_capped.py --mem-gb 6 --time-s 600 -- ./pan -a -m100000
+[r53_b4_quiet] State-vector 100 byte, depth reached 28, errors: 0
+[r53_b4_quiet]      1698 states, stored
+[r53_b4_quiet]      3828 transitions (= stored+matched)
+[r53_b4_quiet] pan: elapsed time 0 seconds
+[r53_b4_quiet] run_capped: finished wall=0.2s peak_rss=0.00GB cap=6GB limit=600s
+[r53_b4_quiet] # exit status: 0
+[r53_b3_p12_fair_trej_dnf] # execute:  python3 verify/tools/run_capped.py --mem-gb 6 --time-s 600 -- ./pan -a -m100000
+[r53_b3_p12_fair_trej_dnf] pan: resizing hashtable to -w26..  done
+[r53_b3_p12_fair_trej_dnf] pan: reached -DMEMLIM bound
+[r53_b3_p12_fair_trej_dnf] State-vector 116 byte, depth reached 186, errors: 0
+[r53_b3_p12_fair_trej_dnf]  27242678 states, stored (3.62419e+07 visited)
+[r53_b3_p12_fair_trej_dnf]  74235506 transitions (= visited+matched)
+[r53_b3_p12_fair_trej_dnf] pan: elapsed time 54.4 seconds
+[r53_b3_p12_fair_trej_dnf] pan: rate 666824.91 states/second
+[r53_b3_p12_fair_trej_dnf] run_capped: finished wall=54.6s peak_rss=4.41GB cap=6GB limit=600s
+[r53_b3_p12_fair_trej_dnf] # exit status: 0
+summary: verify/spin/out/summary.md
+RUNSH_EXIT=0

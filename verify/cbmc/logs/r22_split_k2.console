@@ -1,0 +1,2 @@
+r22_split_k2                 PASS              105.30s    6378 MB  ** 0 of 1451 failed (1 iterations)
+summary: verify/cbmc/logs/summary.tsv

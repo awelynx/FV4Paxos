@@ -1,0 +1,163 @@
+--cover is incompatible with --unwinding-assertions, so unwinding-assertions will be defaulted to false
+CBMC version 6.11.0 (cbmc-6.11.0) 64-bit arm64 macos
+Type-checking paxos
+Type-checking r21_prepare
+Generating GOTO Program
+Adding CPROVER library (arm64)
+Removal of function pointers and virtual functions
+Removing unused functions
+Generic Property Instrumentation
+Rewriting existing assertions as assumptions
+Ignoring block 9 location 1841 paxos_server_copy (missing source location)
+Ignoring block 10 location 1854 paxos_server_copy (missing source location)
+Ignoring block 9 location 1966 paxos_set_response (missing source location)
+Ignoring block 11 location 1985 paxos_set_response (missing source location)
+Starting Bounded Model Checking
+Passing problem to propositional reduction
+converting SSA
+Running propositional reduction
+SAT checker: instance is SATISFIABLE
+Running propositional reduction
+SAT checker: instance is SATISFIABLE
+Running propositional reduction
+SAT checker: instance is SATISFIABLE
+Running propositional reduction
+SAT checker: instance is SATISFIABLE
+Running propositional reduction
+SAT checker: instance is SATISFIABLE
+Running propositional reduction
+SAT checker: instance is SATISFIABLE
+Running propositional reduction
+SAT checker: instance is SATISFIABLE
+Running propositional reduction
+SAT checker inconsistent: instance is UNSATISFIABLE
+
+** coverage results:
+[advance_proposer.coverage.1] file c1/paxos.c line 395 function advance_proposer entry point: FAILED
+[advance_proposer.coverage.2] file c1/paxos.c line 396 function advance_proposer block 2 branch false: FAILED
+[advance_proposer.coverage.3] file c1/paxos.c line 396 function advance_proposer block 2 branch true: FAILED
+[advance_proposer.coverage.4] file c1/paxos.c line 406 function advance_proposer block 10 branch false: FAILED
+[advance_proposer.coverage.5] file c1/paxos.c line 406 function advance_proposer block 10 branch true: FAILED
+[advance_proposer.coverage.6] file c1/paxos.c line 415 function advance_proposer block 17 branch false: FAILED
+[advance_proposer.coverage.7] file c1/paxos.c line 415 function advance_proposer block 17 branch true: FAILED
+[any_peer.coverage.1] file verify/cbmc/r21_prepare.c line 42 function any_peer entry point: SATISFIED
+[any_value.coverage.1] file verify/cbmc/r21_prepare.c line 50 function any_value entry point: SATISFIED
+[any_value.coverage.2] file verify/cbmc/r21_prepare.c line 52 function any_value block 2 branch false: SATISFIED
+[any_value.coverage.3] file verify/cbmc/r21_prepare.c line 52 function any_value block 2 branch true: SATISFIED
+[broadcast.coverage.1] file c1/paxos.c line 214 function broadcast entry point: FAILED
+[broadcast.coverage.2] file c1/paxos.c line 215 function broadcast block 2 branch false: FAILED
+[broadcast.coverage.3] file c1/paxos.c line 215 function broadcast block 2 branch true: FAILED
+[broadcast.coverage.4] file c1/paxos.c line 221 function broadcast block 6 branch false: FAILED
+[broadcast.coverage.5] file c1/paxos.c line 221 function broadcast block 6 branch true: FAILED
+[broadcast.coverage.6] file c1/paxos.c line 226 function broadcast block 10 branch false: FAILED
+[broadcast.coverage.7] file c1/paxos.c line 226 function broadcast block 10 branch true: FAILED
+[broadcast.coverage.8] file c1/paxos.c line 229 function broadcast block 13 branch false: FAILED
+[broadcast.coverage.9] file c1/paxos.c line 229 function broadcast block 13 branch true: FAILED
+[handle_reply.coverage.1] file c1/paxos.c line 424 function handle_reply entry point: FAILED
+[handle_reply.coverage.2] file c1/paxos.c line 426 function handle_reply block 2 branch false: FAILED
+[handle_reply.coverage.3] file c1/paxos.c line 426 function handle_reply block 2 branch true: FAILED
+[handle_reply.coverage.4] file c1/paxos.c line 432 function handle_reply block 6 branch false: FAILED
+[handle_reply.coverage.5] file c1/paxos.c line 432 function handle_reply block 6 branch true: FAILED
+[handle_reply.coverage.6] file c1/paxos.c line 439 function handle_reply block 13 branch false: FAILED
+[handle_reply.coverage.7] file c1/paxos.c line 439 function handle_reply block 13 branch true: FAILED
+[handle_reply.coverage.8] file c1/paxos.c line 443 function handle_reply block 17 branch false: FAILED
+[handle_reply.coverage.9] file c1/paxos.c line 443 function handle_reply block 17 branch true: FAILED
+[handle_reply.coverage.10] file c1/paxos.c line 449 function handle_reply block 26 branch false: FAILED
+[handle_reply.coverage.11] file c1/paxos.c line 449 function handle_reply block 26 branch true: FAILED
+[handle_reply.coverage.12] file c1/paxos.c line 451 function handle_reply block 31 branch false: FAILED
+[handle_reply.coverage.13] file c1/paxos.c line 451 function handle_reply block 31 branch true: FAILED
+[handle_reply.coverage.14] file c1/paxos.c line 455 function handle_reply block 36 branch false: FAILED
+[handle_reply.coverage.15] file c1/paxos.c line 455 function handle_reply block 36 branch true: FAILED
+[handle_reply.coverage.16] file c1/paxos.c line 459 function handle_reply block 42 branch false: FAILED
+[handle_reply.coverage.17] file c1/paxos.c line 459 function handle_reply block 42 branch true: FAILED
+[handle_reply.coverage.18] file c1/paxos.c line 461 function handle_reply block 44 branch false: FAILED
+[handle_reply.coverage.19] file c1/paxos.c line 461 function handle_reply block 44 branch true: FAILED
+[handle_reply.coverage.20] file c1/paxos.c line 466 function handle_reply block 49 branch false: FAILED
+[handle_reply.coverage.21] file c1/paxos.c line 466 function handle_reply block 49 branch true: FAILED
+[handle_request.coverage.1] file c1/paxos.c line 332 function handle_request entry point: SATISFIED
+[handle_request.coverage.2] file c1/paxos.c line 334 function handle_request block 2 branch false: SATISFIED
+[handle_request.coverage.3] file c1/paxos.c line 334 function handle_request block 2 branch true: SATISFIED
+[handle_request.coverage.4] file c1/paxos.c line 344 function handle_request block 8 branch false: FAILED
+[handle_request.coverage.5] file c1/paxos.c line 344 function handle_request block 8 branch true: SATISFIED
+[handle_request.coverage.6] file c1/paxos.c line 354 function handle_request block 9 branch false: FAILED
+[handle_request.coverage.7] file c1/paxos.c line 354 function handle_request block 9 branch true: FAILED
+[handle_request.coverage.8] file c1/paxos.c line 364 function handle_request block 10 branch false: FAILED
+[handle_request.coverage.9] file c1/paxos.c line 364 function handle_request block 10 branch true: FAILED
+[handle_request.coverage.10] file c1/paxos.c line 349 function handle_request block 16 branch false: SATISFIED
+[handle_request.coverage.11] file c1/paxos.c line 349 function handle_request block 16 branch true: SATISFIED
+[handle_request.coverage.12] file c1/paxos.c line 357 function handle_request block 21 branch false: FAILED
+[handle_request.coverage.13] file c1/paxos.c line 357 function handle_request block 21 branch true: FAILED
+[handle_request.coverage.14] file c1/paxos.c line 374 function handle_request block 32 branch false: SATISFIED
+[handle_request.coverage.15] file c1/paxos.c line 374 function handle_request block 32 branch true: SATISFIED
+[main.coverage.1] file verify/cbmc/r21_prepare.c line 79 function main entry point: SATISFIED
+[main.coverage.2] file verify/cbmc/r21_prepare.c line 138 function main block 31 branch false: SATISFIED
+[main.coverage.3] file verify/cbmc/r21_prepare.c line 138 function main block 31 branch true: FAILED
+[main.coverage.4] file verify/cbmc/r21_prepare.c line 138 function main block 35 branch false: SATISFIED
+[main.coverage.5] file verify/cbmc/r21_prepare.c line 138 function main block 35 branch true: FAILED
+[main.coverage.6] file verify/cbmc/r21_prepare.c line 153 function main block 42 branch false: SATISFIED
+[main.coverage.7] file verify/cbmc/r21_prepare.c line 153 function main block 42 branch true: FAILED
+[main.coverage.8] file verify/cbmc/r21_prepare.c line 153 function main block 46 branch false: SATISFIED
+[main.coverage.9] file verify/cbmc/r21_prepare.c line 153 function main block 46 branch true: FAILED
+[main.coverage.10] file verify/cbmc/r21_prepare.c line 165 function main block 52 branch false: SATISFIED
+[main.coverage.11] file verify/cbmc/r21_prepare.c line 165 function main block 52 branch true: SATISFIED
+[main.coverage.12] file verify/cbmc/r21_prepare.c line 175 function main block 56 branch false: SATISFIED
+[main.coverage.13] file verify/cbmc/r21_prepare.c line 175 function main block 56 branch true: SATISFIED
+[new_responses.coverage.1] file c1/paxos.c line 71 function new_responses entry point: SATISFIED
+[next_int.coverage.1] file c1/paxos.c line 209 function next_int entry point: FAILED
+[paxos_address.coverage.1] file c1/paxos.c line 164 function paxos_address entry point: FAILED
+[paxos_address.coverage.2] file c1/paxos.c line 165 function paxos_address block 3 branch false: FAILED
+[paxos_address.coverage.3] file c1/paxos.c line 165 function paxos_address block 3 branch true: FAILED
+[paxos_message_handler.coverage.1] file c1/paxos.c line 478 function paxos_message_handler entry point: SATISFIED
+[paxos_message_handler.coverage.2] file c1/paxos.c line 479 function paxos_message_handler block 2 branch false: FAILED
+[paxos_message_handler.coverage.3] file c1/paxos.c line 479 function paxos_message_handler block 2 branch true: SATISFIED
+[paxos_message_handler.coverage.4] file c1/paxos.c line 485 function paxos_message_handler block 5 branch false: FAILED
+[paxos_message_handler.coverage.5] file c1/paxos.c line 485 function paxos_message_handler block 5 branch true: SATISFIED
+[paxos_message_handler.coverage.6] file c1/paxos.c line 488 function paxos_message_handler block 7 branch false: FAILED
+[paxos_message_handler.coverage.7] file c1/paxos.c line 488 function paxos_message_handler block 7 branch true: FAILED
+[paxos_message_handler.coverage.8] file c1/paxos.c line 491 function paxos_message_handler block 9 branch false: FAILED
+[paxos_message_handler.coverage.9] file c1/paxos.c line 491 function paxos_message_handler block 9 branch true: FAILED
+[paxos_message_list_free.coverage.1] file c1/paxos.c line 143 function paxos_message_list_free entry point: SATISFIED
+[paxos_new_server.coverage.1] file c1/paxos.c line 77 function paxos_new_server entry point: SATISFIED
+[paxos_new_server.coverage.2] file c1/paxos.c line 78 function paxos_new_server block 2 branch false: FAILED
+[paxos_new_server.coverage.3] file c1/paxos.c line 78 function paxos_new_server block 2 branch true: SATISFIED
+[paxos_new_server.coverage.4] file c1/paxos.c line 82 function paxos_new_server block 5 branch false: SATISFIED
+[paxos_new_server.coverage.5] file c1/paxos.c line 82 function paxos_new_server block 5 branch true: SATISFIED
+[paxos_nil.coverage.1] file c1/paxos.c line 20 function paxos_nil entry point: SATISFIED
+[paxos_server_copy.coverage.1] file c1/paxos.c line 97 function paxos_server_copy entry point: SATISFIED
+[paxos_server_copy.coverage.2] file c1/paxos.c line 100 function paxos_server_copy block 3 branch false: FAILED
+[paxos_server_copy.coverage.3] file c1/paxos.c line 100 function paxos_server_copy block 3 branch true: SATISFIED
+[paxos_server_copy.coverage.4] file c1/paxos.c line 104 function paxos_server_copy block 6 branch false: SATISFIED
+[paxos_server_copy.coverage.5] file c1/paxos.c line 104 function paxos_server_copy block 6 branch true: SATISFIED
+[paxos_server_copy.coverage.6] file c1/paxos.c line 107 function paxos_server_copy block 8 branch false: SATISFIED
+[paxos_server_copy.coverage.7] file c1/paxos.c line 107 function paxos_server_copy block 8 branch true: FAILED
+[paxos_server_free.coverage.1] file c1/paxos.c line 149 function paxos_server_free entry point: SATISFIED
+[paxos_set_response.coverage.1] file c1/paxos.c line 125 function paxos_set_response entry point: SATISFIED
+[paxos_set_response.coverage.2] file c1/paxos.c line 126 function paxos_set_response block 2 branch false: FAILED
+[paxos_set_response.coverage.3] file c1/paxos.c line 126 function paxos_set_response block 2 branch true: SATISFIED
+[paxos_set_response.coverage.4] file c1/paxos.c line 130 function paxos_set_response block 5 branch false: SATISFIED
+[paxos_set_response.coverage.5] file c1/paxos.c line 130 function paxos_set_response block 5 branch true: SATISFIED
+[paxos_set_response.coverage.6] file c1/paxos.c line 133 function paxos_set_response block 7 branch false: SATISFIED
+[paxos_set_response.coverage.7] file c1/paxos.c line 133 function paxos_set_response block 7 branch true: FAILED
+[paxos_string.coverage.1] file c1/paxos.c line 25 function paxos_string entry point: SATISFIED
+[paxos_successors_free.coverage.1] file c1/paxos.c line 156 function paxos_successors_free entry point: SATISFIED
+[paxos_successors_free.coverage.2] file c1/paxos.c line 156 function paxos_successors_free block 3 branch false: SATISFIED
+[paxos_successors_free.coverage.3] file c1/paxos.c line 156 function paxos_successors_free block 3 branch true: SATISFIED
+[same_text.coverage.1] file verify/cbmc/r21_prepare.c line 62 function same_text entry point: SATISFIED
+[same_value.coverage.1] file verify/cbmc/r21_prepare.c line 67 function same_value entry point: SATISFIED
+[same_value.coverage.2] file verify/cbmc/r21_prepare.c line 67 function same_value block 1 branch false: FAILED
+[same_value.coverage.3] file verify/cbmc/r21_prepare.c line 67 function same_value block 1 branch true: SATISFIED
+[same_value.coverage.4] file verify/cbmc/r21_prepare.c line 70 function same_value block 3 branch false: SATISFIED
+[same_value.coverage.5] file verify/cbmc/r21_prepare.c line 70 function same_value block 3 branch true: SATISFIED
+[server_index.coverage.1] file c1/paxos.c line 384 function server_index entry point: FAILED
+[server_index.coverage.2] file c1/paxos.c line 384 function server_index block 3 branch false: FAILED
+[server_index.coverage.3] file c1/paxos.c line 384 function server_index block 3 branch true: FAILED
+[server_index.coverage.4] file c1/paxos.c line 385 function server_index block 6 branch false: FAILED
+[server_index.coverage.5] file c1/paxos.c line 385 function server_index block 6 branch true: FAILED
+[text_equals.coverage.1] file c1/paxos.c line 45 function text_equals entry point: FAILED
+[text_equals.coverage.2] file c1/paxos.c line 45 function text_equals block 1 branch false: FAILED
+[text_equals.coverage.3] file c1/paxos.c line 45 function text_equals block 1 branch true: FAILED
+[text_equals.coverage.4] file c1/paxos.c line 46 function text_equals block 2 branch false: FAILED
+[text_equals.coverage.5] file c1/paxos.c line 46 function text_equals block 2 branch true: FAILED
+
+** 51 of 125 covered (40.8%)
+run_capped: finished wall=0.7s peak_rss=0.02GB cap=4GB limit=120s

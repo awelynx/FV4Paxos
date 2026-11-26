@@ -1,0 +1,2 @@
+r22_nomem_k2                 DID-NOT-FINISH    604.61s   22461 MB  killed at the 600s limit; last phase: Runtime decision procedure: 516.138s
+summary: verify/cbmc/logs/summary.tsv

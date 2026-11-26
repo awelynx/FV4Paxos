@@ -1,0 +1,11 @@
+UNION label=S0 records=211 new=211 union_after=211 new_TIMER=1 new_PRQ=27 new_PRS=106 new_ARQ=20 new_ARS=48 new_DRQ=9
+UNION label=S1a records=385 new=174 union_after=385 new_TIMER=0 new_PRQ=7 new_PRS=121 new_ARQ=4 new_ARS=36 new_DRQ=6
+UNION label=S1c records=176 new=176 union_after=561 new_TIMER=1 new_PRQ=21 new_PRS=89 new_ARQ=14 new_ARS=42 new_DRQ=9
+UNION label=S2a records=1484 new=1224 union_after=1785 new_TIMER=1 new_PRQ=274 new_PRS=735 new_ARQ=92 new_ARS=48 new_DRQ=74
+UNION label=S3 records=19 new=0 union_after=1785 new_TIMER=0 new_PRQ=0 new_PRS=0 new_ARQ=0 new_ARS=0 new_DRQ=0
+UNION label=S3d records=19 new=0 union_after=1785 new_TIMER=0 new_PRQ=0 new_PRS=0 new_ARQ=0 new_ARS=0 new_DRQ=0
+UNION label=S3r records=399 new=358 union_after=2143 new_TIMER=13 new_PRQ=37 new_PRS=143 new_ARQ=39 new_ARS=104 new_DRQ=22
+UNION label=S2b records=3440 new=2970 union_after=5113 new_TIMER=5 new_PRQ=305 new_PRS=1769 new_ARQ=232 new_ARS=496 new_DRQ=163
+UNION label=S1b records=5593 new=4822 union_after=9935 new_TIMER=18 new_PRQ=278 new_PRS=3158 new_ARQ=174 new_ARS=1090 new_DRQ=104
+UNION label=S2c records=13384 new=8927 union_after=18862 new_TIMER=5 new_PRQ=973 new_PRS=5421 new_ARQ=848 new_ARS=1288 new_DRQ=392
+UNION_TOTAL distinct=18862 conflicts=0

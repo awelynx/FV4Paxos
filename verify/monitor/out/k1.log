@@ -1,0 +1,48 @@
+=== RUN   TestMonitorSearch
+MON mode=k1 monitor_quorum=2
+MON S0/with-history FINISHED states=7927 edges=36217 max_depth=16 max_frontier=1693 max_pending=7 zero_successor_deliveries=0 time=0.24s peak_rss=22MB mode=full (parent indices and edge list kept)
+MON S0/with-history projection: protocol_states=7927 (DIFFERS from pilot 883) protocol_edges=36217 (DIFFERS from pilot 2842) distinct_monitor_histories=59
+MON S0/with-history events: timer=1 deliver=36216 duplicate=0 drop=0
+MON S0/with-history terminal states: total=1 by_number_of_learned_nodes: 0=0 1=0 2=0 3=1
+MON S0/with-history   terminal class x1 (first at depth 16): learned=3 s1:phase=decide,sid=1,N=1,ok=0/0 any_time_timers_used=[0 0 0] dup=0 drop=0 undeliverable_pending=0
+MON S0/with-history alarm_edges=1098
+MON S0/with-history   alarm Q5a: 1011 edges
+MON S0/with-history   alarm Q5b: 87 edges
+MON S0/with-history FIRST ALARM at event 5 (BFS order: no alarm on a shorter path):
+MON S0/with-history   Q5b: s1 emitted DecideRequest("v1") sid=1, ballot 1, but chosenAt(1,"v1") is false; votes={(s3,1,"v1")}
+MON S0/with-history   event 1: timer s1 [successor 0 of 1; emits prepare s1->s1 (sid=1 N=1), prepare s1->s2 (sid=1 N=1), prepare s1->s3 (sid=1 N=1)]
+MON S0/with-history   event 2: deliver prepare s1->s1 (sid=1 N=1) [successor 0 of 1; emits promise s1->s1 (sid=1 ok=true Np=0 Na=0 Va=<nil>)]
+MON S0/with-history   event 3: deliver promise s1->s1 (sid=1 ok=true Np=0 Na=0 Va=<nil>) [successor 0 of 2; emits accept-request s1->s1 (sid=1 N=1 V=v1), accept-request s1->s2 (sid=1 N=1 V=v1), accept-request s1->s3 (sid=1 N=1 V=v1)]
+MON S0/with-history   event 4: deliver accept-request s1->s3 (sid=1 N=1 V=v1) [successor 0 of 1; emits accept-response s3->s1 (sid=1 ok=true Np=0)]
+MON S0/with-history   event 5: deliver accept-response s3->s1 (sid=1 ok=true Np=0) [successor 0 of 2; emits decide s1->s1 (sid=1 V=v1), decide s1->s2 (sid=1 V=v1), decide s1->s3 (sid=1 V=v1)]
+MON S0/with-history   end state: learned: s1=<nil> s2=<nil> s3=<nil>; votes={(s3,1,"v1")}
+MON S0/with-history   history at the alarm: votes={(s3,1,"v1")};sent={(s1,sid=1,1,"v1")};activated={"v1"};learned={s1:first=-,now=<nil> s2:first=-,now=<nil> s3:first=-,now=<nil>};promises={s1:sid=1[]}
+MON S0/with-history antecedents (edges): Q5a learn_transitions=9723 | Q5b decide_emissions=1188 | Q4 handler_already_learned=11716 (decide_redelivered=0 timer=0) | votes: accept_requests_handled=5298 answered_ok=5298 new_votes=5298 answered_not_ok=0 | H1: n_p_increased=2229 accept_request_below_promise=0 | H2: accept_emissions=27 of_which_ballot_already_used_by_other_sender_or_session=0 | H3: accept_emissions=27 of_which_promise_log_had_accepted_value=0 ok_promises_with_accepted_ballot_logged=0 ok_promises_with_va_but_na_zero_delivered=1368
+MON S0/with-history antecedents (states): Q2a some_value_chosen=6996 two_values_activated=0 | Q2b at_least_two_nodes_learned=3811 | W9 s1_and_s2_learned=1967
+MON S0/with-history witness counts: W1 chosen_states=6996 W2 learned_states=6235 W3 two_successor_deliveries=1080 W5 already_counted_edges=0 W6 old_session_reply_edges=0 (of_which_noop_verified=0) W7 adoption_edges=0 W8a edges=0 states=0 W10 states=2250 prepare_rejected_edges=2997
+MON K1 RESULT: alarm fired at event 5: Q5b
+MON_FIXTURE timer 0 0 0
+MON_FIXTURE deliver 1 0 0 0
+MON_FIXTURE deliver 2 1 0 0
+MON_FIXTURE deliver 3 2 2 0
+MON_FIXTURE deliver 4 3 0 0
+MON K1   timer s1; prepare s1->s1; promise s1->s1 #0/2; accept-request s1->s3; accept-response s3->s1 #0/2 => Q5b votes={(s3,1,"v1")}
+MON K1   timer s1; prepare s1->s1; promise s1->s1 #0/2; accept-request s1->s1; accept-response s1->s1 #0/2 => Q5b votes={(s1,1,"v1")}
+MON_FIXTURE_PLANNED timer 0 0 0
+MON_FIXTURE_PLANNED deliver 1 0 0 0
+MON_FIXTURE_PLANNED deliver 2 1 0 0
+MON_FIXTURE_PLANNED deliver 3 2 0 0
+MON_FIXTURE_PLANNED deliver 4 3 0 0
+MON K1   timer s1; prepare s1->s1; promise s1->s1 #0/2; accept-request s1->s2; accept-response s2->s1 #0/2 => Q5b votes={(s2,1,"v1")}
+MON K1   timer s1; prepare s1->s2; promise s2->s1 #0/2; accept-request s1->s3; accept-response s3->s1 #0/2 => Q5b votes={(s3,1,"v1")}
+MON K1   timer s1; prepare s1->s2; promise s2->s1 #0/2; accept-request s1->s1; accept-response s1->s1 #0/2 => Q5b votes={(s1,1,"v1")}
+MON K1   timer s1; prepare s1->s2; promise s2->s1 #0/2; accept-request s1->s2; accept-response s2->s1 #0/2 => Q5b votes={(s2,1,"v1")}
+MON K1   timer s1; prepare s1->s3; promise s3->s1 #0/2; accept-request s1->s3; accept-response s3->s1 #0/2 => Q5b votes={(s3,1,"v1")}
+MON K1   timer s1; prepare s1->s3; promise s3->s1 #0/2; accept-request s1->s1; accept-response s1->s1 #0/2 => Q5b votes={(s1,1,"v1")}
+MON K1   timer s1; prepare s1->s3; promise s3->s1 #0/2; accept-request s1->s2; accept-response s2->s1 #0/2 => Q5b votes={(s2,1,"v1")}
+MON K1 alarm edges at event 5: 9
+MON K1 planned path (timer s1; prepare s1->s1; promise s1->s1 #0/2; accept-request s1->s1; accept-response s1->s1 #0/2) is among the minimal alarms: true
+--- PASS: TestMonitorSearch (0.24s)
+PASS
+ok  	coms4113/hw5/pkg/paxos	0.297s
+exit=0

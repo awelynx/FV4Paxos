@@ -1,0 +1,5 @@
+EQUIV_SCN name=S3d mode=full finished=true states=37 edges=56 expanded=37 frontier=0 max_depth=11 max_pending=5 terminal=8 deliveries=37 duplicates=0 drops=14 timer_events=1 two_successor_handler_events=4 distinct_local=19 local_two_successors=4 local_TIMER=1 local_PRQ=3 local_PRS=5 local_ARQ=3 local_ARS=5 local_DRQ=2 node_states=20 messages=13 seconds=0.0 maxrss_mb=6
+EQUIV_PATHS paths=37 steps=217
+EQUIV_EQ_GO nodes=20 node_pairs=400 node_pairs_equal=24 messages=13 message_pairs=169 message_pairs_equal=13
+PASS
+coverage: 49.0% of statements in ./pkg/paxos

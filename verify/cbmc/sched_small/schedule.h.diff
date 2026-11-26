@@ -1,0 +1,25 @@
+--- fuzzing/schedule.h	2026-11-25 08:14:12
++++ verify/cbmc/sched_small/schedule.h	2026-11-25 08:25:03
+@@ -1,11 +1,20 @@
+ #ifndef FV4PAXOS_SCHEDULE_H
+ #define FV4PAXOS_SCHEDULE_H
+ 
+-#include "../c1/paxos.h"
++/* COPY of fuzzing/schedule.h for the CBMC runs (R22).  Two changes only:
++ *  1. paxos.h is found through the include path (-I c1);
++ *  2. PAXOS_SCHEDULE_STEPS comes from R22_SCHEDULE_STEPS (default 64, the
++ *     original value), which also sizes the pending pool (3 * steps).
++ * See verify/cbmc/RESULTS.md for why this is needed and what it changes. */
++#include "paxos.h"
+ 
++#ifndef R22_SCHEDULE_STEPS
++#define R22_SCHEDULE_STEPS 64
++#endif
++
+ enum {
+     PAXOS_SCHEDULE_NODES = 3,
+-    PAXOS_SCHEDULE_STEPS = 64,
++    PAXOS_SCHEDULE_STEPS = R22_SCHEDULE_STEPS,
+     PAXOS_SCHEDULE_PENDING = PAXOS_SCHEDULE_STEPS * PAXOS_SCHEDULE_NODES,
+     PAXOS_SCHEDULE_BYTES_PER_STEP = 2,
+ };

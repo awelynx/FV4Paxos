@@ -1,0 +1,86 @@
+# run: r52_r3_DTW_m52
+# generate: spin -o2 -a -DLIVE -DDUMP -DRETRIES=3 -DPREM_A2 -DPREM_A3 paxos.pml
+# compile:  cc -O2 -w -DMEMLIM=4096 -DNOREDUCE  -o pan pan.c
+# execute:  python3 verify/tools/run_capped.py --mem-gb 6 --time-s 600 -- ./pan -a -f -m52
+# binary reused from run r52_r3_DTW_m24 (identical generate/compile commands)
+error: max search depth too small
+Depth=      51 States=    1e+06 Transitions= 9.66e+06 Memory=   172.155	t=     2.59 R=   4e+05
+Depth=      51 States=    2e+06 Transitions= 2.37e+07 Memory=   207.214	t=     6.32 R=   3e+05
+Depth=      51 States=    3e+06 Transitions= 3.73e+07 Memory=   240.710	t=       10 R=   3e+05
+Depth=      51 States=    4e+06 Transitions= 4.97e+07 Memory=   273.815	t=     13.5 R=   3e+05
+Depth=      51 States=    5e+06 Transitions= 6.29e+07 Memory=   307.897	t=     17.1 R=   3e+05
+Depth=      51 States=    6e+06 Transitions= 7.56e+07 Memory=   343.542	t=     20.6 R=   3e+05
+Depth=      51 States=    7e+06 Transitions= 8.84e+07 Memory=   374.401	t=     24.3 R=   3e+05
+Depth=      51 States=    8e+06 Transitions= 1.02e+08 Memory=   408.776	t=       28 R=   3e+05
+Depth=      51 States=    9e+06 Transitions= 1.15e+08 Memory=   439.929	t=     31.8 R=   3e+05
+Depth=      51 States=    1e+07 Transitions= 1.28e+08 Memory=   472.253	t=     35.6 R=   3e+05
+Depth=      51 States=  1.1e+07 Transitions= 1.44e+08 Memory=   504.186	t=     39.9 R=   3e+05
+Depth=      51 States=  1.2e+07 Transitions= 1.58e+08 Memory=   537.975	t=     43.9 R=   3e+05
+Depth=      51 States=  1.3e+07 Transitions= 1.73e+08 Memory=   572.350	t=       48 R=   3e+05
+Depth=      51 States=  1.4e+07 Transitions= 1.88e+08 Memory=   601.354	t=     52.3 R=   3e+05
+Depth=      51 States=  1.5e+07 Transitions= 2.03e+08 Memory=   633.971	t=     56.6 R=   3e+05
+Depth=      51 States=  1.6e+07 Transitions= 2.18e+08 Memory=   664.245	t=       61 R=   3e+05
+Depth=      51 States=  1.7e+07 Transitions= 2.31e+08 Memory=   696.179	t=     64.8 R=   3e+05
+Depth=      51 States=  1.8e+07 Transitions= 2.44e+08 Memory=   731.237	t=     68.3 R=   3e+05
+Depth=      51 States=  1.9e+07 Transitions= 2.57e+08 Memory=   763.073	t=       72 R=   3e+05
+Depth=      51 States=    2e+07 Transitions= 2.71e+08 Memory=   795.886	t=     75.9 R=   3e+05
+Depth=      51 States=  2.1e+07 Transitions= 2.84e+08 Memory=   828.210	t=     79.8 R=   3e+05
+Depth=      51 States=  2.2e+07 Transitions=    3e+08 Memory=   862.487	t=     83.9 R=   3e+05
+Depth=      51 States=  2.3e+07 Transitions= 3.14e+08 Memory=   893.054	t=     88.1 R=   3e+05
+Depth=      51 States=  2.4e+07 Transitions= 3.29e+08 Memory=   925.378	t=     92.4 R=   3e+05
+Depth=      51 States=  2.5e+07 Transitions= 3.44e+08 Memory=   954.870	t=     96.9 R=   3e+05
+Depth=      51 States=  2.6e+07 Transitions= 3.57e+08 Memory=   989.050	t=      100 R=   3e+05
+Depth=      51 States=  2.7e+07 Transitions= 3.71e+08 Memory=  1021.764	t=      104 R=   3e+05
+Depth=      51 States=  2.8e+07 Transitions= 3.86e+08 Memory=  1057.604	t=      108 R=   3e+05
+Depth=      51 States=  2.9e+07 Transitions=    4e+08 Memory=  1086.804	t=      113 R=   3e+05
+Depth=      51 States=    3e+07 Transitions= 4.14e+08 Memory=  1122.350	t=      117 R=   3e+05
+Depth=      51 States=  3.1e+07 Transitions= 4.29e+08 Memory=  1158.581	t=      121 R=   3e+05
+Depth=      51 States=  3.2e+07 Transitions= 4.44e+08 Memory=  1194.128	t=      125 R=   3e+05
+Depth=      51 States=  3.3e+07 Transitions=  4.6e+08 Memory=  1230.358	t=      129 R=   3e+05
+Depth=      51 States=  3.4e+07 Transitions= 4.74e+08 Memory=  1260.241	t=      133 R=   3e+05
+pan: resizing hashtable to -w26..  done
+Depth=      51 States=  3.5e+07 Transitions= 4.88e+08 Memory=  1785.327	t=      138 R=   3e+05
+Depth=      51 States=  3.6e+07 Transitions= 5.02e+08 Memory=  1816.968	t=      142 R=   3e+05
+Depth=      51 States=  3.7e+07 Transitions= 5.17e+08 Memory=  1849.096	t=      146 R=   3e+05
+Depth=      51 States=  3.8e+07 Transitions= 5.31e+08 Memory=  1880.639	t=      150 R=   3e+05
+Depth=      51 States=  3.9e+07 Transitions= 5.46e+08 Memory=  1914.721	t=      154 R=   3e+05
+Depth=      51 States=    4e+07 Transitions= 5.61e+08 Memory=  1947.339	t=      158 R=   3e+05
+Depth=      51 States=  4.1e+07 Transitions= 5.76e+08 Memory=  1982.495	t=      162 R=   3e+05
+Depth=      51 States=  4.2e+07 Transitions= 5.91e+08 Memory=  2010.718	t=      167 R=   3e+05
+Depth=      51 States=  4.3e+07 Transitions= 6.06e+08 Memory=  2039.526	t=      171 R=   3e+05
+Depth=      51 States=  4.4e+07 Transitions= 6.19e+08 Memory=  2067.944	t=      175 R=   3e+05
+pan:1: acceptance cycle (at depth 42)
+pan: wrote paxos.pml.trail
+
+(Spin Version 6.5.2 -- 6 December 2019)
+Warning: Search not completed
+
+Full statespace search for:
+	never claim         	+ (live)
+	assertion violations	+ (if within scope of claim)
+	acceptance   cycles 	+ (fairness enabled)
+	invalid end states	- (disabled by never claim)
+
+State-vector 164 byte, depth reached 51, errors: 1
+  8672223 states, stored (4.44515e+07 visited)
+5.7982491e+08 states, matched
+6.2427644e+08 transitions (= visited+matched)
+        0 atomic steps
+hash conflicts:  39185735 (resolved)
+
+Stats on memory usage (in Megabytes):
+ 1587.931	equivalent memory usage for states (stored*(State-vector + overhead))
+ 1572.329	actual memory usage for states (compression: 99.02%)
+         	state-vector as stored = 162 byte + 28 byte overhead
+  512.000	memory used for hash table (-w26)
+    0.003	memory used for DFS stack (-m52)
+    2.233	memory lost to fragmentation
+ 2082.104	total actual memory usage
+
+
+
+pan: elapsed time 177 seconds
+pan: rate 251764.45 states/second
+run_capped: finished wall=176.8s peak_rss=2.21GB cap=6GB limit=600s
+# exit status: 0
+# trail: out/r52_r3_DTW_m52.trail (replay: tools/replay.sh)

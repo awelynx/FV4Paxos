@@ -1,0 +1,31 @@
+run	verdict	expected	exit	wall_s	max_rss_MB	program_steps	variables	clauses	detail
+r23a_accept_mayfail	PASS	PASS	0	0.78	50	6143	72847	65291	** 0 of 1538 failed (1 iterations)
+r23a_accept_nofail	PASS	PASS	0	0.63	39	4315	57107	21583	** 0 of 1538 failed (1 iterations)
+r23a_accept_cover	COVER	COVER	0	0.76	47	NA	NA	NA	** 7 of 7 covered (100.0%)
+r23a_mut_strict	FAIL	FAIL	10	0.75	50	6143	72850	3531	** 3 of 1538 failed (4 iterations) :: [main.assertion.7] line 47 R23a grant: n_a == msg.n: FAILURE;[main.assertion.8] line 48 R23a grant: v_a == msg.value: FAILURE;[main.assertion.14] line 62 R23a reply.ok == (msg.n >= pre n_p): FAILURE;
+r23a_mut_reply_after	FAIL	FAIL	10	0.75	50	6143	72848	10292	** 1 of 1538 failed (2 iterations) :: [main.assertion.15] line 63 R23a reply n_p equals pre-state n_p: FAILURE;
+r23b_decide_mayfail	PASS	PASS	0	0.67	43	4959	60887	38059	** 0 of 1470 failed (1 iterations)
+r23b_decide_nofail	PASS	PASS	0	0.60	36	3591	51658	14801	** 0 of 1470 failed (1 iterations)
+r23b_decide_cover	COVER	COVER	0	0.88	39	NA	NA	NA	** 5 of 5 covered (100.0%)
+r23b_mut_no_va	FAIL	FAIL	10	0.68	43	4937	60873	4571	** 1 of 1458 failed (2 iterations) :: [main.assertion.6] line 41 R23b v_a == msg.value: FAILURE;
+r24_reply_mayfail	PASS	PASS	0	6.27	611	17832	963732	4171565	** 0 of 1885 failed (1 iterations)
+r24_reply_nofail	PASS	PASS	0	3.96	488	17322	689917	3348097	** 0 of 1882 failed (1 iterations)
+r24_reply_cover	COVER	COVER	0	5.06	570	NA	NA	NA	** 19 of 19 covered (100.0%)
+r24_reply_inv_mayfail	PASS	PASS	0	5.58	615	17873	964613	4174281	** 0 of 1963 failed (1 iterations)
+r24_reply_inv_nofail	PASS	PASS	0	3.51	494	17334	690594	3350076	** 0 of 1960 failed (1 iterations)
+r24_reply_inv_cover	COVER	COVER	0	5.65	607	NA	NA	NA	** 18 of 19 covered (94.7%)
+r24_narrative_noinv	FAIL	FAIL	10	6.14	596	17836	964136	80120	** 3 of 1901 failed (4 iterations) :: [main.assertion.32] line 215 R24 N1 response_count increases by exactly one: FAILURE;[main.assertion.33] line 217 R24 N2 with a majority the waiting successor exists exactly when response_count < 3: FAILURE;[main.assertion.34] line 219 R24 N3 the success_count that triggers the advance is 2 or 3: FAILURE;
+r24_mut_no_dedupe	FAIL	FAIL	10	5.35	588	17548	955946	76433	** 3 of 1854 failed (4 iterations) :: [main.assertion.11] line 155 R24 duplicate reply: one unchanged successor, no message: FAILURE;[main.assertion.32] line 226 R24 P first successor satisfies I1 and I2 when the pre-state does: FAILURE;[main.assertion.33] line 228 R24 P second successor satisfies I1 and I2 when the pre-state does: FAILURE;
+r24_mut_adopt_ge	FAIL	FAIL	10	5.69	591	17832	963734	164858	** 3 of 1885 failed (3 iterations) :: [main.assertion.16] line 171 R24 advance: n_a_max and value as after counting the reply: FAILURE;[main.assertion.21] line 182 R24 advance: one request per peer with the session id, n and value: FAILURE;[main.assertion.26] line 198 R24 waiting: value and n_a_max replaced exactly when prepare, ok, n_a > old n_a_max: FAILURE;
+r24_mut_majority	FAIL	FAIL	10	5.73	590	17831	963478	165477	** 6 of 1884 failed (3 iterations) :: [main.assertion.13] line 160 R24 counted reply: successor count is advance + keep: FAILURE;[main.assertion.22] line 191 R24 waiting: phase unchanged: FAILURE;[main.assertion.23] line 192 R24 waiting: response_count is next_int(old): FAILURE;[main.assertion.24] line 193 R24 waiting: the sender's bit is set, the others are unchanged: FAILURE;[main.assertion.25] line 196 R24 waiting: success_count moves only when the reply is ok: FAILURE;[main.assertion.30] line 206 R24 waiting: no outgoing message: FAILURE;
+r24_mut_majority_inv	FAIL	FAIL	10	5.49	635	17872	964359	60274	** 6 of 1962 failed (3 iterations) :: [main.assertion.13] line 160 R24 counted reply: successor count is advance + keep: FAILURE;[main.assertion.22] line 191 R24 waiting: phase unchanged: FAILURE;[main.assertion.23] line 192 R24 waiting: response_count is next_int(old): FAILURE;[main.assertion.24] line 193 R24 waiting: the sender's bit is set, the others are unchanged: FAILURE;[main.assertion.25] line 196 R24 waiting: success_count moves only when the reply is ok: FAILURE;[main.assertion.30] line 206 R24 waiting: no outgoing message: FAILURE;
+r25_start_mayfail	PASS	PASS	0	1.38	118	3564	210178	483740	** 0 of 1070 failed (1 iterations)
+r25_start_nofail	PASS	PASS	0	0.61	42	3992	54052	63457	** 0 of 1069 failed (1 iterations)
+r25_start_cover	COVER	COVER	0	0.58	46	NA	NA	NA	** 7 of 7 covered (100.0%)
+r25_trigger_mayfail	PASS	PASS	0	1.74	127	7167	247255	541271	** 0 of 1194 failed (1 iterations)
+r25_trigger_nofail	PASS	PASS	0	0.87	55	7463	76119	82549	** 0 of 1193 failed (1 iterations)
+r25_trigger_cover	COVER	COVER	0	1.73	132	NA	NA	NA	** 7 of 7 covered (100.0%)
+r25_mut_same_n_start	FAIL	FAIL	10	1.29	121	3556	209728	27716	** 2 of 1070 failed (2 iterations) :: [check_started.assertion.1] line 27 R25 started: proposer.n == next_int(old n_p): FAILURE;[check_started.assertion.10] line 41 R25 started: one ProposeRequest per peer with the new n and session id: FAILURE;
+r25_mut_same_n_trigger	FAIL	FAIL	10	1.73	134	7159	246805	36398	** 2 of 1194 failed (2 iterations) :: [check_started.assertion.1] line 27 R25 started: proposer.n == next_int(old n_p): FAILURE;[check_started.assertion.10] line 41 R25 started: one ProposeRequest per peer with the new n and session id: FAILURE;
+r25_mut_keep_n_a_max	FAIL	FAIL	10	1.37	123	3559	209922	29316	** 1 of 1064 failed (2 iterations) :: [check_started.assertion.5] line 33 R25 started: n_a_max == 0: FAILURE;
+r25_mut_trigger_in_place	FAIL	FAIL	10	1.60	127	6370	230007	20390	** 2 of 1194 failed (3 iterations) :: [check_started.assertion.9] line 38 R25 started: exactly three outgoing messages: FAILURE;[main.assertion.1] line 88 R25 trigger: input node untouched: FAILURE;

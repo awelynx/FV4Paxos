@@ -1,0 +1,4 @@
+COMPARE label=S2b records=3440 input_lines_equal=3440 c_status_ok=3440 set_equal=3440 ordered_equal=3440 multiset_equal=3440 nil_flag_equal=3440 mismatching_records=0
+COMPARE_DIRECTIONS label=S2b go_successors_missing_in_c=0 (in 0 records) c_successors_missing_in_go=0 (in 0 records)
+COMPARE_TOTALS label=S2b go_successors=3694 c_successors=3694 go_two_successor_records=254 c_two_successor_records=254
+COMPARE_MISMATCH_KINDS label=S2b status_not_ok=0 successor_count_differs=0 same_count_node_state_differs=0 same_count_same_node_states_outbox_differs=0 first_ids=

@@ -1,0 +1,2 @@
+r22_sliced_k6                DID-NOT-FINISH    600.24s    2991 MB  killed at the 600s limit; last phase: Starting Bounded Model Checking
+summary: verify/cbmc/logs/summary.tsv

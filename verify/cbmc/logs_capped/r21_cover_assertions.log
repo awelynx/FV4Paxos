@@ -1,0 +1,103 @@
+CBMC version 6.11.0 (cbmc-6.11.0) 64-bit arm64 macos
+Type-checking paxos
+Type-checking r21_prepare
+Generating GOTO Program
+Adding CPROVER library (arm64)
+Removal of function pointers and virtual functions
+Removing unused functions
+Generic Property Instrumentation
+Rewriting existing assertions as assumptions
+Starting Bounded Model Checking
+Passing problem to propositional reduction
+converting SSA
+Running propositional reduction
+SAT checker: instance is SATISFIABLE
+Running propositional reduction
+SAT checker: instance is SATISFIABLE
+Running propositional reduction
+SAT checker: instance is SATISFIABLE
+
+** coverage results:
+[advance_proposer.coverage.1] file c1/paxos.c line 403 function advance_proposer memset destination region writeable: FAILED
+[broadcast.coverage.1] file c1/paxos.c line 225 function broadcast realloc argument is dynamic object: FAILED
+[calloc.assertion.1] file <builtin-library-calloc> line 31 function calloc max allocation size exceeded: FAILED
+[calloc.assertion.2] file <builtin-library-calloc> line 36 function calloc max allocation may fail: FAILED
+[main.coverage.1] file verify/cbmc/r21_prepare.c line 110 function main R21 setup: three fixed peers: SATISFIED
+[main.coverage.2] file verify/cbmc/r21_prepare.c line 111 function main R21 setup: three response bits: SATISFIED
+[main.coverage.3] file verify/cbmc/r21_prepare.c line 113 function main R21 setup: timer is non-NULL: SATISFIED
+[main.coverage.4] file verify/cbmc/r21_prepare.c line 114 function main R21 setup: empty outbox: SATISFIED
+[main.coverage.5] file verify/cbmc/r21_prepare.c line 138 function main R21 input node acceptor fields untouched: SATISFIED
+[main.coverage.6] file verify/cbmc/r21_prepare.c line 145 function main R21 input node response bits untouched: SATISFIED
+[main.coverage.7] file verify/cbmc/r21_prepare.c line 151 function main R21 input node outbox untouched: SATISFIED
+[main.coverage.8] file verify/cbmc/r21_prepare.c line 153 function main R21 input message untouched: SATISFIED
+[main.coverage.9] file verify/cbmc/r21_prepare.c line 161 function main R21 status is PAXOS_OK or PAXOS_NO_MEMORY: SATISFIED
+[main.coverage.10] file verify/cbmc/r21_prepare.c line 166 function main R21 exactly one successor: SATISFIED
+[main.coverage.11] file verify/cbmc/r21_prepare.c line 167 function main R21 successor list is not nil: SATISFIED
+[main.coverage.12] file verify/cbmc/r21_prepare.c line 174 function main R21 H1 successor n_p >= pre n_p: SATISFIED
+[main.coverage.13] file verify/cbmc/r21_prepare.c line 176 function main R21 grant: successor n_p == msg.n: SATISFIED
+[main.coverage.14] file verify/cbmc/r21_prepare.c line 179 function main R21 reject: successor n_p == pre n_p: SATISFIED
+[main.coverage.15] file verify/cbmc/r21_prepare.c line 183 function main R21 outbox has exactly one message: SATISFIED
+[main.coverage.16] file verify/cbmc/r21_prepare.c line 184 function main R21 outbox storage is non-NULL: SATISFIED
+[main.coverage.17] file verify/cbmc/r21_prepare.c line 186 function main R21 reply kind is PROPOSE_RESPONSE: SATISFIED
+[main.coverage.18] file verify/cbmc/r21_prepare.c line 187 function main R21 reply.from == msg.to: SATISFIED
+[main.coverage.19] file verify/cbmc/r21_prepare.c line 188 function main R21 reply.to == msg.from: SATISFIED
+[main.coverage.20] file verify/cbmc/r21_prepare.c line 189 function main R21 reply session id == msg session id: SATISFIED
+[main.coverage.21] file verify/cbmc/r21_prepare.c line 190 function main R21 reply.ok == (msg.n > pre n_p): SATISFIED
+[main.coverage.22] file verify/cbmc/r21_prepare.c line 191 function main R21 reply n_p equals pre-state n_p: SATISFIED
+[main.coverage.23] file verify/cbmc/r21_prepare.c line 192 function main R21 reply n_a equals pre-state n_a: SATISFIED
+[main.coverage.24] file verify/cbmc/r21_prepare.c line 193 function main R21 reply v_a equals pre-state v_a: SATISFIED
+[main.coverage.25] file verify/cbmc/r21_prepare.c line 197 function main R21 frame: n_a unchanged: SATISFIED
+[main.coverage.26] file verify/cbmc/r21_prepare.c line 198 function main R21 frame: v_a unchanged: SATISFIED
+[main.coverage.27] file verify/cbmc/r21_prepare.c line 199 function main R21 frame: agreed_value unchanged: SATISFIED
+[main.coverage.28] file verify/cbmc/r21_prepare.c line 201 function main R21 frame: me, peers, timer unchanged: SATISFIED
+[main.coverage.29] file verify/cbmc/r21_prepare.c line 204 function main R21 frame: proposer.n unchanged: SATISFIED
+[main.coverage.30] file verify/cbmc/r21_prepare.c line 205 function main R21 frame: proposer.phase unchanged: SATISFIED
+[main.coverage.31] file verify/cbmc/r21_prepare.c line 206 function main R21 frame: proposer.n_a_max unchanged: SATISFIED
+[main.coverage.32] file verify/cbmc/r21_prepare.c line 208 function main R21 frame: proposer.value unchanged: SATISFIED
+[main.coverage.33] file verify/cbmc/r21_prepare.c line 210 function main R21 frame: proposer.success_count unchanged: SATISFIED
+[main.coverage.34] file verify/cbmc/r21_prepare.c line 212 function main R21 frame: proposer.response_count unchanged: SATISFIED
+[main.coverage.35] file verify/cbmc/r21_prepare.c line 214 function main R21 frame: proposer.session_id unchanged: SATISFIED
+[main.coverage.36] file verify/cbmc/r21_prepare.c line 216 function main R21 frame: proposer.initial_value unchanged: SATISFIED
+[main.coverage.37] file verify/cbmc/r21_prepare.c line 218 function main R21 frame: successor has three response bits: SATISFIED
+[main.coverage.38] file verify/cbmc/r21_prepare.c line 220 function main R21 successor owns its own response bits: SATISFIED
+[main.coverage.39] file verify/cbmc/r21_prepare.c line 222 function main R21 frame: proposer.responses contents unchanged: SATISFIED
+[main.coverage.40] file verify/cbmc/r21_prepare.c line 228 function main R21 second successor slot owns no memory: SATISFIED
+[main.coverage.41] file verify/cbmc/r21_prepare.c line 234 function main R21 no-memory: no successor: SATISFIED
+[main.coverage.42] file verify/cbmc/r21_prepare.c line 235 function main R21 no-memory: successor slots own no memory: SATISFIED
+[malloc.assertion.1] file <builtin-library-malloc> line 31 function malloc max allocation size exceeded: FAILED
+[malloc.assertion.2] file <builtin-library-malloc> line 36 function malloc max allocation may fail: FAILED
+[memcmp.precondition.1] file <builtin-library-memcmp> line 19 function memcmp memcmp region 1 readable: FAILED
+[memcmp.precondition.2] file <builtin-library-memcmp> line 21 function memcmp memcpy region 2 readable: FAILED
+[paxos_message_list_free.coverage.1] file c1/paxos.c line 143 function paxos_message_list_free free argument must be NULL or valid pointer: SATISFIED
+[paxos_message_list_free.coverage.2] file c1/paxos.c line 143 function paxos_message_list_free free argument must be dynamic object: SATISFIED
+[paxos_message_list_free.coverage.3] file c1/paxos.c line 143 function paxos_message_list_free free argument has offset zero: SATISFIED
+[paxos_message_list_free.coverage.4] file c1/paxos.c line 143 function paxos_message_list_free double free: SATISFIED
+[paxos_message_list_free.coverage.5] file c1/paxos.c line 143 function paxos_message_list_free free called for new[] object: SATISFIED
+[paxos_message_list_free.coverage.6] file c1/paxos.c line 143 function paxos_message_list_free free called for stack-allocated object: SATISFIED
+[paxos_server_copy.coverage.1] file c1/paxos.c line 108 function paxos_server_copy memcpy src/dst overlap: SATISFIED
+[paxos_server_copy.coverage.2] file c1/paxos.c line 108 function paxos_server_copy memcpy source region readable: SATISFIED
+[paxos_server_copy.coverage.3] file c1/paxos.c line 108 function paxos_server_copy memcpy destination region writeable: SATISFIED
+[paxos_server_free.coverage.1] file c1/paxos.c line 150 function paxos_server_free free argument must be NULL or valid pointer: SATISFIED
+[paxos_server_free.coverage.2] file c1/paxos.c line 150 function paxos_server_free free argument must be dynamic object: SATISFIED
+[paxos_server_free.coverage.3] file c1/paxos.c line 150 function paxos_server_free free argument has offset zero: SATISFIED
+[paxos_server_free.coverage.4] file c1/paxos.c line 150 function paxos_server_free double free: SATISFIED
+[paxos_server_free.coverage.5] file c1/paxos.c line 150 function paxos_server_free free called for new[] object: SATISFIED
+[paxos_server_free.coverage.6] file c1/paxos.c line 150 function paxos_server_free free called for stack-allocated object: SATISFIED
+[paxos_set_response.coverage.1] file c1/paxos.c line 134 function paxos_set_response memcpy src/dst overlap: SATISFIED
+[paxos_set_response.coverage.2] file c1/paxos.c line 134 function paxos_set_response memcpy source region readable: SATISFIED
+[paxos_set_response.coverage.3] file c1/paxos.c line 134 function paxos_set_response memcpy destination region writeable: SATISFIED
+[realloc.precondition_instance.1] file <builtin-library-realloc> line 20 function realloc free argument must be NULL or valid pointer: FAILED
+[realloc.precondition_instance.2] file <builtin-library-realloc> line 20 function realloc free argument must be dynamic object: FAILED
+[realloc.precondition_instance.3] file <builtin-library-realloc> line 20 function realloc free argument has offset zero: FAILED
+[realloc.precondition_instance.4] file <builtin-library-realloc> line 20 function realloc double free: FAILED
+[realloc.precondition_instance.5] file <builtin-library-realloc> line 20 function realloc free called for new[] object: FAILED
+[realloc.precondition_instance.6] file <builtin-library-realloc> line 20 function realloc free called for stack-allocated object: FAILED
+[realloc.precondition_instance.7] file <builtin-library-realloc> line 30 function realloc free argument must be NULL or valid pointer: FAILED
+[realloc.precondition_instance.8] file <builtin-library-realloc> line 30 function realloc free argument must be dynamic object: FAILED
+[realloc.precondition_instance.9] file <builtin-library-realloc> line 30 function realloc free argument has offset zero: FAILED
+[realloc.precondition_instance.10] file <builtin-library-realloc> line 30 function realloc double free: FAILED
+[realloc.precondition_instance.11] file <builtin-library-realloc> line 30 function realloc free called for new[] object: FAILED
+[realloc.precondition_instance.12] file <builtin-library-realloc> line 30 function realloc free called for stack-allocated object: FAILED
+
+** 60 of 80 covered (75.0%)
+run_capped: finished wall=0.5s peak_rss=0.02GB cap=4GB limit=120s

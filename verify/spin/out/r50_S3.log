@@ -1,0 +1,35 @@
+# run: r50_S3
+# generate: spin -o2 -a -DS3 paxos.pml
+# compile:  cc -O2 -w -DMEMLIM=4096 -DNOREDUCE -DSAFETY -o pan pan.c
+# execute:  python3 verify/tools/run_capped.py --mem-gb 6 --time-s 600 -- ./pan -m10000
+
+(Spin Version 6.5.2 -- 6 December 2019)
+
+Full statespace search for:
+	never claim         	- (none specified)
+	assertion violations	+
+	cycle checks       	- (disabled by -DSAFETY)
+	invalid end states	+
+
+State-vector 84 byte, depth reached 11, errors: 0
+       23 states, stored
+       11 states, matched
+       34 transitions (= stored+matched)
+        0 atomic steps
+hash conflicts:         0 (resolved)
+
+Stats on memory usage (in Megabytes):
+    0.002	equivalent memory usage for states (stored*(State-vector + overhead))
+    0.229	actual memory usage for states
+  128.000	memory used for hash table (-w24)
+    0.458	memory used for DFS stack (-m10000)
+  128.653	total actual memory usage
+
+
+unreached in proctype Sched
+	paxos.pml:590, state 4183, "-end-"
+	(1 of 4183 states)
+
+pan: elapsed time 0 seconds
+run_capped: finished wall=0.2s peak_rss=0.00GB cap=6GB limit=600s
+# exit status: 0

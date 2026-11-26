@@ -1,0 +1,84 @@
+# run: r53_b3_trej_marks_nowait
+# generate: spin -o2 -a -DLOCK -DBCAP=3 -DSCAP=3 -DMARKS -DNOWAIT -DTREJ paxos.pml
+# compile:  cc -O2 -w -DMEMLIM=4096 -DNOREDUCE -DCOLLAPSE -o pan pan.c
+# execute:  python3 verify/tools/run_capped.py --mem-gb 6 --time-s 600 -- ./pan -a -m100000
+ltl nolock: ! ((([] (<> ((ev==4)))) && ([] (<> ((ev==2))))) && ([] (! ((((agreed[0]!=0)) || ((agreed[1]!=0))) || ((agreed[2]!=0))))))
+Depth=     120 States=    1e+06 Transitions= 1.94e+06 Memory=   260.782	t=     0.77 R=   1e+06
+Depth=     132 States=    2e+06 Transitions= 4.01e+06 Memory=   428.751	t=     1.67 R=   1e+06
+Depth=     146 States=    3e+06 Transitions= 6.09e+06 Memory=   596.720	t=     2.65 R=   1e+06
+Depth=     146 States=    4e+06 Transitions=  8.2e+06 Memory=   764.591	t=     3.72 R=   1e+06
+Depth=     146 States=    5e+06 Transitions= 1.03e+07 Memory=   932.559	t=     4.85 R=   1e+06
+Depth=     146 States=    6e+06 Transitions= 1.24e+07 Memory=  1100.528	t=     6.06 R=   1e+06
+Depth=     146 States=    7e+06 Transitions= 1.46e+07 Memory=  1268.399	t=     7.27 R=   1e+06
+Depth=     146 States=    8e+06 Transitions= 1.67e+07 Memory=  1436.368	t=     8.49 R=   9e+05
+Depth=     146 States=    9e+06 Transitions= 1.88e+07 Memory=  1604.337	t=     9.79 R=   9e+05
+Depth=     146 States=    1e+07 Transitions= 2.08e+07 Memory=  1695.157	t=       11 R=   9e+05
+Depth=     146 States=  1.1e+07 Transitions= 2.29e+07 Memory=  1740.958	t=     12.2 R=   9e+05
+Depth=     146 States=  1.2e+07 Transitions=  2.5e+07 Memory=  1786.759	t=     13.5 R=   9e+05
+Depth=     146 States=  1.3e+07 Transitions= 2.71e+07 Memory=  1832.559	t=     14.8 R=   9e+05
+Depth=     146 States=  1.4e+07 Transitions= 2.93e+07 Memory=  1878.263	t=     16.3 R=   9e+05
+Depth=     146 States=  1.5e+07 Transitions= 3.14e+07 Memory=  1924.063	t=     17.7 R=   8e+05
+Depth=     146 States=  1.6e+07 Transitions= 3.35e+07 Memory=  1969.864	t=     19.1 R=   8e+05
+Depth=     146 States=  1.7e+07 Transitions= 3.56e+07 Memory=  2015.665	t=     20.5 R=   8e+05
+Depth=     146 States=  1.8e+07 Transitions= 3.77e+07 Memory=  2061.466	t=       22 R=   8e+05
+Depth=     158 States=  1.9e+07 Transitions= 3.99e+07 Memory=  2192.520	t=     23.4 R=   8e+05
+Depth=     172 States=    2e+07 Transitions=  4.2e+07 Memory=  2360.489	t=       25 R=   8e+05
+Depth=     186 States=  2.1e+07 Transitions=  4.4e+07 Memory=  2528.458	t=     26.8 R=   8e+05
+Depth=     186 States=  2.2e+07 Transitions= 4.61e+07 Memory=  2696.329	t=     28.5 R=   8e+05
+Depth=     186 States=  2.3e+07 Transitions= 4.83e+07 Memory=  2864.298	t=     30.4 R=   8e+05
+Depth=     186 States=  2.4e+07 Transitions= 5.04e+07 Memory=  3032.267	t=     32.2 R=   7e+05
+Depth=     186 States=  2.5e+07 Transitions= 5.25e+07 Memory=  3200.138	t=     34.2 R=   7e+05
+Depth=     186 States=  2.6e+07 Transitions= 5.46e+07 Memory=  3368.106	t=     36.2 R=   7e+05
+Depth=     186 States=  2.7e+07 Transitions= 5.67e+07 Memory=  3536.075	t=     38.1 R=   7e+05
+Depth=     186 States=  2.8e+07 Transitions= 5.87e+07 Memory=  3574.161	t=     39.8 R=   7e+05
+Depth=     186 States=  2.9e+07 Transitions= 6.08e+07 Memory=  3574.161	t=     41.6 R=   7e+05
+Depth=     186 States=    3e+07 Transitions= 6.29e+07 Memory=  3574.161	t=     43.4 R=   7e+05
+Depth=     186 States=  3.1e+07 Transitions=  6.5e+07 Memory=  3574.161	t=     45.2 R=   7e+05
+Depth=     186 States=  3.2e+07 Transitions= 6.71e+07 Memory=  3574.161	t=     47.2 R=   7e+05
+Depth=     186 States=  3.3e+07 Transitions= 6.93e+07 Memory=  3574.161	t=     49.3 R=   7e+05
+Depth=     186 States=  3.4e+07 Transitions= 7.14e+07 Memory=  3574.161	t=     51.1 R=   7e+05
+pan: resizing hashtable to -w26..  done
+Depth=     186 States=  3.5e+07 Transitions= 7.35e+07 Memory=  4086.161	t=     54.4 R=   6e+05
+Depth=     186 States=  3.6e+07 Transitions= 7.56e+07 Memory=  4086.161	t=     55.7 R=   6e+05
+pan: reached -DMEMLIM bound
+	4.29489e+09 bytes used
+	102400 bytes more needed
+	4.29497e+09 bytes limit
+hint: to reduce memory, recompile with
+  -DMA=116   # better/slower compression, or
+  -DBITSTATE # supertrace, approximation
+
+(Spin Version 6.5.2 -- 6 December 2019)
+Warning: Search not completed
+	+ Compression
+
+Full statespace search for:
+	never claim         	+ (nolock)
+	assertion violations	+ (if within scope of claim)
+	acceptance   cycles 	+ (fairness disabled)
+	invalid end states	- (disabled by never claim)
+
+State-vector 116 byte, depth reached 186, errors: 0
+ 27242678 states, stored (3.62419e+07 visited)
+ 39856025 states, matched
+ 76097959 transitions (= visited+matched)
+        0 atomic steps
+hash conflicts:  76941516 (resolved)
+
+Stats on memory usage (in Megabytes):
+ 3949.058	equivalent memory usage for states (stored*(State-vector + overhead))
+ 3580.425	actual memory usage for states (compression: 90.67%)
+         	state-vector as stored = 102 byte + 36 byte overhead
+  512.000	memory used for hash table (-w26)
+    5.341	memory used for DFS stack (-m100000)
+    1.852	memory lost to fragmentation
+ 4095.927	total actual memory usage
+
+
+nr of templates: [ 0:globals 1:chans 2:procs ]
+collapse counts: [ 0:18166051 2:1 3:1 4:3 ]
+
+pan: elapsed time 56 seconds
+pan: rate 646946.34 states/second
+run_capped: finished wall=56.3s peak_rss=4.41GB cap=6GB limit=600s
+# exit status: 0

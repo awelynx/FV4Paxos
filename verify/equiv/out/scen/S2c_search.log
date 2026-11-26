@@ -1,0 +1,5 @@
+EQUIV_SCN name=S2c mode=lean finished=true states=5149125 edges=31935104 expanded=5149125 frontier=0 max_depth=n/a max_pending=10 terminal=14 deliveries=30600238 duplicates=0 drops=0 timer_events=1766 two_successor_handler_events=1333100 distinct_local=13384 local_two_successors=720 local_TIMER=12 local_PRQ=1580 local_PRS=8086 local_ARQ=1188 local_ARS=1880 local_DRQ=638 node_states=1103 messages=180 seconds=76.4 maxrss_mb=312
+EQUIV_EQ_GO nodes=1103 node_pairs=1216609 node_pairs_equal=1759 messages=180 message_pairs=32400 message_pairs_equal=264
+PASS
+coverage: 51.2% of statements in ./pkg/paxos
+run_capped: finished wall=76.5s peak_rss=0.31GB cap=8GB limit=900s

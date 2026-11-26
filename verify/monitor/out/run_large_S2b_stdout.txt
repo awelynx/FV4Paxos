@@ -1,0 +1,33 @@
+date: 2026-11-26T04:24:35Z  mode: only-large  large scenarios: S2b
+go: go version go1.25.1 darwin/arm64
+commit: 06596fb9cdf0b0f6ec3e90125321fb6956b7719b (yuxuan/part-c-verify)
+frozen dirs dirty (expect empty): 
+sha256 server.go:           93ff4b5aa0c992d9d1480e1c929b7becc8e06ac01d57feee526d3c8331d17e8c
+sha256 server_k1.go:        4e82789949ebb5478540b8b7501cb5ee562c3b4a107f41452d88722711ab7de7
+sha256 monitor.go:          e7f99d34c03331c8edc5f4965c04012a1146178314f9f9aa0880cc6c67cbf142
+sha256 search_driver.go:    36ab2734be0d68c450adc32b0a7f4af3a0fac20c4d0c445dbb9f33f14bed083c
+sha256 monitor_selftest.go: cb36b6cc8f22140d119948e106bcf0e08aa7f76f81311a0e2910a2c09924b83e
+== 4. million-state scenarios: lean search, one at a time, each through verify/tools/run_capped.py (8 GB, 900 s) ==
+== scenario S2b (capped, lean) ==
+MON S2b/with-history FINISHED states=2054471 edges=12752517 max_depth=32 max_frontier=299141 max_pending=10 zero_successor_deliveries=0 time=89.10s peak_rss=1133MB mode=lean (hashed visited set only)
+MON S2b/with-history projection: protocol_states=1625357 (DIFFERS from pilot 1625356) protocol_edges=10412010 (DIFFERS from pilot 10412009) distinct_monitor_histories=1022
+MON S2b/with-history terminal states: total=15 by_number_of_learned_nodes: 0=0 1=0 2=0 3=15
+MON S2b/with-history alarm_edges=0
+MON S2b/with-history ALARMS: none (Q2a Q2b Q3 Q4 Q5a Q5b accept-evidence-mismatch H1 H2 H3)
+MON S2b process peak_rss=1133MB
+--- PASS: TestMonitorSearch (89.10s)
+ok  	coms4113/hw5/pkg/paxos	89.181s
+run_capped: finished wall=89.5s peak_rss=1.13GB cap=8GB limit=900s
+exit=0
+MON S2b/with-history progress: depth=33 states=2054471 edges=12752517 next_frontier=0 elapsed=89s peak_rss=1133MB
+== 5. bounded searches with parent indices that stop at the first hit (example paths only) ==
+-- W7 (value adoption) in S2b --
+MON S2b/hunt:adopt stopped_early=true states_discovered=2223 edges_generated=5432 depth_reached=11 time=0.04s peak_rss=14MB alarm_edges_so_far=0
+MON S2b/hunt:adopt shortest example (12 events): timer s1; prepare s1->s1; promise s1->s1; prepare s1->s3; promise s3->s1 #0/2; accept-request s1->s3; accept-request s1->s2; timer s2; prepare s2->s1; promise s1->s2; prepare s2->s3; promise s3->s2 #0/2
+--- PASS: TestMonitorSearch (0.04s)
+ok  	coms4113/hw5/pkg/paxos	0.099s
+run_capped: finished wall=0.7s peak_rss=0.09GB cap=8GB limit=900s
+exit=0
+MON S2b/with-history progress: depth=11 states=1590 edges=3710 next_frontier=939 elapsed=0s peak_rss=12MB
+== frozen dirs after the run (expect empty) ==
+done; logs in verify/monitor/out/

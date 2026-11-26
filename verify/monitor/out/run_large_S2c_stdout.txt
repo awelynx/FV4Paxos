@@ -1,0 +1,27 @@
+date: 2026-11-26T04:28:31Z  mode: only-large  large scenarios: S2c
+go: go version go1.25.1 darwin/arm64
+commit: 06596fb9cdf0b0f6ec3e90125321fb6956b7719b (yuxuan/part-c-verify)
+frozen dirs dirty (expect empty): 
+sha256 server.go:           93ff4b5aa0c992d9d1480e1c929b7becc8e06ac01d57feee526d3c8331d17e8c
+sha256 server_k1.go:        4e82789949ebb5478540b8b7501cb5ee562c3b4a107f41452d88722711ab7de7
+sha256 monitor.go:          e7f99d34c03331c8edc5f4965c04012a1146178314f9f9aa0880cc6c67cbf142
+sha256 search_driver.go:    36ab2734be0d68c450adc32b0a7f4af3a0fac20c4d0c445dbb9f33f14bed083c
+sha256 monitor_selftest.go: cb36b6cc8f22140d119948e106bcf0e08aa7f76f81311a0e2910a2c09924b83e
+== 4. million-state scenarios: lean search, one at a time, each through verify/tools/run_capped.py (8 GB, 900 s) ==
+== scenario S2c (capped, lean) ==
+MON S2c/with-history FINISHED states=6127873 edges=37181344 max_depth=32 max_frontier=796334 max_pending=10 zero_successor_deliveries=0 time=277.10s peak_rss=3109MB mode=lean (hashed visited set only)
+MON S2c/with-history projection: protocol_states=5149125 (MATCHES pilot 5149125) protocol_edges=31935104 (MATCHES pilot 31935104) distinct_monitor_histories=2898
+MON S2c/with-history terminal states: total=58 by_number_of_learned_nodes: 0=0 1=0 2=0 3=58
+MON S2c/with-history alarm_edges=0
+MON S2c/with-history ALARMS: none (Q2a Q2b Q3 Q4 Q5a Q5b accept-evidence-mismatch H1 H2 H3)
+MON S2c process peak_rss=3109MB
+--- PASS: TestMonitorSearch (277.10s)
+ok  	coms4113/hw5/pkg/paxos	277.238s
+run_capped: finished wall=277.8s peak_rss=3.06GB cap=8GB limit=900s
+exit=0
+MON S2c/with-history progress: depth=33 states=6127873 edges=37181344 next_frontier=0 elapsed=277s peak_rss=3109MB
+== 5. bounded searches with parent indices that stop at the first hit (example paths only) ==
+-- a terminal state in which nobody has learned, in S2c --
+terminal states with nobody learned in S2c: '0'; hunt NOT RUN
+== frozen dirs after the run (expect empty) ==
+done; logs in verify/monitor/out/

@@ -1,0 +1,18 @@
+--- c1/paxos.c
++++ verify/cbmc/mutants/m23a_reply_after.c
+@@ -353,13 +353,14 @@
+         break;
+     case PAXOS_ACCEPT_REQUEST:
+         reply.kind = PAXOS_ACCEPT_RESPONSE;
+-        reply.data.accept_response.n_p = attr->n_p;
+         if (message->data.accept_request.n >= attr->n_p) {
+             attr->n_p = message->data.accept_request.n;
+             attr->n_a = message->data.accept_request.n;
+             attr->v_a = message->data.accept_request.value;
+             reply.data.accept_response.ok = true;
+         }
++        /* MUTANT m23a_reply_after: the reply reports n_p AFTER the update. */
++        reply.data.accept_response.n_p = attr->n_p;
+         break;
+     case PAXOS_DECIDE_REQUEST:
+         attr->agreed_value = message->data.decide_request.value;

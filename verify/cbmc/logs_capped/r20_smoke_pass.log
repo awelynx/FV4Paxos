@@ -1,0 +1,19 @@
+CBMC version 6.11.0 (cbmc-6.11.0) 64-bit arm64 macos
+Type-checking r20_smoke
+Generating GOTO Program
+Adding CPROVER library (arm64)
+Removal of function pointers and virtual functions
+Generic Property Instrumentation
+Starting Bounded Model Checking
+Passing problem to propositional reduction
+converting SSA
+Running propositional reduction
+SAT checker: instance is UNSATISFIABLE
+
+** Results:
+verify/cbmc/r20_smoke.c function main
+[main.assertion.1] line 15 assertion y <= 100u: SUCCESS
+
+** 0 of 1 failed (1 iterations)
+VERIFICATION SUCCESSFUL
+run_capped: finished wall=2.3s peak_rss=0.10GB cap=4GB limit=120s

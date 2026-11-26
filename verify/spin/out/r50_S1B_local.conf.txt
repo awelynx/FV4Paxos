@@ -1,0 +1,8 @@
+edges (printed transitions): 14283573 (reference 14283573) MATCH
+distinct (node state, event) local transitions: 5593 (reference 5593) MATCH
+local transitions by event: ARQ=251 ARS=1284 DRQ=156 PRQ=373 PRS=3496 TIMER=33
+local transitions with two successors: 270; successors in total: 5863
+Go export: 5593 records; model: 5593 local transitions
+records only in Go: 0; only in the model: 0; same (state,event) but different successor set: 0
+local transition relation identical to the Go export (states, events, successor sets, ordered outboxes): True
+RESULT: ALL CHECKS PASSED

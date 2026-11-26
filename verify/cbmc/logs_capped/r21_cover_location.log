@@ -1,0 +1,411 @@
+--cover is incompatible with --unwinding-assertions, so unwinding-assertions will be defaulted to false
+CBMC version 6.11.0 (cbmc-6.11.0) 64-bit arm64 macos
+Type-checking paxos
+Type-checking r21_prepare
+Generating GOTO Program
+Adding CPROVER library (arm64)
+Removal of function pointers and virtual functions
+Removing unused functions
+Generic Property Instrumentation
+Rewriting existing assertions as assumptions
+Ignoring block 9 location 1841 paxos_server_copy (missing source location)
+Ignoring block 10 location 1854 paxos_server_copy (missing source location)
+Ignoring block 9 location 1966 paxos_set_response (missing source location)
+Ignoring block 11 location 1985 paxos_set_response (missing source location)
+Starting Bounded Model Checking
+Passing problem to propositional reduction
+converting SSA
+Running propositional reduction
+SAT checker: instance is SATISFIABLE
+Running propositional reduction
+SAT checker: instance is SATISFIABLE
+Running propositional reduction
+SAT checker: instance is SATISFIABLE
+Running propositional reduction
+SAT checker: instance is SATISFIABLE
+Running propositional reduction
+SAT checker: instance is SATISFIABLE
+Running propositional reduction
+SAT checker: instance is SATISFIABLE
+Running propositional reduction
+SAT checker: instance is SATISFIABLE
+Running propositional reduction
+SAT checker: instance is SATISFIABLE
+Running propositional reduction
+SAT checker: instance is SATISFIABLE
+Running propositional reduction
+SAT checker: instance is SATISFIABLE
+Running propositional reduction
+SAT checker: instance is SATISFIABLE
+Running propositional reduction
+SAT checker: instance is SATISFIABLE
+Running propositional reduction
+SAT checker: instance is SATISFIABLE
+Running propositional reduction
+SAT checker: instance is SATISFIABLE
+Running propositional reduction
+SAT checker: instance is UNSATISFIABLE
+
+** coverage results:
+[advance_proposer.coverage.1] file c1/paxos.c line 395 function advance_proposer block 1 (lines c1/paxos.c:advance_proposer:395): FAILED
+[advance_proposer.coverage.2] file c1/paxos.c line 395 function advance_proposer block 2 (lines c1/paxos.c:advance_proposer:395,396): FAILED
+[advance_proposer.coverage.3] file c1/paxos.c line 397 function advance_proposer block 3 (lines c1/paxos.c:advance_proposer:397): FAILED
+[advance_proposer.coverage.4] file c1/paxos.c line 399 function advance_proposer block 4 (lines c1/paxos.c:advance_proposer:399,400): FAILED
+[advance_proposer.coverage.5] file c1/paxos.c line 400 function advance_proposer block 5 (lines c1/paxos.c:advance_proposer:400,401): FAILED
+[advance_proposer.coverage.6] file c1/paxos.c line 401 function advance_proposer block 6 (lines c1/paxos.c:advance_proposer:401,402): FAILED
+[advance_proposer.coverage.7] file c1/paxos.c line 402 function advance_proposer block 7 (lines c1/paxos.c:advance_proposer:402,403): FAILED
+[advance_proposer.coverage.8] file c1/paxos.c line 403 function advance_proposer block 8 (lines c1/paxos.c:advance_proposer:403): FAILED
+[advance_proposer.coverage.9] file c1/paxos.c line 405 function advance_proposer block 9 (lines c1/paxos.c:advance_proposer:405): FAILED
+[advance_proposer.coverage.10] file c1/paxos.c line 405 function advance_proposer block 10 (lines c1/paxos.c:advance_proposer:405,406): FAILED
+[advance_proposer.coverage.11] file c1/paxos.c line 407 function advance_proposer block 11 (lines c1/paxos.c:advance_proposer:407,408): FAILED
+[advance_proposer.coverage.12] file c1/paxos.c line 408 function advance_proposer block 12 (lines c1/paxos.c:advance_proposer:408,409): FAILED
+[advance_proposer.coverage.13] file c1/paxos.c line 409 function advance_proposer block 13 (lines c1/paxos.c:advance_proposer:409,410): FAILED
+[advance_proposer.coverage.14] file c1/paxos.c line 411 function advance_proposer block 14 (lines c1/paxos.c:advance_proposer:411,412): FAILED
+[advance_proposer.coverage.15] file c1/paxos.c line 412 function advance_proposer block 15 (lines c1/paxos.c:advance_proposer:412): FAILED
+[advance_proposer.coverage.16] file c1/paxos.c line 414 function advance_proposer block 16 (lines c1/paxos.c:advance_proposer:414): FAILED
+[advance_proposer.coverage.17] file c1/paxos.c line 415 function advance_proposer block 17 (lines c1/paxos.c:advance_proposer:415): FAILED
+[advance_proposer.coverage.18] file c1/paxos.c line 416 function advance_proposer block 18 (lines c1/paxos.c:advance_proposer:416): FAILED
+[advance_proposer.coverage.19] file c1/paxos.c line 418 function advance_proposer block 19 (lines c1/paxos.c:advance_proposer:418): FAILED
+[advance_proposer.coverage.20] file c1/paxos.c line 419 function advance_proposer block 20 (lines c1/paxos.c:advance_proposer:419): FAILED
+[any_peer.coverage.1] file verify/cbmc/r21_prepare.c line 42 function any_peer block 1 (lines verify/cbmc/r21_prepare.c:any_peer:42,43): SATISFIED
+[any_peer.coverage.2] file verify/cbmc/r21_prepare.c line 44 function any_peer block 2 (lines verify/cbmc/r21_prepare.c:any_peer:44): SATISFIED
+[any_peer.coverage.3] file verify/cbmc/r21_prepare.c line 44 function any_peer block 3 (lines verify/cbmc/r21_prepare.c:any_peer:44,45): SATISFIED
+[any_value.coverage.1] file verify/cbmc/r21_prepare.c line 50 function any_value block 1 (lines verify/cbmc/r21_prepare.c:any_value:50,51): SATISFIED
+[any_value.coverage.2] file verify/cbmc/r21_prepare.c line 52 function any_value block 2 (lines verify/cbmc/r21_prepare.c:any_value:52): SATISFIED
+[any_value.coverage.3] file verify/cbmc/r21_prepare.c line 53 function any_value block 3 (lines verify/cbmc/r21_prepare.c:any_value:53): SATISFIED
+[any_value.coverage.4] file verify/cbmc/r21_prepare.c line 53 function any_value block 4 (lines verify/cbmc/r21_prepare.c:any_value:53): SATISFIED
+[any_value.coverage.5] file verify/cbmc/r21_prepare.c line 55 function any_value block 5 (lines verify/cbmc/r21_prepare.c:any_value:55): SATISFIED
+[any_value.coverage.6] file verify/cbmc/r21_prepare.c line 55 function any_value block 6 (lines verify/cbmc/r21_prepare.c:any_value:55): SATISFIED
+[any_value.coverage.7] file verify/cbmc/r21_prepare.c line 56 function any_value block 7 (lines verify/cbmc/r21_prepare.c:any_value:56): SATISFIED
+[broadcast.coverage.1] file c1/paxos.c line 214 function broadcast block 1 (lines c1/paxos.c:broadcast:214): FAILED
+[broadcast.coverage.2] file c1/paxos.c line 214 function broadcast block 2 (lines c1/paxos.c:broadcast:214,215): FAILED
+[broadcast.coverage.3] file c1/paxos.c line 216 function broadcast block 3 (lines c1/paxos.c:broadcast:216): FAILED
+[broadcast.coverage.4] file c1/paxos.c line 218 function broadcast block 4 (lines c1/paxos.c:broadcast:218): FAILED
+[broadcast.coverage.5] file c1/paxos.c line 218 function broadcast block 5 (lines c1/paxos.c:broadcast:218,219): FAILED
+[broadcast.coverage.6] file c1/paxos.c line 219 function broadcast block 6 (lines c1/paxos.c:broadcast:219-221): FAILED
+[broadcast.coverage.7] file c1/paxos.c line 222 function broadcast block 7 (lines c1/paxos.c:broadcast:222): FAILED
+[broadcast.coverage.8] file c1/paxos.c line 224 function broadcast block 8 (lines c1/paxos.c:broadcast:224,225): FAILED
+[broadcast.coverage.9] file c1/paxos.c line 225 function broadcast block 9 (lines c1/paxos.c:broadcast:225): FAILED
+[broadcast.coverage.10] file c1/paxos.c line 225 function broadcast block 10 (lines c1/paxos.c:broadcast:225,226): FAILED
+[broadcast.coverage.11] file c1/paxos.c line 227 function broadcast block 11 (lines c1/paxos.c:broadcast:227): FAILED
+[broadcast.coverage.12] file c1/paxos.c line 229 function broadcast block 12 (lines c1/paxos.c:broadcast:229): FAILED
+[broadcast.coverage.13] file c1/paxos.c line 229 function broadcast block 13 (lines c1/paxos.c:broadcast:229): FAILED
+[broadcast.coverage.14] file c1/paxos.c line 230 function broadcast block 14 (lines c1/paxos.c:broadcast:230): FAILED
+[broadcast.coverage.15] file c1/paxos.c line 230 function broadcast block 15 (lines c1/paxos.c:broadcast:230,231): FAILED
+[broadcast.coverage.16] file c1/paxos.c line 231 function broadcast block 16 (lines c1/paxos.c:broadcast:229,231): FAILED
+[broadcast.coverage.17] file c1/paxos.c line 232 function broadcast block 17 (lines c1/paxos.c:broadcast:232,233): FAILED
+[broadcast.coverage.18] file c1/paxos.c line 233 function broadcast block 18 (lines c1/paxos.c:broadcast:233,234): FAILED
+[broadcast.coverage.19] file c1/paxos.c line 235 function broadcast block 19 (lines c1/paxos.c:broadcast:235): FAILED
+[handle_reply.coverage.1] file c1/paxos.c line 424 function handle_reply block 1 (lines c1/paxos.c:handle_reply:424,425): FAILED
+[handle_reply.coverage.2] file c1/paxos.c line 425 function handle_reply block 2 (lines c1/paxos.c:handle_reply:425,426): FAILED
+[handle_reply.coverage.3] file c1/paxos.c line 427 function handle_reply block 3 (lines c1/paxos.c:handle_reply:427): FAILED
+[handle_reply.coverage.4] file c1/paxos.c line 429 function handle_reply block 4 (lines c1/paxos.c:handle_reply:429,430): FAILED
+[handle_reply.coverage.5] file c1/paxos.c line 430 function handle_reply block 5 (lines c1/paxos.c:handle_reply:430-432): FAILED
+[handle_reply.coverage.6] file c1/paxos.c line 432 function handle_reply block 6 (lines c1/paxos.c:handle_reply:432): FAILED
+[handle_reply.coverage.7] file c1/paxos.c line 433 function handle_reply block 7 (lines c1/paxos.c:handle_reply:433): FAILED
+[handle_reply.coverage.8] file c1/paxos.c line 433 function handle_reply block 8 (lines c1/paxos.c:handle_reply:433): FAILED
+[handle_reply.coverage.9] file c1/paxos.c line 433 function handle_reply block 9 (lines c1/paxos.c:handle_reply:433,434): FAILED
+[handle_reply.coverage.10] file c1/paxos.c line 437 function handle_reply block 10 (lines c1/paxos.c:handle_reply:437): FAILED
+[handle_reply.coverage.11] file c1/paxos.c line 437 function handle_reply block 11 (lines c1/paxos.c:handle_reply:437): FAILED
+[handle_reply.coverage.12] file c1/paxos.c line 437 function handle_reply block 12 (lines c1/paxos.c:handle_reply:437,438): FAILED
+[handle_reply.coverage.13] file c1/paxos.c line 438 function handle_reply block 13 (lines c1/paxos.c:handle_reply:438,439): FAILED
+[handle_reply.coverage.14] file c1/paxos.c line 440 function handle_reply block 14 (lines c1/paxos.c:handle_reply:440): FAILED
+[handle_reply.coverage.15] file c1/paxos.c line 441 function handle_reply block 15 (lines c1/paxos.c:handle_reply:441): FAILED
+[handle_reply.coverage.16] file c1/paxos.c line 443 function handle_reply block 16 (lines c1/paxos.c:handle_reply:443): FAILED
+[handle_reply.coverage.17] file c1/paxos.c line 443 function handle_reply block 17 (lines c1/paxos.c:handle_reply:443): FAILED
+[handle_reply.coverage.18] file c1/paxos.c line 444 function handle_reply block 18 (lines c1/paxos.c:handle_reply:444): FAILED
+[handle_reply.coverage.19] file c1/paxos.c line 444 function handle_reply block 19 (lines c1/paxos.c:handle_reply:444): FAILED
+[handle_reply.coverage.20] file c1/paxos.c line 444 function handle_reply block 20 (lines c1/paxos.c:handle_reply:444,445): FAILED
+[handle_reply.coverage.21] file c1/paxos.c line 447 function handle_reply block 21 (lines c1/paxos.c:handle_reply:447): FAILED
+[handle_reply.coverage.22] file c1/paxos.c line 447 function handle_reply block 22 (lines c1/paxos.c:handle_reply:447): FAILED
+[handle_reply.coverage.23] file c1/paxos.c line 447 function handle_reply block 23 (lines c1/paxos.c:handle_reply:447): FAILED
+[handle_reply.coverage.24] file c1/paxos.c line 447 function handle_reply block 24 (lines c1/paxos.c:handle_reply:447,448): FAILED
+[handle_reply.coverage.25] file c1/paxos.c line 448 function handle_reply block 25 (lines c1/paxos.c:handle_reply:448,449): FAILED
+[handle_reply.coverage.26] file c1/paxos.c line 449 function handle_reply block 26 (lines c1/paxos.c:handle_reply:449): FAILED
+[handle_reply.coverage.27] file c1/paxos.c line 450 function handle_reply block 27 (lines c1/paxos.c:handle_reply:450): FAILED
+[handle_reply.coverage.28] file c1/paxos.c line 450 function handle_reply block 28 (lines c1/paxos.c:handle_reply:450): FAILED
+[handle_reply.coverage.29] file c1/paxos.c line 450 function handle_reply block 29 (lines c1/paxos.c:handle_reply:450): FAILED
+[handle_reply.coverage.30] file c1/paxos.c line 450 function handle_reply block 30 (lines c1/paxos.c:handle_reply:450,451): FAILED
+[handle_reply.coverage.31] file c1/paxos.c line 451 function handle_reply block 31 (lines c1/paxos.c:handle_reply:451): FAILED
+[handle_reply.coverage.32] file c1/paxos.c line 452 function handle_reply block 32 (lines c1/paxos.c:handle_reply:452,453): FAILED
+[handle_reply.coverage.33] file c1/paxos.c line 453 function handle_reply block 33 (lines c1/paxos.c:handle_reply:453): FAILED
+[handle_reply.coverage.34] file c1/paxos.c line 455 function handle_reply block 34 (lines c1/paxos.c:handle_reply:455): FAILED
+[handle_reply.coverage.35] file c1/paxos.c line 455 function handle_reply block 35 (lines c1/paxos.c:handle_reply:455): FAILED
+[handle_reply.coverage.36] file c1/paxos.c line 455 function handle_reply block 36 (lines c1/paxos.c:handle_reply:455): FAILED
+[handle_reply.coverage.37] file c1/paxos.c line 456 function handle_reply block 37 (lines c1/paxos.c:handle_reply:456): FAILED
+[handle_reply.coverage.38] file c1/paxos.c line 456 function handle_reply block 38 (lines c1/paxos.c:handle_reply:456): FAILED
+[handle_reply.coverage.39] file c1/paxos.c line 456 function handle_reply block 39 (lines c1/paxos.c:handle_reply:456): FAILED
+[handle_reply.coverage.40] file c1/paxos.c line 456 function handle_reply block 40 (lines c1/paxos.c:handle_reply:456): FAILED
+[handle_reply.coverage.41] file c1/paxos.c line 459 function handle_reply block 41 (lines c1/paxos.c:handle_reply:459): FAILED
+[handle_reply.coverage.42] file c1/paxos.c line 459 function handle_reply block 42 (lines c1/paxos.c:handle_reply:459): FAILED
+[handle_reply.coverage.43] file c1/paxos.c line 460 function handle_reply block 43 (lines c1/paxos.c:handle_reply:460): FAILED
+[handle_reply.coverage.44] file c1/paxos.c line 461 function handle_reply block 44 (lines c1/paxos.c:handle_reply:461): FAILED
+[handle_reply.coverage.45] file c1/paxos.c line 462 function handle_reply block 45 (lines c1/paxos.c:handle_reply:462): FAILED
+[handle_reply.coverage.46] file c1/paxos.c line 463 function handle_reply block 46 (lines c1/paxos.c:handle_reply:463): FAILED
+[handle_reply.coverage.47] file c1/paxos.c line 465 function handle_reply block 47 (lines c1/paxos.c:handle_reply:465): FAILED
+[handle_reply.coverage.48] file c1/paxos.c line 465 function handle_reply block 48 (lines c1/paxos.c:handle_reply:465,466): FAILED
+[handle_reply.coverage.49] file c1/paxos.c line 466 function handle_reply block 49 (lines c1/paxos.c:handle_reply:466): FAILED
+[handle_reply.coverage.50] file c1/paxos.c line 467 function handle_reply block 50 (lines c1/paxos.c:handle_reply:467): FAILED
+[handle_reply.coverage.51] file c1/paxos.c line 468 function handle_reply block 51 (lines c1/paxos.c:handle_reply:468): FAILED
+[handle_reply.coverage.52] file c1/paxos.c line 471 function handle_reply block 52 (lines c1/paxos.c:handle_reply:471): FAILED
+[handle_reply.coverage.53] file c1/paxos.c line 471 function handle_reply block 53 (lines c1/paxos.c:handle_reply:471): FAILED
+[handle_reply.coverage.54] file c1/paxos.c line 471 function handle_reply block 54 (lines c1/paxos.c:handle_reply:471,472): FAILED
+[handle_reply.coverage.55] file c1/paxos.c line 473 function handle_reply block 55 (lines c1/paxos.c:handle_reply:473): FAILED
+[handle_request.coverage.1] file c1/paxos.c line 332 function handle_request block 1 (lines c1/paxos.c:handle_request:332,333): SATISFIED
+[handle_request.coverage.2] file c1/paxos.c line 333 function handle_request block 2 (lines c1/paxos.c:handle_request:333,334): SATISFIED
+[handle_request.coverage.3] file c1/paxos.c line 335 function handle_request block 3 (lines c1/paxos.c:handle_request:335): SATISFIED
+[handle_request.coverage.4] file c1/paxos.c line 337 function handle_request block 4 (lines c1/paxos.c:handle_request:337-339): SATISFIED
+[handle_request.coverage.5] file c1/paxos.c line 340 function handle_request block 5 (lines c1/paxos.c:handle_request:340): SATISFIED
+[handle_request.coverage.6] file c1/paxos.c line 341 function handle_request block 6 (lines c1/paxos.c:handle_request:341): SATISFIED
+[handle_request.coverage.7] file c1/paxos.c line 338 function handle_request block 7 (lines c1/paxos.c:handle_request:338-341,343): SATISFIED
+[handle_request.coverage.8] file c1/paxos.c line 344 function handle_request block 8 (lines c1/paxos.c:handle_request:344): SATISFIED
+[handle_request.coverage.9] file c1/paxos.c line 354 function handle_request block 9 (lines c1/paxos.c:handle_request:354): FAILED
+[handle_request.coverage.10] file c1/paxos.c line 364 function handle_request block 10 (lines c1/paxos.c:handle_request:364): FAILED
+[handle_request.coverage.11] file c1/paxos.c line 370 function handle_request block 11 (lines c1/paxos.c:handle_request:370): FAILED
+[handle_request.coverage.12] file c1/paxos.c line 345 function handle_request block 12 (lines c1/paxos.c:handle_request:345,346): SATISFIED
+[handle_request.coverage.13] file c1/paxos.c line 346 function handle_request block 13 (lines c1/paxos.c:handle_request:346,347): SATISFIED
+[handle_request.coverage.14] file c1/paxos.c line 347 function handle_request block 14 (lines c1/paxos.c:handle_request:347,348): SATISFIED
+[handle_request.coverage.15] file c1/paxos.c line 348 function handle_request block 15 (lines c1/paxos.c:handle_request:348,349): SATISFIED
+[handle_request.coverage.16] file c1/paxos.c line 349 function handle_request block 16 (lines c1/paxos.c:handle_request:349): SATISFIED
+[handle_request.coverage.17] file c1/paxos.c line 350 function handle_request block 17 (lines c1/paxos.c:handle_request:350,351): SATISFIED
+[handle_request.coverage.18] file c1/paxos.c line 353 function handle_request block 18 (lines c1/paxos.c:handle_request:353): SATISFIED
+[handle_request.coverage.19] file c1/paxos.c line 355 function handle_request block 19 (lines c1/paxos.c:handle_request:355,356): FAILED
+[handle_request.coverage.20] file c1/paxos.c line 356 function handle_request block 20 (lines c1/paxos.c:handle_request:356,357): FAILED
+[handle_request.coverage.21] file c1/paxos.c line 357 function handle_request block 21 (lines c1/paxos.c:handle_request:357): FAILED
+[handle_request.coverage.22] file c1/paxos.c line 358 function handle_request block 22 (lines c1/paxos.c:handle_request:358,359): FAILED
+[handle_request.coverage.23] file c1/paxos.c line 359 function handle_request block 23 (lines c1/paxos.c:handle_request:359,360): FAILED
+[handle_request.coverage.24] file c1/paxos.c line 360 function handle_request block 24 (lines c1/paxos.c:handle_request:360,361): FAILED
+[handle_request.coverage.25] file c1/paxos.c line 363 function handle_request block 25 (lines c1/paxos.c:handle_request:363): FAILED
+[handle_request.coverage.26] file c1/paxos.c line 365 function handle_request block 26 (lines c1/paxos.c:handle_request:365): FAILED
+[handle_request.coverage.27] file c1/paxos.c line 365 function handle_request block 27 (lines c1/paxos.c:handle_request:365,366): FAILED
+[handle_request.coverage.28] file c1/paxos.c line 366 function handle_request block 28 (lines c1/paxos.c:handle_request:366,367): FAILED
+[handle_request.coverage.29] file c1/paxos.c line 367 function handle_request block 29 (lines c1/paxos.c:handle_request:367,368): FAILED
+[handle_request.coverage.30] file c1/paxos.c line 371 function handle_request block 30 (lines c1/paxos.c:handle_request:371): FAILED
+[handle_request.coverage.31] file c1/paxos.c line 373 function handle_request block 31 (lines c1/paxos.c:handle_request:373): SATISFIED
+[handle_request.coverage.32] file c1/paxos.c line 374 function handle_request block 32 (lines c1/paxos.c:handle_request:374): SATISFIED
+[handle_request.coverage.33] file c1/paxos.c line 375 function handle_request block 33 (lines c1/paxos.c:handle_request:375): SATISFIED
+[handle_request.coverage.34] file c1/paxos.c line 376 function handle_request block 34 (lines c1/paxos.c:handle_request:373,376): SATISFIED
+[handle_request.coverage.35] file c1/paxos.c line 378 function handle_request block 35 (lines c1/paxos.c:handle_request:378): SATISFIED
+[handle_request.coverage.36] file c1/paxos.c line 378 function handle_request block 36 (lines c1/paxos.c:handle_request:373,378,379): SATISFIED
+[handle_request.coverage.37] file c1/paxos.c line 380 function handle_request block 37 (lines c1/paxos.c:handle_request:380): SATISFIED
+[main.coverage.1] file verify/cbmc/r21_prepare.c line 79 function main block 1 (lines verify/cbmc/r21_prepare.c:main:79,80): SATISFIED
+[main.coverage.2] file verify/cbmc/r21_prepare.c line 82 function main block 2 (lines verify/cbmc/r21_prepare.c:main:82,83): SATISFIED
+[main.coverage.3] file verify/cbmc/r21_prepare.c line 83 function main block 3 (lines verify/cbmc/r21_prepare.c:main:83): SATISFIED
+[main.coverage.4] file verify/cbmc/r21_prepare.c line 83 function main block 4 (lines verify/cbmc/r21_prepare.c:main:83,86): SATISFIED
+[main.coverage.5] file verify/cbmc/r21_prepare.c line 88 function main block 5 (lines verify/cbmc/r21_prepare.c:main:88,89): SATISFIED
+[main.coverage.6] file verify/cbmc/r21_prepare.c line 89 function main block 6 (lines verify/cbmc/r21_prepare.c:main:89,90): SATISFIED
+[main.coverage.7] file verify/cbmc/r21_prepare.c line 90 function main block 7 (lines verify/cbmc/r21_prepare.c:main:90,91): SATISFIED
+[main.coverage.8] file verify/cbmc/r21_prepare.c line 91 function main block 8 (lines verify/cbmc/r21_prepare.c:main:91): SATISFIED
+[main.coverage.9] file verify/cbmc/r21_prepare.c line 91 function main block 9 (lines verify/cbmc/r21_prepare.c:main:91,92): SATISFIED
+[main.coverage.10] file verify/cbmc/r21_prepare.c line 92 function main block 10 (lines verify/cbmc/r21_prepare.c:main:92): SATISFIED
+[main.coverage.11] file verify/cbmc/r21_prepare.c line 92 function main block 11 (lines verify/cbmc/r21_prepare.c:main:92,94,95): SATISFIED
+[main.coverage.12] file verify/cbmc/r21_prepare.c line 95 function main block 12 (lines verify/cbmc/r21_prepare.c:main:95-97): SATISFIED
+[main.coverage.13] file verify/cbmc/r21_prepare.c line 98 function main block 13 (lines verify/cbmc/r21_prepare.c:main:98): SATISFIED
+[main.coverage.14] file verify/cbmc/r21_prepare.c line 98 function main block 14 (lines verify/cbmc/r21_prepare.c:main:98,99): SATISFIED
+[main.coverage.15] file verify/cbmc/r21_prepare.c line 99 function main block 15 (lines verify/cbmc/r21_prepare.c:main:99,100): SATISFIED
+[main.coverage.16] file verify/cbmc/r21_prepare.c line 100 function main block 16 (lines verify/cbmc/r21_prepare.c:main:100): SATISFIED
+[main.coverage.17] file verify/cbmc/r21_prepare.c line 100 function main block 17 (lines verify/cbmc/r21_prepare.c:main:100,101): SATISFIED
+[main.coverage.18] file verify/cbmc/r21_prepare.c line 101 function main block 18 (lines verify/cbmc/r21_prepare.c:main:101,102): SATISFIED
+[main.coverage.19] file verify/cbmc/r21_prepare.c line 102 function main block 19 (lines verify/cbmc/r21_prepare.c:main:102,103): SATISFIED
+[main.coverage.20] file verify/cbmc/r21_prepare.c line 103 function main block 20 (lines verify/cbmc/r21_prepare.c:main:103,105): SATISFIED
+[main.coverage.21] file verify/cbmc/r21_prepare.c line 105 function main block 21 (lines verify/cbmc/r21_prepare.c:main:105,106): SATISFIED
+[main.coverage.22] file verify/cbmc/r21_prepare.c line 106 function main block 22 (lines verify/cbmc/r21_prepare.c:main:106,107): SATISFIED
+[main.coverage.23] file verify/cbmc/r21_prepare.c line 107 function main block 23 (lines verify/cbmc/r21_prepare.c:main:107,110): SATISFIED
+[main.coverage.24] file verify/cbmc/r21_prepare.c line 111 function main block 24 (lines verify/cbmc/r21_prepare.c:main:111): SATISFIED
+[main.coverage.25] file verify/cbmc/r21_prepare.c line 113 function main block 25 (lines verify/cbmc/r21_prepare.c:main:113): SATISFIED
+[main.coverage.26] file verify/cbmc/r21_prepare.c line 114 function main block 26 (lines verify/cbmc/r21_prepare.c:main:114): SATISFIED
+[main.coverage.27] file verify/cbmc/r21_prepare.c line 118 function main block 27 (lines verify/cbmc/r21_prepare.c:main:118-120): SATISFIED
+[main.coverage.28] file verify/cbmc/r21_prepare.c line 120 function main block 28 (lines verify/cbmc/r21_prepare.c:main:120,121): SATISFIED
+[main.coverage.29] file verify/cbmc/r21_prepare.c line 121 function main block 29 (lines verify/cbmc/r21_prepare.c:main:121-123,126-128): SATISFIED
+[main.coverage.30] file verify/cbmc/r21_prepare.c line 127 function main block 30 (lines verify/cbmc/r21_prepare.c:main:127,128,130,131,134,135): SATISFIED
+[main.coverage.31] file verify/cbmc/r21_prepare.c line 135 function main block 31 (lines verify/cbmc/r21_prepare.c:main:135,138): SATISFIED
+[main.coverage.32] file verify/cbmc/r21_prepare.c line 138 function main block 32 (lines verify/cbmc/r21_prepare.c:main:138): SATISFIED
+[main.coverage.33] file verify/cbmc/r21_prepare.c line 138 function main block 33 (lines verify/cbmc/r21_prepare.c:main:138): SATISFIED
+[main.coverage.34] file verify/cbmc/r21_prepare.c line 138 function main block 34 (lines verify/cbmc/r21_prepare.c:main:138): FAILED
+[main.coverage.35] file verify/cbmc/r21_prepare.c line 138 function main block 35 (lines verify/cbmc/r21_prepare.c:main:138): SATISFIED
+[main.coverage.36] file verify/cbmc/r21_prepare.c line 138 function main block 36 (lines verify/cbmc/r21_prepare.c:main:138): SATISFIED
+[main.coverage.37] file verify/cbmc/r21_prepare.c line 138 function main block 37 (lines verify/cbmc/r21_prepare.c:main:138): SATISFIED
+[main.coverage.38] file verify/cbmc/r21_prepare.c line 138 function main block 38 (lines verify/cbmc/r21_prepare.c:main:138): FAILED
+[main.coverage.39] file verify/cbmc/r21_prepare.c line 138 function main block 39 (lines verify/cbmc/r21_prepare.c:main:138): SATISFIED
+[main.coverage.40] file verify/cbmc/r21_prepare.c line 138 function main block 40 (lines verify/cbmc/r21_prepare.c:main:138,145): SATISFIED
+[main.coverage.41] file verify/cbmc/r21_prepare.c line 151 function main block 41 (lines verify/cbmc/r21_prepare.c:main:151): SATISFIED
+[main.coverage.42] file verify/cbmc/r21_prepare.c line 153 function main block 42 (lines verify/cbmc/r21_prepare.c:main:153): SATISFIED
+[main.coverage.43] file verify/cbmc/r21_prepare.c line 153 function main block 43 (lines verify/cbmc/r21_prepare.c:main:153): SATISFIED
+[main.coverage.44] file verify/cbmc/r21_prepare.c line 153 function main block 44 (lines verify/cbmc/r21_prepare.c:main:153): SATISFIED
+[main.coverage.45] file verify/cbmc/r21_prepare.c line 153 function main block 45 (lines verify/cbmc/r21_prepare.c:main:153): FAILED
+[main.coverage.46] file verify/cbmc/r21_prepare.c line 153 function main block 46 (lines verify/cbmc/r21_prepare.c:main:153): SATISFIED
+[main.coverage.47] file verify/cbmc/r21_prepare.c line 153 function main block 47 (lines verify/cbmc/r21_prepare.c:main:153): SATISFIED
+[main.coverage.48] file verify/cbmc/r21_prepare.c line 153 function main block 48 (lines verify/cbmc/r21_prepare.c:main:153): SATISFIED
+[main.coverage.49] file verify/cbmc/r21_prepare.c line 153 function main block 49 (lines verify/cbmc/r21_prepare.c:main:153): FAILED
+[main.coverage.50] file verify/cbmc/r21_prepare.c line 153 function main block 50 (lines verify/cbmc/r21_prepare.c:main:153): SATISFIED
+[main.coverage.51] file verify/cbmc/r21_prepare.c line 153 function main block 51 (lines verify/cbmc/r21_prepare.c:main:153,161): SATISFIED
+[main.coverage.52] file verify/cbmc/r21_prepare.c line 165 function main block 52 (lines verify/cbmc/r21_prepare.c:main:165): SATISFIED
+[main.coverage.53] file verify/cbmc/r21_prepare.c line 166 function main block 53 (lines verify/cbmc/r21_prepare.c:main:166): SATISFIED
+[main.coverage.54] file verify/cbmc/r21_prepare.c line 167 function main block 54 (lines verify/cbmc/r21_prepare.c:main:167): SATISFIED
+[main.coverage.55] file verify/cbmc/r21_prepare.c line 169 function main block 55 (lines verify/cbmc/r21_prepare.c:main:169-171,174): SATISFIED
+[main.coverage.56] file verify/cbmc/r21_prepare.c line 175 function main block 56 (lines verify/cbmc/r21_prepare.c:main:175): SATISFIED
+[main.coverage.57] file verify/cbmc/r21_prepare.c line 176 function main block 57 (lines verify/cbmc/r21_prepare.c:main:176): SATISFIED
+[main.coverage.58] file verify/cbmc/r21_prepare.c line 178 function main block 58 (lines verify/cbmc/r21_prepare.c:main:178): SATISFIED
+[main.coverage.59] file verify/cbmc/r21_prepare.c line 179 function main block 59 (lines verify/cbmc/r21_prepare.c:main:179): SATISFIED
+[main.coverage.60] file verify/cbmc/r21_prepare.c line 183 function main block 60 (lines verify/cbmc/r21_prepare.c:main:183): SATISFIED
+[main.coverage.61] file verify/cbmc/r21_prepare.c line 184 function main block 61 (lines verify/cbmc/r21_prepare.c:main:184): SATISFIED
+[main.coverage.62] file verify/cbmc/r21_prepare.c line 185 function main block 62 (lines verify/cbmc/r21_prepare.c:main:185,186): SATISFIED
+[main.coverage.63] file verify/cbmc/r21_prepare.c line 187 function main block 63 (lines verify/cbmc/r21_prepare.c:main:187): SATISFIED
+[main.coverage.64] file verify/cbmc/r21_prepare.c line 187 function main block 64 (lines verify/cbmc/r21_prepare.c:main:187): SATISFIED
+[main.coverage.65] file verify/cbmc/r21_prepare.c line 187 function main block 65 (lines verify/cbmc/r21_prepare.c:main:187): SATISFIED
+[main.coverage.66] file verify/cbmc/r21_prepare.c line 187 function main block 66 (lines verify/cbmc/r21_prepare.c:main:187,188): SATISFIED
+[main.coverage.67] file verify/cbmc/r21_prepare.c line 188 function main block 67 (lines verify/cbmc/r21_prepare.c:main:188): SATISFIED
+[main.coverage.68] file verify/cbmc/r21_prepare.c line 188 function main block 68 (lines verify/cbmc/r21_prepare.c:main:188): SATISFIED
+[main.coverage.69] file verify/cbmc/r21_prepare.c line 188 function main block 69 (lines verify/cbmc/r21_prepare.c:main:188,189): SATISFIED
+[main.coverage.70] file verify/cbmc/r21_prepare.c line 190 function main block 70 (lines verify/cbmc/r21_prepare.c:main:190): SATISFIED
+[main.coverage.71] file verify/cbmc/r21_prepare.c line 191 function main block 71 (lines verify/cbmc/r21_prepare.c:main:191): SATISFIED
+[main.coverage.72] file verify/cbmc/r21_prepare.c line 192 function main block 72 (lines verify/cbmc/r21_prepare.c:main:192): SATISFIED
+[main.coverage.73] file verify/cbmc/r21_prepare.c line 193 function main block 73 (lines verify/cbmc/r21_prepare.c:main:193): SATISFIED
+[main.coverage.74] file verify/cbmc/r21_prepare.c line 193 function main block 74 (lines verify/cbmc/r21_prepare.c:main:193): SATISFIED
+[main.coverage.75] file verify/cbmc/r21_prepare.c line 193 function main block 75 (lines verify/cbmc/r21_prepare.c:main:193,197): SATISFIED
+[main.coverage.76] file verify/cbmc/r21_prepare.c line 198 function main block 76 (lines verify/cbmc/r21_prepare.c:main:198): SATISFIED
+[main.coverage.77] file verify/cbmc/r21_prepare.c line 198 function main block 77 (lines verify/cbmc/r21_prepare.c:main:198): SATISFIED
+[main.coverage.78] file verify/cbmc/r21_prepare.c line 198 function main block 78 (lines verify/cbmc/r21_prepare.c:main:198): SATISFIED
+[main.coverage.79] file verify/cbmc/r21_prepare.c line 198 function main block 79 (lines verify/cbmc/r21_prepare.c:main:198,199): SATISFIED
+[main.coverage.80] file verify/cbmc/r21_prepare.c line 199 function main block 80 (lines verify/cbmc/r21_prepare.c:main:199): SATISFIED
+[main.coverage.81] file verify/cbmc/r21_prepare.c line 199 function main block 81 (lines verify/cbmc/r21_prepare.c:main:199): SATISFIED
+[main.coverage.82] file verify/cbmc/r21_prepare.c line 199 function main block 82 (lines verify/cbmc/r21_prepare.c:main:199,201): SATISFIED
+[main.coverage.83] file verify/cbmc/r21_prepare.c line 204 function main block 83 (lines verify/cbmc/r21_prepare.c:main:204): SATISFIED
+[main.coverage.84] file verify/cbmc/r21_prepare.c line 205 function main block 84 (lines verify/cbmc/r21_prepare.c:main:205): SATISFIED
+[main.coverage.85] file verify/cbmc/r21_prepare.c line 206 function main block 85 (lines verify/cbmc/r21_prepare.c:main:206): SATISFIED
+[main.coverage.86] file verify/cbmc/r21_prepare.c line 208 function main block 86 (lines verify/cbmc/r21_prepare.c:main:208): SATISFIED
+[main.coverage.87] file verify/cbmc/r21_prepare.c line 208 function main block 87 (lines verify/cbmc/r21_prepare.c:main:208): SATISFIED
+[main.coverage.88] file verify/cbmc/r21_prepare.c line 208 function main block 88 (lines verify/cbmc/r21_prepare.c:main:208): SATISFIED
+[main.coverage.89] file verify/cbmc/r21_prepare.c line 208 function main block 89 (lines verify/cbmc/r21_prepare.c:main:208,210): SATISFIED
+[main.coverage.90] file verify/cbmc/r21_prepare.c line 212 function main block 90 (lines verify/cbmc/r21_prepare.c:main:212): SATISFIED
+[main.coverage.91] file verify/cbmc/r21_prepare.c line 214 function main block 91 (lines verify/cbmc/r21_prepare.c:main:214): SATISFIED
+[main.coverage.92] file verify/cbmc/r21_prepare.c line 216 function main block 92 (lines verify/cbmc/r21_prepare.c:main:216): SATISFIED
+[main.coverage.93] file verify/cbmc/r21_prepare.c line 216 function main block 93 (lines verify/cbmc/r21_prepare.c:main:216): SATISFIED
+[main.coverage.94] file verify/cbmc/r21_prepare.c line 216 function main block 94 (lines verify/cbmc/r21_prepare.c:main:216): SATISFIED
+[main.coverage.95] file verify/cbmc/r21_prepare.c line 216 function main block 95 (lines verify/cbmc/r21_prepare.c:main:216,218): SATISFIED
+[main.coverage.96] file verify/cbmc/r21_prepare.c line 220 function main block 96 (lines verify/cbmc/r21_prepare.c:main:220): SATISFIED
+[main.coverage.97] file verify/cbmc/r21_prepare.c line 222 function main block 97 (lines verify/cbmc/r21_prepare.c:main:222): SATISFIED
+[main.coverage.98] file verify/cbmc/r21_prepare.c line 228 function main block 98 (lines verify/cbmc/r21_prepare.c:main:228): SATISFIED
+[main.coverage.99] file verify/cbmc/r21_prepare.c line 231 function main block 99 (lines verify/cbmc/r21_prepare.c:main:231): SATISFIED
+[main.coverage.100] file verify/cbmc/r21_prepare.c line 234 function main block 100 (lines verify/cbmc/r21_prepare.c:main:234): SATISFIED
+[main.coverage.101] file verify/cbmc/r21_prepare.c line 235 function main block 101 (lines verify/cbmc/r21_prepare.c:main:235): SATISFIED
+[main.coverage.102] file verify/cbmc/r21_prepare.c line 244 function main block 102 (lines verify/cbmc/r21_prepare.c:main:244): SATISFIED
+[main.coverage.103] file verify/cbmc/r21_prepare.c line 245 function main block 103 (lines verify/cbmc/r21_prepare.c:main:245): SATISFIED
+[main.coverage.104] file verify/cbmc/r21_prepare.c line 258 function main block 104 (lines verify/cbmc/r21_prepare.c:main:258,259): SATISFIED
+[new_responses.coverage.1] file c1/paxos.c line 71 function new_responses block 1 (lines c1/paxos.c:new_responses:71): SATISFIED
+[new_responses.coverage.2] file c1/paxos.c line 71 function new_responses block 2 (lines c1/paxos.c:new_responses:71,72): SATISFIED
+[next_int.coverage.1] file c1/paxos.c line 209 function next_int block 1 (lines c1/paxos.c:next_int:209): FAILED
+[next_int.coverage.2] file c1/paxos.c line 209 function next_int block 2 (lines c1/paxos.c:next_int:209,210): FAILED
+[paxos_address.coverage.1] file c1/paxos.c line 164 function paxos_address block 1 (lines c1/paxos.c:paxos_address:164): FAILED
+[paxos_address.coverage.2] file c1/paxos.c line 164 function paxos_address block 2 (lines c1/paxos.c:paxos_address:164,165): FAILED
+[paxos_address.coverage.3] file c1/paxos.c line 165 function paxos_address block 3 (lines c1/paxos.c:paxos_address:165): FAILED
+[paxos_address.coverage.4] file c1/paxos.c line 166 function paxos_address block 4 (lines c1/paxos.c:paxos_address:166): FAILED
+[paxos_address.coverage.5] file c1/paxos.c line 168 function paxos_address block 5 (lines c1/paxos.c:paxos_address:168): FAILED
+[paxos_address.coverage.6] file c1/paxos.c line 168 function paxos_address block 6 (lines c1/paxos.c:paxos_address:168,169): FAILED
+[paxos_address.coverage.7] file c1/paxos.c line 170 function paxos_address block 7 (lines c1/paxos.c:paxos_address:170): FAILED
+[paxos_message_handler.coverage.1] file c1/paxos.c line 478 function paxos_message_handler block 1 (lines c1/paxos.c:paxos_message_handler:478): SATISFIED
+[paxos_message_handler.coverage.2] file c1/paxos.c line 478 function paxos_message_handler block 2 (lines c1/paxos.c:paxos_message_handler:478,479): SATISFIED
+[paxos_message_handler.coverage.3] file c1/paxos.c line 480 function paxos_message_handler block 3 (lines c1/paxos.c:paxos_message_handler:480): FAILED
+[paxos_message_handler.coverage.4] file c1/paxos.c line 482 function paxos_message_handler block 4 (lines c1/paxos.c:paxos_message_handler:482): SATISFIED
+[paxos_message_handler.coverage.5] file c1/paxos.c line 485 function paxos_message_handler block 5 (lines c1/paxos.c:paxos_message_handler:485): SATISFIED
+[paxos_message_handler.coverage.6] file c1/paxos.c line 482 function paxos_message_handler block 6 (lines c1/paxos.c:paxos_message_handler:482): FAILED
+[paxos_message_handler.coverage.7] file c1/paxos.c line 488 function paxos_message_handler block 7 (lines c1/paxos.c:paxos_message_handler:488): FAILED
+[paxos_message_handler.coverage.8] file c1/paxos.c line 482 function paxos_message_handler block 8 (lines c1/paxos.c:paxos_message_handler:482): FAILED
+[paxos_message_handler.coverage.9] file c1/paxos.c line 491 function paxos_message_handler block 9 (lines c1/paxos.c:paxos_message_handler:491): FAILED
+[paxos_message_handler.coverage.10] file c1/paxos.c line 493 function paxos_message_handler block 10 (lines c1/paxos.c:paxos_message_handler:493,494): FAILED
+[paxos_message_handler.coverage.11] file c1/paxos.c line 486 function paxos_message_handler block 11 (lines c1/paxos.c:paxos_message_handler:486): SATISFIED
+[paxos_message_handler.coverage.12] file c1/paxos.c line 486 function paxos_message_handler block 12 (lines c1/paxos.c:paxos_message_handler:486): SATISFIED
+[paxos_message_handler.coverage.13] file c1/paxos.c line 489 function paxos_message_handler block 13 (lines c1/paxos.c:paxos_message_handler:489): FAILED
+[paxos_message_handler.coverage.14] file c1/paxos.c line 489 function paxos_message_handler block 14 (lines c1/paxos.c:paxos_message_handler:489): FAILED
+[paxos_message_handler.coverage.15] file c1/paxos.c line 492 function paxos_message_handler block 15 (lines c1/paxos.c:paxos_message_handler:492): FAILED
+[paxos_message_handler.coverage.16] file c1/paxos.c line 495 function paxos_message_handler block 16 (lines c1/paxos.c:paxos_message_handler:495): SATISFIED
+[paxos_message_list_free.coverage.1] file c1/paxos.c line 143 function paxos_message_list_free block 1 (lines c1/paxos.c:paxos_message_list_free:143): SATISFIED
+[paxos_message_list_free.coverage.2] file c1/paxos.c line 143 function paxos_message_list_free block 2 (lines c1/paxos.c:paxos_message_list_free:143): SATISFIED
+[paxos_message_list_free.coverage.3] file c1/paxos.c line 144 function paxos_message_list_free block 3 (lines c1/paxos.c:paxos_message_list_free:144): SATISFIED
+[paxos_message_list_free.coverage.4] file c1/paxos.c line 144 function paxos_message_list_free block 4 (lines c1/paxos.c:paxos_message_list_free:144,145): SATISFIED
+[paxos_new_server.coverage.1] file c1/paxos.c line 77 function paxos_new_server block 1 (lines c1/paxos.c:paxos_new_server:77): SATISFIED
+[paxos_new_server.coverage.2] file c1/paxos.c line 77 function paxos_new_server block 2 (lines c1/paxos.c:paxos_new_server:77,78): SATISFIED
+[paxos_new_server.coverage.3] file c1/paxos.c line 79 function paxos_new_server block 3 (lines c1/paxos.c:paxos_new_server:79): FAILED
+[paxos_new_server.coverage.4] file c1/paxos.c line 81 function paxos_new_server block 4 (lines c1/paxos.c:paxos_new_server:81): SATISFIED
+[paxos_new_server.coverage.5] file c1/paxos.c line 81 function paxos_new_server block 5 (lines c1/paxos.c:paxos_new_server:81,82): SATISFIED
+[paxos_new_server.coverage.6] file c1/paxos.c line 83 function paxos_new_server block 6 (lines c1/paxos.c:paxos_new_server:83): SATISFIED
+[paxos_new_server.coverage.7] file c1/paxos.c line 85 function paxos_new_server block 7 (lines c1/paxos.c:paxos_new_server:85): SATISFIED
+[paxos_new_server.coverage.8] file c1/paxos.c line 85 function paxos_new_server block 8 (lines c1/paxos.c:paxos_new_server:85,86): SATISFIED
+[paxos_new_server.coverage.9] file c1/paxos.c line 86 function paxos_new_server block 9 (lines c1/paxos.c:paxos_new_server:86,87): SATISFIED
+[paxos_new_server.coverage.10] file c1/paxos.c line 87 function paxos_new_server block 10 (lines c1/paxos.c:paxos_new_server:87,88): SATISFIED
+[paxos_new_server.coverage.11] file c1/paxos.c line 88 function paxos_new_server block 11 (lines c1/paxos.c:paxos_new_server:88,89): SATISFIED
+[paxos_new_server.coverage.12] file c1/paxos.c line 89 function paxos_new_server block 12 (lines c1/paxos.c:paxos_new_server:89,90): SATISFIED
+[paxos_new_server.coverage.13] file c1/paxos.c line 90 function paxos_new_server block 13 (lines c1/paxos.c:paxos_new_server:90,91): SATISFIED
+[paxos_new_server.coverage.14] file c1/paxos.c line 91 function paxos_new_server block 14 (lines c1/paxos.c:paxos_new_server:91,92): SATISFIED
+[paxos_new_server.coverage.15] file c1/paxos.c line 93 function paxos_new_server block 15 (lines c1/paxos.c:paxos_new_server:93): SATISFIED
+[paxos_nil.coverage.1] file c1/paxos.c line 20 function paxos_nil block 1 (lines c1/paxos.c:paxos_nil:20,21): SATISFIED
+[paxos_server_copy.coverage.1] file c1/paxos.c line 97 function paxos_server_copy block 1 (lines c1/paxos.c:paxos_server_copy:97): SATISFIED
+[paxos_server_copy.coverage.2] file c1/paxos.c line 97 function paxos_server_copy block 2 (lines c1/paxos.c:paxos_server_copy:97,98): SATISFIED
+[paxos_server_copy.coverage.3] file c1/paxos.c line 98 function paxos_server_copy block 3 (lines c1/paxos.c:paxos_server_copy:98-100): SATISFIED
+[paxos_server_copy.coverage.4] file c1/paxos.c line 101 function paxos_server_copy block 4 (lines c1/paxos.c:paxos_server_copy:101): FAILED
+[paxos_server_copy.coverage.5] file c1/paxos.c line 103 function paxos_server_copy block 5 (lines c1/paxos.c:paxos_server_copy:103): SATISFIED
+[paxos_server_copy.coverage.6] file c1/paxos.c line 103 function paxos_server_copy block 6 (lines c1/paxos.c:paxos_server_copy:103,104): SATISFIED
+[paxos_server_copy.coverage.7] file c1/paxos.c line 105 function paxos_server_copy block 7 (lines c1/paxos.c:paxos_server_copy:105): SATISFIED
+[paxos_server_copy.coverage.8] file c1/paxos.c line 107 function paxos_server_copy block 8 (lines c1/paxos.c:paxos_server_copy:107): SATISFIED
+[paxos_server_copy.coverage.9] file c1/paxos.c line 108 function paxos_server_copy block 11 (lines c1/paxos.c:paxos_server_copy:108): SATISFIED
+[paxos_server_copy.coverage.10] file c1/paxos.c line 108 function paxos_server_copy block 12 (lines c1/paxos.c:paxos_server_copy:108): SATISFIED
+[paxos_server_copy.coverage.11] file c1/paxos.c line 110 function paxos_server_copy block 13 (lines c1/paxos.c:paxos_server_copy:110-112): SATISFIED
+[paxos_server_copy.coverage.12] file c1/paxos.c line 112 function paxos_server_copy block 14 (lines c1/paxos.c:paxos_server_copy:112,113): SATISFIED
+[paxos_server_copy.coverage.13] file c1/paxos.c line 114 function paxos_server_copy block 15 (lines c1/paxos.c:paxos_server_copy:114): SATISFIED
+[paxos_server_free.coverage.1] file c1/paxos.c line 149 function paxos_server_free block 1 (lines c1/paxos.c:paxos_server_free:149): SATISFIED
+[paxos_server_free.coverage.2] file c1/paxos.c line 150 function paxos_server_free block 2 (lines c1/paxos.c:paxos_server_free:150): SATISFIED
+[paxos_server_free.coverage.3] file c1/paxos.c line 150 function paxos_server_free block 3 (lines c1/paxos.c:paxos_server_free:150): SATISFIED
+[paxos_server_free.coverage.4] file c1/paxos.c line 151 function paxos_server_free block 4 (lines c1/paxos.c:paxos_server_free:151): SATISFIED
+[paxos_server_free.coverage.5] file c1/paxos.c line 151 function paxos_server_free block 5 (lines c1/paxos.c:paxos_server_free:151,152): SATISFIED
+[paxos_set_response.coverage.1] file c1/paxos.c line 125 function paxos_set_response block 1 (lines c1/paxos.c:paxos_set_response:125): SATISFIED
+[paxos_set_response.coverage.2] file c1/paxos.c line 125 function paxos_set_response block 2 (lines c1/paxos.c:paxos_set_response:125,126): SATISFIED
+[paxos_set_response.coverage.3] file c1/paxos.c line 127 function paxos_set_response block 3 (lines c1/paxos.c:paxos_set_response:127): FAILED
+[paxos_set_response.coverage.4] file c1/paxos.c line 129 function paxos_set_response block 4 (lines c1/paxos.c:paxos_set_response:129): SATISFIED
+[paxos_set_response.coverage.5] file c1/paxos.c line 129 function paxos_set_response block 5 (lines c1/paxos.c:paxos_set_response:129,130): SATISFIED
+[paxos_set_response.coverage.6] file c1/paxos.c line 131 function paxos_set_response block 6 (lines c1/paxos.c:paxos_set_response:131): SATISFIED
+[paxos_set_response.coverage.7] file c1/paxos.c line 133 function paxos_set_response block 7 (lines c1/paxos.c:paxos_set_response:133): SATISFIED
+[paxos_set_response.coverage.8] file c1/paxos.c line 134 function paxos_set_response block 8 (lines c1/paxos.c:paxos_set_response:134): SATISFIED
+[paxos_set_response.coverage.9] file c1/paxos.c line 134 function paxos_set_response block 10 (lines c1/paxos.c:paxos_set_response:134): SATISFIED
+[paxos_set_response.coverage.10] file c1/paxos.c line 134 function paxos_set_response block 12 (lines c1/paxos.c:paxos_set_response:134): SATISFIED
+[paxos_set_response.coverage.11] file c1/paxos.c line 134 function paxos_set_response block 13 (lines c1/paxos.c:paxos_set_response:134): SATISFIED
+[paxos_set_response.coverage.12] file c1/paxos.c line 136 function paxos_set_response block 14 (lines c1/paxos.c:paxos_set_response:136): SATISFIED
+[paxos_set_response.coverage.13] file c1/paxos.c line 137 function paxos_set_response block 15 (lines c1/paxos.c:paxos_set_response:137): SATISFIED
+[paxos_set_response.coverage.14] file c1/paxos.c line 137 function paxos_set_response block 16 (lines c1/paxos.c:paxos_set_response:137,138): SATISFIED
+[paxos_set_response.coverage.15] file c1/paxos.c line 139 function paxos_set_response block 17 (lines c1/paxos.c:paxos_set_response:139): SATISFIED
+[paxos_string.coverage.1] file c1/paxos.c line 25 function paxos_string block 1 (lines c1/paxos.c:paxos_string:25,26): SATISFIED
+[paxos_successors_free.coverage.1] file c1/paxos.c line 156 function paxos_successors_free block 1 (lines c1/paxos.c:paxos_successors_free:156): SATISFIED
+[paxos_successors_free.coverage.2] file c1/paxos.c line 156 function paxos_successors_free block 2 (lines c1/paxos.c:paxos_successors_free:156): SATISFIED
+[paxos_successors_free.coverage.3] file c1/paxos.c line 156 function paxos_successors_free block 3 (lines c1/paxos.c:paxos_successors_free:156): SATISFIED
+[paxos_successors_free.coverage.4] file c1/paxos.c line 157 function paxos_successors_free block 4 (lines c1/paxos.c:paxos_successors_free:157): SATISFIED
+[paxos_successors_free.coverage.5] file c1/paxos.c line 156 function paxos_successors_free block 5 (lines c1/paxos.c:paxos_successors_free:156): SATISFIED
+[paxos_successors_free.coverage.6] file c1/paxos.c line 158 function paxos_successors_free block 6 (lines c1/paxos.c:paxos_successors_free:158,159): SATISFIED
+[paxos_successors_free.coverage.7] file c1/paxos.c line 159 function paxos_successors_free block 7 (lines c1/paxos.c:paxos_successors_free:159,160): SATISFIED
+[same_text.coverage.1] file verify/cbmc/r21_prepare.c line 62 function same_text block 1 (lines verify/cbmc/r21_prepare.c:same_text:62,63): SATISFIED
+[same_value.coverage.1] file verify/cbmc/r21_prepare.c line 67 function same_value block 1 (lines verify/cbmc/r21_prepare.c:same_value:67): SATISFIED
+[same_value.coverage.2] file verify/cbmc/r21_prepare.c line 68 function same_value block 2 (lines verify/cbmc/r21_prepare.c:same_value:68): FAILED
+[same_value.coverage.3] file verify/cbmc/r21_prepare.c line 70 function same_value block 3 (lines verify/cbmc/r21_prepare.c:same_value:70): SATISFIED
+[same_value.coverage.4] file verify/cbmc/r21_prepare.c line 71 function same_value block 4 (lines verify/cbmc/r21_prepare.c:same_value:71): SATISFIED
+[same_value.coverage.5] file verify/cbmc/r21_prepare.c line 73 function same_value block 5 (lines verify/cbmc/r21_prepare.c:same_value:73): SATISFIED
+[same_value.coverage.6] file verify/cbmc/r21_prepare.c line 73 function same_value block 6 (lines verify/cbmc/r21_prepare.c:same_value:73): SATISFIED
+[same_value.coverage.7] file verify/cbmc/r21_prepare.c line 74 function same_value block 7 (lines verify/cbmc/r21_prepare.c:same_value:74): SATISFIED
+[server_index.coverage.1] file c1/paxos.c line 384 function server_index block 1 (lines c1/paxos.c:server_index:384): FAILED
+[server_index.coverage.2] file c1/paxos.c line 384 function server_index block 2 (lines c1/paxos.c:server_index:384): FAILED
+[server_index.coverage.3] file c1/paxos.c line 384 function server_index block 3 (lines c1/paxos.c:server_index:384): FAILED
+[server_index.coverage.4] file c1/paxos.c line 385 function server_index block 4 (lines c1/paxos.c:server_index:385): FAILED
+[server_index.coverage.5] file c1/paxos.c line 385 function server_index block 5 (lines c1/paxos.c:server_index:385): FAILED
+[server_index.coverage.6] file c1/paxos.c line 385 function server_index block 6 (lines c1/paxos.c:server_index:385): FAILED
+[server_index.coverage.7] file c1/paxos.c line 385 function server_index block 7 (lines c1/paxos.c:server_index:385,386): FAILED
+[server_index.coverage.8] file c1/paxos.c line 385 function server_index block 8 (lines c1/paxos.c:server_index:384,385): FAILED
+[server_index.coverage.9] file c1/paxos.c line 388 function server_index block 9 (lines c1/paxos.c:server_index:388,389): FAILED
+[server_index.coverage.10] file c1/paxos.c line 390 function server_index block 10 (lines c1/paxos.c:server_index:390): FAILED
+[text_equals.coverage.1] file c1/paxos.c line 45 function text_equals block 1 (lines c1/paxos.c:text_equals:45): FAILED
+[text_equals.coverage.2] file c1/paxos.c line 46 function text_equals block 2 (lines c1/paxos.c:text_equals:46): FAILED
+[text_equals.coverage.3] file c1/paxos.c line 46 function text_equals block 3 (lines c1/paxos.c:text_equals:46): FAILED
+[text_equals.coverage.4] file c1/paxos.c line 46 function text_equals block 4 (lines c1/paxos.c:text_equals:46): FAILED
+[text_equals.coverage.5] file c1/paxos.c line 46 function text_equals block 5 (lines c1/paxos.c:text_equals:46): FAILED
+[text_equals.coverage.6] file c1/paxos.c line 46 function text_equals block 6 (lines c1/paxos.c:text_equals:45,46): FAILED
+[text_equals.coverage.7] file c1/paxos.c line 45 function text_equals block 7 (lines c1/paxos.c:text_equals:45): FAILED
+[text_equals.coverage.8] file c1/paxos.c line 46 function text_equals block 8 (lines c1/paxos.c:text_equals:45-47): FAILED
+
+** 206 of 359 covered (57.4%)
+run_capped: finished wall=0.7s peak_rss=0.02GB cap=4GB limit=120s

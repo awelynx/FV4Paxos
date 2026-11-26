@@ -1,0 +1,43 @@
+# run: r53_b3_fair_trej
+# generate: spin -o2 -a -DLOCK -DBCAP=3 -DSCAP=3 -DPOOLSZ=8 -DMARKS -DNOWAIT -DTREJ paxos.pml
+# compile:  cc -O2 -w -DMEMLIM=4096 -DNOREDUCE -DNOSTUTTER -o pan pan.c
+# execute:  python3 verify/tools/run_capped.py --mem-gb 6 --time-s 600 -- ./pan -a -m80
+ltl nolock: ! ((([] (<> ((ev==4)))) && ([] (<> ((ev==2))))) && ([] (! ((((agreed[0]!=0)) || ((agreed[1]!=0))) || ((agreed[2]!=0))))))
+error: max search depth too small
+Depth=      79 States=    1e+06 Transitions= 3.89e+06 Memory=   192.746	t=     1.01 R=   1e+06
+Depth=      79 States=    2e+06 Transitions= 7.75e+06 Memory=   252.316	t=     2.05 R=   1e+06
+Depth=      79 States=    3e+06 Transitions= 1.18e+07 Memory=   318.039	t=     3.12 R=   1e+06
+pan:1: acceptance cycle (at depth 38)
+pan: wrote paxos.pml.trail
+
+(Spin Version 6.5.2 -- 6 December 2019)
+Warning: Search not completed
+
+Full statespace search for:
+	never claim         	+ (nolock)
+	assertion violations	+ (if within scope of claim)
+	acceptance   cycles 	+ (fairness disabled)
+	invalid end states	- (disabled by never claim)
+
+State-vector 100 byte, depth reached 79, errors: 1
+  2006987 states, stored (3.32516e+06 visited)
+  9749422 states, matched
+ 13074583 transitions (= visited+matched)
+        0 atomic steps
+hash conflicts:    244058 (resolved)
+
+Stats on memory usage (in Megabytes):
+  244.994	equivalent memory usage for states (stored*(State-vector + overhead))
+  214.621	actual memory usage for states (compression: 87.60%)
+         	state-vector as stored = 84 byte + 28 byte overhead
+  128.000	memory used for hash table (-w24)
+    0.004	memory used for DFS stack (-m80)
+  342.551	total actual memory usage
+
+
+
+pan: elapsed time 3.47 seconds
+pan: rate 958259.65 states/second
+run_capped: finished wall=3.6s peak_rss=0.35GB cap=6GB limit=600s
+# exit status: 0
+# trail: out/r53_b3_fair_trej.trail (replay: tools/replay.sh)

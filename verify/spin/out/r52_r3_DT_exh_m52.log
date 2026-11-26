@@ -1,0 +1,47 @@
+# run: r52_r3_DT_exh_m52
+# generate: spin -o2 -a -DLIVE -DDUMP -DRETRIES=3 -DPREM_A2 -DGOAL_EXH paxos.pml
+# compile:  cc -O2 -w -DMEMLIM=4096 -DNOREDUCE  -o pan pan.c
+# execute:  python3 verify/tools/run_capped.py --mem-gb 6 --time-s 600 -- ./pan -a -f -m52
+# binary reused from run r52_r3_DT_exh_m24 (identical generate/compile commands)
+error: max search depth too small
+Depth=      51 States=    1e+06 Transitions= 5.89e+06 Memory=   159.557	t=     1.89 R=   5e+05
+Depth=      51 States=    2e+06 Transitions= 1.17e+07 Memory=   188.366	t=     3.87 R=   5e+05
+
+(Spin Version 6.5.2 -- 6 December 2019)
+
+Full statespace search for:
+	never claim         	+ (live)
+	assertion violations	+ (if within scope of claim)
+	acceptance   cycles 	+ (fairness enabled)
+	invalid end states	- (disabled by never claim)
+
+State-vector 164 byte, depth reached 51, errors: 0
+   517927 states, stored (2.9435e+06 visited)
+ 14468596 states, matched
+ 17412098 transitions (= visited+matched)
+        0 atomic steps
+hash conflicts:    154936 (resolved)
+
+Stats on memory usage (in Megabytes):
+   94.835	equivalent memory usage for states (stored*(State-vector + overhead))
+   87.805	actual memory usage for states (compression: 92.59%)
+         	state-vector as stored = 150 byte + 28 byte overhead
+  128.000	memory used for hash table (-w24)
+    0.003	memory used for DFS stack (-m52)
+  215.514	total actual memory usage
+
+
+unreached in proctype Env
+	paxos.pml:619, state 275, "-end-"
+	(1 of 275 states)
+unreached in proctype Net
+	paxos.pml:627, state 14692, "-end-"
+	(1 of 14692 states)
+unreached in claim live
+	_spin_nvr.tmp:15, state 20, "-end-"
+	(1 of 20 states)
+
+pan: elapsed time 5.76 seconds
+pan: rate 511024.65 states/second
+run_capped: finished wall=5.9s peak_rss=0.22GB cap=6GB limit=600s
+# exit status: 0

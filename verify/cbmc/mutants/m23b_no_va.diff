@@ -1,0 +1,11 @@
+--- c1/paxos.c
++++ verify/cbmc/mutants/m23b_no_va.c
+@@ -363,7 +363,7 @@
+         break;
+     case PAXOS_DECIDE_REQUEST:
+         attr->agreed_value = message->data.decide_request.value;
+-        attr->v_a = message->data.decide_request.value;
++        /* MUTANT m23b_no_va: a decide no longer overwrites v_a. */
+         out->count = 1;
+         return PAXOS_OK;
+     default:

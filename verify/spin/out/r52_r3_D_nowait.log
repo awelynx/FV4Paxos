@@ -1,0 +1,41 @@
+# run: r52_r3_D_nowait
+# generate: spin -o2 -a -DLIVE -DDUMP -DRETRIES=3 -DNOWAIT paxos.pml
+# compile:  cc -O2 -w -DMEMLIM=4096 -DNOREDUCE  -o pan pan.c
+# execute:  python3 verify/tools/run_capped.py --mem-gb 6 --time-s 600 -- ./pan -a -f -m100000
+ltl live: (! (((1) && (1)) && (1))) || (<> (((agreed[0]!=0)) && ((agreed[1]!=0))))
+Depth=      87 States=    1e+06 Transitions= 4.53e+06 Memory=   177.286	t=     1.36 R=   7e+05
+Depth=      87 States=    2e+06 Transitions= 1.08e+07 Memory=   208.829	t=     3.22 R=   6e+05
+pan:1: acceptance cycle (at depth 58)
+pan: wrote paxos.pml.trail
+
+(Spin Version 6.5.2 -- 6 December 2019)
+Warning: Search not completed
+
+Full statespace search for:
+	never claim         	+ (live)
+	assertion violations	+ (if within scope of claim)
+	acceptance   cycles 	+ (fairness enabled)
+	invalid end states	- (disabled by never claim)
+
+State-vector 164 byte, depth reached 87, errors: 1
+   527012 states, stored (2.43957e+06 visited)
+ 11353544 states, matched
+ 13793115 transitions (= visited+matched)
+        0 atomic steps
+hash conflicts:    132963 (resolved)
+
+Stats on memory usage (in Megabytes):
+   96.499	equivalent memory usage for states (stored*(State-vector + overhead))
+   89.064	actual memory usage for states (compression: 92.30%)
+         	state-vector as stored = 149 byte + 28 byte overhead
+  128.000	memory used for hash table (-w24)
+    5.341	memory used for DFS stack (-m100000)
+  222.208	total actual memory usage
+
+
+
+pan: elapsed time 4.12 seconds
+pan: rate 592128.88 states/second
+run_capped: finished wall=4.3s peak_rss=0.23GB cap=6GB limit=600s
+# exit status: 0
+# trail: out/r52_r3_D_nowait.trail (replay: tools/replay.sh)

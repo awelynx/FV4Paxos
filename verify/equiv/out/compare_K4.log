@@ -1,0 +1,37 @@
+MISMATCH 1 of K4 (REC 1): go_successors=1 c_successors=1 c_status=PAXOS_OK go_only=1 c_only=1
+  STATE me=0 np=0 na=0 va=nil agreed=nil n=1 phase=propose max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+  EVENT MSG PRQ s1 s1 1 1
+  GO SUCCESSORS 1 nil=false
+  GO [0] SUCC me=0 np=1 na=0 va=nil agreed=nil n=1 phase=propose max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+  GO [0] OUT 1
+  GO [0]   MSG PRS s1 s1 1 true 0 0 nil
+  C  SUCCESSORS 1 nil=false
+  C  [0] SUCC me=0 np=1 na=0 va=nil agreed=nil n=1 phase=propose max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+  C  [0] OUT 1
+  C  [0]   MSG PRS s1 s1 1 true 1 0 nil
+MISMATCH 2 of K4 (REC 2): go_successors=1 c_successors=1 c_status=PAXOS_OK go_only=1 c_only=1
+  STATE me=1 np=0 na=0 va=nil agreed=nil n=0 phase= max=0 value=nil success=0 responses=0 bits=000 session=0 initial=nil timer=true
+  EVENT MSG PRQ s1 s2 1 1
+  GO SUCCESSORS 1 nil=false
+  GO [0] SUCC me=1 np=1 na=0 va=nil agreed=nil n=0 phase= max=0 value=nil success=0 responses=0 bits=000 session=0 initial=nil timer=true
+  GO [0] OUT 1
+  GO [0]   MSG PRS s2 s1 1 true 0 0 nil
+  C  SUCCESSORS 1 nil=false
+  C  [0] SUCC me=1 np=1 na=0 va=nil agreed=nil n=0 phase= max=0 value=nil success=0 responses=0 bits=000 session=0 initial=nil timer=true
+  C  [0] OUT 1
+  C  [0]   MSG PRS s2 s1 1 true 1 0 nil
+MISMATCH 3 of K4 (REC 3): go_successors=1 c_successors=1 c_status=PAXOS_OK go_only=1 c_only=1
+  STATE me=2 np=0 na=0 va=nil agreed=nil n=0 phase= max=0 value=nil success=0 responses=0 bits=000 session=0 initial=nil timer=true
+  EVENT MSG PRQ s1 s3 1 1
+  GO SUCCESSORS 1 nil=false
+  GO [0] SUCC me=2 np=1 na=0 va=nil agreed=nil n=0 phase= max=0 value=nil success=0 responses=0 bits=000 session=0 initial=nil timer=true
+  GO [0] OUT 1
+  GO [0]   MSG PRS s3 s1 1 true 0 0 nil
+  C  SUCCESSORS 1 nil=false
+  C  [0] SUCC me=2 np=1 na=0 va=nil agreed=nil n=0 phase= max=0 value=nil success=0 responses=0 bits=000 session=0 initial=nil timer=true
+  C  [0] OUT 1
+  C  [0]   MSG PRS s3 s1 1 true 1 0 nil
+COMPARE label=K4 records=211 input_lines_equal=211 c_status_ok=211 set_equal=197 ordered_equal=197 multiset_equal=197 nil_flag_equal=211 mismatching_records=14
+COMPARE_DIRECTIONS label=K4 go_successors_missing_in_c=14 (in 14 records) c_successors_missing_in_go=14 (in 14 records)
+COMPARE_TOTALS label=K4 go_successors=237 c_successors=237 go_two_successor_records=26 c_two_successor_records=26
+COMPARE_MISMATCH_KINDS label=K4 status_not_ok=0 successor_count_differs=0 same_count_node_state_differs=0 same_count_same_node_states_outbox_differs=14 first_ids=1,2,3,9,10,24,26,55,59,117

@@ -1,0 +1,2 @@
+r22_literal_small_k2         DID-NOT-FINISH    642.65s   10998 MB  killed at the 600s limit; last phase: Runtime decision procedure: 246.228s
+summary: verify/cbmc/logs/summary.tsv

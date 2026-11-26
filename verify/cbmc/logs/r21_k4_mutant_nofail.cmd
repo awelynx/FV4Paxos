@@ -1,0 +1,1 @@
+cbmc -DR21_NO_ALLOC_FAIL -I c1 verify/cbmc/r21_prepare.c verify/cbmc/mutants/k4_paxos.c --bounds-check --pointer-check --pointer-primitive-check --pointer-overflow-check --signed-overflow-check --div-by-zero-check --undefined-shift-check --memory-leak-check --memory-cleanup-check --unwinding-assertions --no-malloc-may-fail --drop-unused-functions --verbosity 8 

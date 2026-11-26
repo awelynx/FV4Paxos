@@ -1,0 +1,11 @@
+--- c1/paxos.c
++++ verify/cbmc/mutants/m25_keep_n_a_max.c
+@@ -265,7 +265,7 @@
+     proposer->responses = responses;
+     proposer->responses_count = server->attribute.peer_count;
+     proposer->session_id = new_session;
+-    proposer->n_a_max = 0;
++    /* MUTANT m25_keep_n_a_max: n_a_max survives from the previous round. */
+     proposer->value = proposer->initial_value;
+     return status;
+ }

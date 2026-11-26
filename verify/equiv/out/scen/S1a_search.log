@@ -1,0 +1,5 @@
+EQUIV_SCN name=S1a mode=full finished=true states=24676 edges=121270 expanded=24676 frontier=0 max_depth=17 max_pending=6 terminal=32 deliveries=86405 duplicates=3798 drops=27932 timer_events=1 two_successor_handler_events=3134 distinct_local=385 local_two_successors=26 local_TIMER=1 local_PRQ=34 local_PRS=227 local_ARQ=24 local_ARS=84 local_DRQ=15 node_states=53 messages=28 seconds=1.5 maxrss_mb=86
+EQUIV_PATHS paths=24676 steps=294200
+EQUIV_EQ_GO nodes=53 node_pairs=2809 node_pairs_equal=59 messages=28 message_pairs=784 message_pairs_equal=28
+PASS
+coverage: 51.5% of statements in ./pkg/paxos

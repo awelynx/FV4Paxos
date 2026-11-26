@@ -1,0 +1,2 @@
+r22p_m05_f2                  DID-NOT-FINISH    604.54s    5095 MB  killed at the 600s limit; last phase: Runtime Post-process: 5.46469s
+summary: verify/cbmc/logs/summary.tsv

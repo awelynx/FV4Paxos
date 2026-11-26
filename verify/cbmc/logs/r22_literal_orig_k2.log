@@ -1,0 +1,482 @@
+CBMC version 6.11.0 (cbmc-6.11.0) 64-bit arm64 macos
+Type-checking paxos
+Type-checking r22_schedule
+Type-checking schedule
+Generating GOTO Program
+Adding CPROVER library (arm64)
+Removal of function pointers and virtual functions
+Removing unused functions
+Dropping 21 of 70 functions (49 used)
+Generic Property Instrumentation
+Running with 16 object bits, 48 offset bits (user-specified)
+Starting Bounded Model Checking
+Unwinding loop strlen.0 iteration 1 file <builtin-library-strlen> line 18 function strlen thread 0
+Unwinding loop strlen.0 iteration 2 file <builtin-library-strlen> line 18 function strlen thread 0
+Unwinding loop paxos_schedule_init.0 iteration 1 file fuzzing/schedule.c line 17 function paxos_schedule_init thread 0
+Unwinding loop paxos_schedule_init.0 iteration 2 file fuzzing/schedule.c line 17 function paxos_schedule_init thread 0
+Unwinding loop paxos_schedule_init.0 iteration 3 file fuzzing/schedule.c line 17 function paxos_schedule_init thread 0
+Unwinding loop paxos_schedule_consistent.0 iteration 1 file fuzzing/schedule.c line 212 function paxos_schedule_consistent thread 0
+Unwinding loop paxos_schedule_consistent.0 iteration 2 file fuzzing/schedule.c line 212 function paxos_schedule_consistent thread 0
+Unwinding loop paxos_schedule_consistent.0 iteration 3 file fuzzing/schedule.c line 212 function paxos_schedule_consistent thread 0
+Unwinding loop paxos_schedule_consistent.1 iteration 1 file fuzzing/schedule.c line 201 function paxos_schedule_consistent thread 0
+Unwinding loop paxos_schedule_consistent.0 iteration 1 file fuzzing/schedule.c line 212 function paxos_schedule_consistent thread 0
+Unwinding loop paxos_schedule_consistent.0 iteration 2 file fuzzing/schedule.c line 212 function paxos_schedule_consistent thread 0
+Unwinding loop paxos_schedule_consistent.0 iteration 3 file fuzzing/schedule.c line 212 function paxos_schedule_consistent thread 0
+Unwinding loop paxos_schedule_consistent.1 iteration 2 file fuzzing/schedule.c line 201 function paxos_schedule_consistent thread 0
+Unwinding loop paxos_schedule_consistent.0 iteration 1 file fuzzing/schedule.c line 212 function paxos_schedule_consistent thread 0
+Unwinding loop paxos_schedule_consistent.0 iteration 2 file fuzzing/schedule.c line 212 function paxos_schedule_consistent thread 0
+Unwinding loop paxos_schedule_consistent.0 iteration 3 file fuzzing/schedule.c line 212 function paxos_schedule_consistent thread 0
+Unwinding loop paxos_schedule_consistent.1 iteration 3 file fuzzing/schedule.c line 201 function paxos_schedule_consistent thread 0
+Unwinding loop strlen.0 iteration 1 file <builtin-library-strlen> line 18 function strlen thread 0
+Unwinding loop strlen.0 iteration 2 file <builtin-library-strlen> line 18 function strlen thread 0
+Unwinding loop broadcast.0 iteration 1 file c1/paxos.c line 229 function broadcast thread 0
+Unwinding loop broadcast.0 iteration 2 file c1/paxos.c line 229 function broadcast thread 0
+Unwinding loop broadcast.0 iteration 3 file c1/paxos.c line 229 function broadcast thread 0
+Not unwinding loop broadcast.0 iteration 4 file c1/paxos.c line 229 function broadcast thread 0
+Unwinding loop append_pending.0 iteration 1 file fuzzing/schedule.c line 105 function append_pending thread 0
+Unwinding loop append_pending.0 iteration 2 file fuzzing/schedule.c line 105 function append_pending thread 0
+Unwinding loop append_pending.0 iteration 3 file fuzzing/schedule.c line 105 function append_pending thread 0
+Not unwinding loop append_pending.0 iteration 4 file fuzzing/schedule.c line 105 function append_pending thread 0
+Unwinding loop broadcast.0 iteration 1 file c1/paxos.c line 229 function broadcast thread 0
+Unwinding loop broadcast.0 iteration 2 file c1/paxos.c line 229 function broadcast thread 0
+Unwinding loop broadcast.0 iteration 3 file c1/paxos.c line 229 function broadcast thread 0
+Not unwinding loop broadcast.0 iteration 4 file c1/paxos.c line 229 function broadcast thread 0
+Unwinding loop append_pending.0 iteration 1 file fuzzing/schedule.c line 105 function append_pending thread 0
+Unwinding loop append_pending.0 iteration 2 file fuzzing/schedule.c line 105 function append_pending thread 0
+Unwinding loop append_pending.0 iteration 3 file fuzzing/schedule.c line 105 function append_pending thread 0
+Not unwinding loop append_pending.0 iteration 4 file fuzzing/schedule.c line 105 function append_pending thread 0
+Unwinding loop paxos_successors_free.0 iteration 1 file c1/paxos.c line 156 function paxos_successors_free thread 0
+Unwinding loop paxos_successors_free.0 iteration 2 file c1/paxos.c line 156 function paxos_successors_free thread 0
+Unwinding loop paxos_successors_free.0 iteration 3 file c1/paxos.c line 156 function paxos_successors_free thread 0
+Unwinding loop paxos_schedule_consistent.0 iteration 1 file fuzzing/schedule.c line 212 function paxos_schedule_consistent thread 0
+Unwinding loop paxos_schedule_consistent.0 iteration 2 file fuzzing/schedule.c line 212 function paxos_schedule_consistent thread 0
+Unwinding loop paxos_schedule_consistent.0 iteration 3 file fuzzing/schedule.c line 212 function paxos_schedule_consistent thread 0
+Unwinding loop paxos_schedule_consistent.1 iteration 1 file fuzzing/schedule.c line 201 function paxos_schedule_consistent thread 0
+Unwinding loop paxos_schedule_consistent.0 iteration 1 file fuzzing/schedule.c line 212 function paxos_schedule_consistent thread 0
+Unwinding loop paxos_schedule_consistent.0 iteration 2 file fuzzing/schedule.c line 212 function paxos_schedule_consistent thread 0
+Unwinding loop paxos_schedule_consistent.0 iteration 3 file fuzzing/schedule.c line 212 function paxos_schedule_consistent thread 0
+Unwinding loop paxos_schedule_consistent.1 iteration 2 file fuzzing/schedule.c line 201 function paxos_schedule_consistent thread 0
+Unwinding loop paxos_schedule_consistent.0 iteration 1 file fuzzing/schedule.c line 212 function paxos_schedule_consistent thread 0
+Unwinding loop paxos_schedule_consistent.0 iteration 2 file fuzzing/schedule.c line 212 function paxos_schedule_consistent thread 0
+Unwinding loop paxos_schedule_consistent.0 iteration 3 file fuzzing/schedule.c line 212 function paxos_schedule_consistent thread 0
+Unwinding loop paxos_schedule_consistent.1 iteration 3 file fuzzing/schedule.c line 201 function paxos_schedule_consistent thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 1 file fuzzing/schedule.c line 47 function peer_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 2 file fuzzing/schedule.c line 47 function peer_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 3 file fuzzing/schedule.c line 47 function peer_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 1 file fuzzing/schedule.c line 47 function peer_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 2 file fuzzing/schedule.c line 47 function peer_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 3 file fuzzing/schedule.c line 47 function peer_index thread 0
+Unwinding loop paxos_schedule_consistent.2 iteration 1 file fuzzing/schedule.c line 219 function paxos_schedule_consistent thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 1 file fuzzing/schedule.c line 47 function peer_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 2 file fuzzing/schedule.c line 47 function peer_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 3 file fuzzing/schedule.c line 47 function peer_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 1 file fuzzing/schedule.c line 47 function peer_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 2 file fuzzing/schedule.c line 47 function peer_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 3 file fuzzing/schedule.c line 47 function peer_index thread 0
+Unwinding loop paxos_schedule_consistent.2 iteration 2 file fuzzing/schedule.c line 219 function paxos_schedule_consistent thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 1 file fuzzing/schedule.c line 47 function peer_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 2 file fuzzing/schedule.c line 47 function peer_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 3 file fuzzing/schedule.c line 47 function peer_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 1 file fuzzing/schedule.c line 47 function peer_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 2 file fuzzing/schedule.c line 47 function peer_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 3 file fuzzing/schedule.c line 47 function peer_index thread 0
+Unwinding loop paxos_schedule_consistent.2 iteration 3 file fuzzing/schedule.c line 219 function paxos_schedule_consistent thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 1 file fuzzing/schedule.c line 47 function peer_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 2 file fuzzing/schedule.c line 47 function peer_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 3 file fuzzing/schedule.c line 47 function peer_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 1 file fuzzing/schedule.c line 47 function peer_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 2 file fuzzing/schedule.c line 47 function peer_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 3 file fuzzing/schedule.c line 47 function peer_index thread 0
+Unwinding loop paxos_schedule_consistent.2 iteration 4 file fuzzing/schedule.c line 219 function paxos_schedule_consistent thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 1 file fuzzing/schedule.c line 47 function peer_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 2 file fuzzing/schedule.c line 47 function peer_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 3 file fuzzing/schedule.c line 47 function peer_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 1 file fuzzing/schedule.c line 47 function peer_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 2 file fuzzing/schedule.c line 47 function peer_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 3 file fuzzing/schedule.c line 47 function peer_index thread 0
+Unwinding loop paxos_schedule_consistent.2 iteration 5 file fuzzing/schedule.c line 219 function paxos_schedule_consistent thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 1 file fuzzing/schedule.c line 47 function peer_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 2 file fuzzing/schedule.c line 47 function peer_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 3 file fuzzing/schedule.c line 47 function peer_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 1 file fuzzing/schedule.c line 47 function peer_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 2 file fuzzing/schedule.c line 47 function peer_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 3 file fuzzing/schedule.c line 47 function peer_index thread 0
+Unwinding loop paxos_schedule_consistent.2 iteration 6 file fuzzing/schedule.c line 219 function paxos_schedule_consistent thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 1 file fuzzing/schedule.c line 47 function peer_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 2 file fuzzing/schedule.c line 47 function peer_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 3 file fuzzing/schedule.c line 47 function peer_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 1 file fuzzing/schedule.c line 47 function peer_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 2 file fuzzing/schedule.c line 47 function peer_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 3 file fuzzing/schedule.c line 47 function peer_index thread 0
+Not unwinding loop paxos_schedule_consistent.2 iteration 7 file fuzzing/schedule.c line 219 function paxos_schedule_consistent thread 0
+Unwinding loop main.0 iteration 1 file verify/cbmc/r22_schedule.c line 183 function main thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 3 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Not unwinding loop memcmp.0 iteration 4 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop paxos_schedule_decode.0 iteration 1 file fuzzing/schedule.c line 73 function paxos_schedule_decode thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 3 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Not unwinding loop memcmp.0 iteration 4 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop paxos_schedule_decode.0 iteration 2 file fuzzing/schedule.c line 73 function paxos_schedule_decode thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 3 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Not unwinding loop memcmp.0 iteration 4 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop paxos_schedule_decode.0 iteration 3 file fuzzing/schedule.c line 73 function paxos_schedule_decode thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 3 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Not unwinding loop memcmp.0 iteration 4 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop paxos_schedule_decode.0 iteration 4 file fuzzing/schedule.c line 73 function paxos_schedule_decode thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 3 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Not unwinding loop memcmp.0 iteration 4 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop paxos_schedule_decode.0 iteration 5 file fuzzing/schedule.c line 73 function paxos_schedule_decode thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 3 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Not unwinding loop memcmp.0 iteration 4 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop paxos_schedule_decode.0 iteration 6 file fuzzing/schedule.c line 73 function paxos_schedule_decode thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 3 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Not unwinding loop memcmp.0 iteration 4 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Not unwinding loop paxos_schedule_decode.0 iteration 7 file fuzzing/schedule.c line 73 function paxos_schedule_decode thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 3 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Not unwinding loop memcmp.0 iteration 4 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop paxos_schedule_decode.1 iteration 1 file fuzzing/schedule.c line 80 function paxos_schedule_decode thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 3 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Not unwinding loop memcmp.0 iteration 4 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop paxos_schedule_decode.1 iteration 2 file fuzzing/schedule.c line 80 function paxos_schedule_decode thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 3 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Not unwinding loop memcmp.0 iteration 4 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop paxos_schedule_decode.1 iteration 3 file fuzzing/schedule.c line 80 function paxos_schedule_decode thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 3 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Not unwinding loop memcmp.0 iteration 4 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop paxos_schedule_decode.1 iteration 4 file fuzzing/schedule.c line 80 function paxos_schedule_decode thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 3 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Not unwinding loop memcmp.0 iteration 4 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop paxos_schedule_decode.1 iteration 5 file fuzzing/schedule.c line 80 function paxos_schedule_decode thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 3 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Not unwinding loop memcmp.0 iteration 4 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop paxos_schedule_decode.1 iteration 6 file fuzzing/schedule.c line 80 function paxos_schedule_decode thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 3 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Not unwinding loop memcmp.0 iteration 4 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Not unwinding loop paxos_schedule_decode.1 iteration 7 file fuzzing/schedule.c line 80 function paxos_schedule_decode thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 3 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Not unwinding loop memcmp.0 iteration 4 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 1 file fuzzing/schedule.c line 47 function peer_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 2 file fuzzing/schedule.c line 47 function peer_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 3 file fuzzing/schedule.c line 47 function peer_index thread 0
+Unwinding loop strlen.0 iteration 1 file <builtin-library-strlen> line 18 function strlen thread 0
+Unwinding loop strlen.0 iteration 2 file <builtin-library-strlen> line 18 function strlen thread 0
+Unwinding loop broadcast.0 iteration 1 file c1/paxos.c line 229 function broadcast thread 0
+Unwinding loop broadcast.0 iteration 2 file c1/paxos.c line 229 function broadcast thread 0
+Unwinding loop broadcast.0 iteration 3 file c1/paxos.c line 229 function broadcast thread 0
+Not unwinding loop broadcast.0 iteration 4 file c1/paxos.c line 229 function broadcast thread 0
+Unwinding loop append_pending.0 iteration 1 file fuzzing/schedule.c line 105 function append_pending thread 0
+Unwinding loop append_pending.0 iteration 2 file fuzzing/schedule.c line 105 function append_pending thread 0
+Unwinding loop append_pending.0 iteration 3 file fuzzing/schedule.c line 105 function append_pending thread 0
+Not unwinding loop append_pending.0 iteration 4 file fuzzing/schedule.c line 105 function append_pending thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 3 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Not unwinding loop memcmp.0 iteration 4 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop server_index.0 iteration 1 file c1/paxos.c line 384 function server_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 3 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Not unwinding loop memcmp.0 iteration 4 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop server_index.0 iteration 2 file c1/paxos.c line 384 function server_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 3 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Not unwinding loop memcmp.0 iteration 4 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop server_index.0 iteration 3 file c1/paxos.c line 384 function server_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 3 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Not unwinding loop memcmp.0 iteration 4 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Not unwinding loop server_index.0 iteration 4 file c1/paxos.c line 384 function server_index thread 0
+Unwinding loop broadcast.0 iteration 1 file c1/paxos.c line 229 function broadcast thread 0
+Unwinding loop broadcast.0 iteration 2 file c1/paxos.c line 229 function broadcast thread 0
+Unwinding loop broadcast.0 iteration 3 file c1/paxos.c line 229 function broadcast thread 0
+Not unwinding loop broadcast.0 iteration 4 file c1/paxos.c line 229 function broadcast thread 0
+Unwinding loop broadcast.0 iteration 1 file c1/paxos.c line 229 function broadcast thread 0
+Unwinding loop broadcast.0 iteration 2 file c1/paxos.c line 229 function broadcast thread 0
+Unwinding loop broadcast.0 iteration 3 file c1/paxos.c line 229 function broadcast thread 0
+Not unwinding loop broadcast.0 iteration 4 file c1/paxos.c line 229 function broadcast thread 0
+Unwinding loop append_pending.0 iteration 1 file fuzzing/schedule.c line 105 function append_pending thread 0
+Unwinding loop append_pending.0 iteration 2 file fuzzing/schedule.c line 105 function append_pending thread 0
+Unwinding loop append_pending.0 iteration 3 file fuzzing/schedule.c line 105 function append_pending thread 0
+Not unwinding loop append_pending.0 iteration 4 file fuzzing/schedule.c line 105 function append_pending thread 0
+Unwinding loop paxos_successors_free.0 iteration 1 file c1/paxos.c line 156 function paxos_successors_free thread 0
+Unwinding loop paxos_successors_free.0 iteration 2 file c1/paxos.c line 156 function paxos_successors_free thread 0
+Unwinding loop paxos_successors_free.0 iteration 3 file c1/paxos.c line 156 function paxos_successors_free thread 0
+Unwinding loop paxos_schedule_consistent.0 iteration 1 file fuzzing/schedule.c line 212 function paxos_schedule_consistent thread 0
+Unwinding loop paxos_schedule_consistent.0 iteration 2 file fuzzing/schedule.c line 212 function paxos_schedule_consistent thread 0
+Unwinding loop paxos_schedule_consistent.0 iteration 3 file fuzzing/schedule.c line 212 function paxos_schedule_consistent thread 0
+Unwinding loop paxos_schedule_consistent.1 iteration 1 file fuzzing/schedule.c line 201 function paxos_schedule_consistent thread 0
+Unwinding loop paxos_schedule_consistent.0 iteration 1 file fuzzing/schedule.c line 212 function paxos_schedule_consistent thread 0
+Unwinding loop paxos_schedule_consistent.0 iteration 2 file fuzzing/schedule.c line 212 function paxos_schedule_consistent thread 0
+Unwinding loop paxos_schedule_consistent.0 iteration 3 file fuzzing/schedule.c line 212 function paxos_schedule_consistent thread 0
+Unwinding loop paxos_schedule_consistent.1 iteration 2 file fuzzing/schedule.c line 201 function paxos_schedule_consistent thread 0
+Unwinding loop paxos_schedule_consistent.0 iteration 1 file fuzzing/schedule.c line 212 function paxos_schedule_consistent thread 0
+Unwinding loop paxos_schedule_consistent.0 iteration 2 file fuzzing/schedule.c line 212 function paxos_schedule_consistent thread 0
+Unwinding loop paxos_schedule_consistent.0 iteration 3 file fuzzing/schedule.c line 212 function paxos_schedule_consistent thread 0
+Unwinding loop paxos_schedule_consistent.1 iteration 3 file fuzzing/schedule.c line 201 function paxos_schedule_consistent thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 1 file fuzzing/schedule.c line 47 function peer_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 2 file fuzzing/schedule.c line 47 function peer_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 3 file fuzzing/schedule.c line 47 function peer_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 1 file fuzzing/schedule.c line 47 function peer_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 2 file fuzzing/schedule.c line 47 function peer_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 3 file fuzzing/schedule.c line 47 function peer_index thread 0
+Unwinding loop paxos_schedule_consistent.2 iteration 1 file fuzzing/schedule.c line 219 function paxos_schedule_consistent thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 1 file fuzzing/schedule.c line 47 function peer_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 2 file fuzzing/schedule.c line 47 function peer_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 3 file fuzzing/schedule.c line 47 function peer_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 1 file fuzzing/schedule.c line 47 function peer_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 2 file fuzzing/schedule.c line 47 function peer_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 3 file fuzzing/schedule.c line 47 function peer_index thread 0
+Unwinding loop paxos_schedule_consistent.2 iteration 2 file fuzzing/schedule.c line 219 function paxos_schedule_consistent thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 1 file fuzzing/schedule.c line 47 function peer_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 2 file fuzzing/schedule.c line 47 function peer_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 3 file fuzzing/schedule.c line 47 function peer_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 1 file fuzzing/schedule.c line 47 function peer_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 2 file fuzzing/schedule.c line 47 function peer_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 3 file fuzzing/schedule.c line 47 function peer_index thread 0
+Unwinding loop paxos_schedule_consistent.2 iteration 3 file fuzzing/schedule.c line 219 function paxos_schedule_consistent thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 1 file fuzzing/schedule.c line 47 function peer_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 2 file fuzzing/schedule.c line 47 function peer_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 3 file fuzzing/schedule.c line 47 function peer_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 1 file fuzzing/schedule.c line 47 function peer_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 2 file fuzzing/schedule.c line 47 function peer_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 3 file fuzzing/schedule.c line 47 function peer_index thread 0
+Unwinding loop paxos_schedule_consistent.2 iteration 4 file fuzzing/schedule.c line 219 function paxos_schedule_consistent thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 1 file fuzzing/schedule.c line 47 function peer_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 2 file fuzzing/schedule.c line 47 function peer_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 3 file fuzzing/schedule.c line 47 function peer_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 1 file fuzzing/schedule.c line 47 function peer_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 2 file fuzzing/schedule.c line 47 function peer_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 3 file fuzzing/schedule.c line 47 function peer_index thread 0
+Unwinding loop paxos_schedule_consistent.2 iteration 5 file fuzzing/schedule.c line 219 function paxos_schedule_consistent thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 1 file fuzzing/schedule.c line 47 function peer_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 2 file fuzzing/schedule.c line 47 function peer_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 3 file fuzzing/schedule.c line 47 function peer_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 1 file fuzzing/schedule.c line 47 function peer_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 2 file fuzzing/schedule.c line 47 function peer_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 3 file fuzzing/schedule.c line 47 function peer_index thread 0
+Unwinding loop paxos_schedule_consistent.2 iteration 6 file fuzzing/schedule.c line 219 function paxos_schedule_consistent thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 1 file fuzzing/schedule.c line 47 function peer_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 2 file fuzzing/schedule.c line 47 function peer_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 3 file fuzzing/schedule.c line 47 function peer_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 1 file fuzzing/schedule.c line 47 function peer_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 2 file fuzzing/schedule.c line 47 function peer_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 3 file fuzzing/schedule.c line 47 function peer_index thread 0
+Not unwinding loop paxos_schedule_consistent.2 iteration 7 file fuzzing/schedule.c line 219 function paxos_schedule_consistent thread 0
+Unwinding loop main.0 iteration 2 file verify/cbmc/r22_schedule.c line 183 function main thread 0
+Unwinding loop paxos_schedule_free.0 iteration 1 file fuzzing/schedule.c line 31 function paxos_schedule_free thread 0
+Unwinding loop paxos_schedule_free.0 iteration 2 file fuzzing/schedule.c line 31 function paxos_schedule_free thread 0
+Unwinding loop paxos_schedule_free.0 iteration 3 file fuzzing/schedule.c line 31 function paxos_schedule_free thread 0
+Runtime Symex: 8.52156s
+size of program expression: 64110 steps
+simple slicing removed 1 assignments
+Generated 13687 VCC(s), 7255 remaining after simplification
+Runtime Postprocess Equation: 0.00942558s
+Passing problem to propositional reduction
+converting SSA
+Runtime Convert SSA: 285.295s
+Running propositional reduction

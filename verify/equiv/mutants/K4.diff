@@ -1,0 +1,16 @@
+@@ -343,13 +343,14 @@
+     switch (message->kind) {
+     case PAXOS_PROPOSE_REQUEST:
+         reply.kind = PAXOS_PROPOSE_RESPONSE;
+-        reply.data.propose_response.n_p = attr->n_p;
+         reply.data.propose_response.n_a = attr->n_a;
+         reply.data.propose_response.v_a = attr->v_a;
+         if (message->data.propose_request.n > attr->n_p) {
+             attr->n_p = message->data.propose_request.n;
+             reply.data.propose_response.ok = true;
+         }
++        /* MUTANT K4: n_p is read after the update instead of before. */
++        reply.data.propose_response.n_p = attr->n_p;
+         break;
+     case PAXOS_ACCEPT_REQUEST:
+         reply.kind = PAXOS_ACCEPT_RESPONSE;

@@ -1,0 +1,75 @@
+**** WARNING: Use --unwinding-assertions to obtain sound verification results
+CBMC version 6.11.0 (cbmc-6.11.0) 64-bit arm64 macos
+Type-checking paxos
+Type-checking r24_reply
+Generating GOTO Program
+Adding CPROVER library (arm64)
+Removal of function pointers and virtual functions
+Removing unused functions
+Generic Property Instrumentation
+Rewriting existing assertions as assumptions
+Ignoring block 9 location 2512 paxos_server_copy (missing source location)
+Ignoring block 10 location 2525 paxos_server_copy (missing source location)
+Ignoring block 9 location 2637 paxos_set_response (missing source location)
+Ignoring block 11 location 2656 paxos_set_response (missing source location)
+Starting Bounded Model Checking
+Passing problem to propositional reduction
+converting SSA
+Running propositional reduction
+SAT checker: instance is SATISFIABLE
+Running propositional reduction
+SAT checker: instance is SATISFIABLE
+Running propositional reduction
+SAT checker: instance is SATISFIABLE
+Running propositional reduction
+SAT checker: instance is SATISFIABLE
+Running propositional reduction
+SAT checker: instance is SATISFIABLE
+Running propositional reduction
+SAT checker: instance is SATISFIABLE
+Running propositional reduction
+SAT checker: instance is SATISFIABLE
+Running propositional reduction
+SAT checker: instance is SATISFIABLE
+Running propositional reduction
+SAT checker: instance is SATISFIABLE
+Running propositional reduction
+SAT checker: instance is SATISFIABLE
+Running propositional reduction
+SAT checker: instance is SATISFIABLE
+Running propositional reduction
+SAT checker: instance is SATISFIABLE
+Running propositional reduction
+SAT checker: instance is SATISFIABLE
+Running propositional reduction
+SAT checker: instance is SATISFIABLE
+Running propositional reduction
+SAT checker: instance is SATISFIABLE
+Running propositional reduction
+SAT checker: instance is SATISFIABLE
+Running propositional reduction
+SAT checker: instance is SATISFIABLE
+
+** coverage results:
+[main.coverage.1] file verify/cbmc/r24_reply.c line 236 function main condition '(signed int)status == 0 && !(relevant != FALSE) && old->phase != expected_phase': SATISFIED
+[main.coverage.2] file verify/cbmc/r24_reply.c line 237 function main condition '(signed int)status == 0 && !(relevant != FALSE) && old->phase == expected_phase': SATISFIED
+[main.coverage.3] file verify/cbmc/r24_reply.c line 238 function main condition '(signed int)status == 2 && (signed int)sender == 3': SATISFIED
+[main.coverage.4] file verify/cbmc/r24_reply.c line 239 function main condition '(signed int)status == 2 && (signed int)sender == 4': SATISFIED
+[main.coverage.5] file verify/cbmc/r24_reply.c line 240 function main condition '(signed int)status == 0 && relevant != FALSE && is_peer != FALSE && !(counted != FALSE)': SATISFIED
+[main.coverage.6] file verify/cbmc/r24_reply.c line 241 function main condition '(signed int)status == 0 && counted != FALSE && !(advance != FALSE)': SATISFIED
+[main.coverage.7] file verify/cbmc/r24_reply.c line 242 function main condition '(signed int)status == 0 && counted != FALSE && !(advance != FALSE) && !(ok != FALSE)': SATISFIED
+[main.coverage.8] file verify/cbmc/r24_reply.c line 243 function main condition '(signed int)status == 0 && counted != FALSE && advance != FALSE && keep != FALSE && preparing != FALSE': SATISFIED
+[main.coverage.9] file verify/cbmc/r24_reply.c line 244 function main condition '(signed int)status == 0 && counted != FALSE && advance != FALSE && !(keep != FALSE) && preparing != FALSE': SATISFIED
+[main.coverage.10] file verify/cbmc/r24_reply.c line 245 function main condition '(signed int)status == 0 && counted != FALSE && advance != FALSE && keep != FALSE && !(preparing != FALSE)': SATISFIED
+[main.coverage.11] file verify/cbmc/r24_reply.c line 246 function main condition '(signed int)status == 0 && counted != FALSE && advance != FALSE && !(keep != FALSE) && !(preparing != FALSE)': SATISFIED
+[main.coverage.12] file verify/cbmc/r24_reply.c line 247 function main condition '(signed int)status == 0 && counted != FALSE && adopt != FALSE': SATISFIED
+[main.coverage.13] file verify/cbmc/r24_reply.c line 248 function main condition '(signed int)status == 0 && counted != FALSE && preparing != FALSE && ok != FALSE && !(adopt != FALSE)': SATISFIED
+[main.coverage.14] file verify/cbmc/r24_reply.c line 249 function main condition '(signed int)status == 0 && counted != FALSE && advance != FALSE && !(ok != FALSE)': SATISFIED
+[main.coverage.15] file verify/cbmc/r24_reply.c line 250 function main condition '(signed int)status == 0 && counted != FALSE && pre_consistent != FALSE && advance != FALSE && new_success == (signed long int)3': SATISFIED
+[main.coverage.16] file verify/cbmc/r24_reply.c line 251 function main condition '(signed int)status == 0 && counted != FALSE && old->response_count == 9223372036854775807ll': SATISFIED
+[main.coverage.17] file verify/cbmc/r24_reply.c line 252 function main condition '(signed int)status == 1 && relevant != FALSE && is_peer != FALSE': SATISFIED
+[main.coverage.18] file verify/cbmc/r24_reply.c line 254 function main condition '(signed int)status == 0 && !(relevant != FALSE) && !(is_peer != FALSE)': SATISFIED
+[main.coverage.19] file verify/cbmc/r24_reply.c line 255 function main condition '1 != 0': SATISFIED
+
+** 19 of 19 covered (100.0%)
+run_capped: finished wall=5.1s peak_rss=0.53GB cap=4GB limit=300s

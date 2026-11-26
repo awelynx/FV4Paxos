@@ -1,0 +1,2 @@
+r22_literal_small_k1         PASS              135.14s    6022 MB  ** 0 of 1380 failed (1 iterations)
+summary: verify/cbmc/logs/summary.tsv

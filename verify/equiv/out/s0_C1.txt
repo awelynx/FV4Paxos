@@ -1,0 +1,1897 @@
+EQUIV_FORMAT 1
+PEERS s1 s2 s3
+REC 0
+STATE me=0 np=0 na=0 va=nil agreed=nil n=0 phase= max=0 value=nil success=0 responses=0 bits=000 session=0 initial=s:v1 timer=true
+EVENT TIMER
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=0 np=0 na=0 va=nil agreed=nil n=1 phase=propose max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+OUT 3
+MSG PRQ s1 s1 1 1
+MSG PRQ s1 s2 1 1
+MSG PRQ s1 s3 1 1
+END
+REC 1
+STATE me=0 np=0 na=0 va=nil agreed=nil n=1 phase=propose max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+EVENT MSG PRQ s1 s1 1 1
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=0 np=1 na=0 va=nil agreed=nil n=1 phase=propose max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+OUT 1
+MSG PRS s1 s1 1 true 0 0 nil
+END
+REC 2
+STATE me=1 np=0 na=0 va=nil agreed=nil n=0 phase= max=0 value=nil success=0 responses=0 bits=000 session=0 initial=nil timer=true
+EVENT MSG PRQ s1 s2 1 1
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=1 np=1 na=0 va=nil agreed=nil n=0 phase= max=0 value=nil success=0 responses=0 bits=000 session=0 initial=nil timer=true
+OUT 1
+MSG PRS s2 s1 1 true 0 0 nil
+END
+REC 3
+STATE me=2 np=0 na=0 va=nil agreed=nil n=0 phase= max=0 value=nil success=0 responses=0 bits=000 session=0 initial=nil timer=true
+EVENT MSG PRQ s1 s3 1 1
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=2 np=1 na=0 va=nil agreed=nil n=0 phase= max=0 value=nil success=0 responses=0 bits=000 session=0 initial=nil timer=true
+OUT 1
+MSG PRS s3 s1 1 true 0 0 nil
+END
+REC 4
+STATE me=0 np=1 na=0 va=nil agreed=nil n=1 phase=propose max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+EVENT MSG PRS s1 s1 1 true 0 0 nil
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=0 np=1 na=0 va=nil agreed=nil n=1 phase=propose max=0 value=s:v1 success=1 responses=1 bits=100 session=1 initial=s:v1 timer=true
+OUT 0
+END
+REC 5
+STATE me=0 np=0 na=0 va=nil agreed=nil n=1 phase=propose max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+EVENT MSG PRS s2 s1 1 true 0 0 nil
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=0 np=0 na=0 va=nil agreed=nil n=1 phase=propose max=0 value=s:v1 success=1 responses=1 bits=010 session=1 initial=s:v1 timer=true
+OUT 0
+END
+REC 6
+STATE me=0 np=0 na=0 va=nil agreed=nil n=1 phase=propose max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+EVENT MSG PRS s3 s1 1 true 0 0 nil
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=0 np=0 na=0 va=nil agreed=nil n=1 phase=propose max=0 value=s:v1 success=1 responses=1 bits=001 session=1 initial=s:v1 timer=true
+OUT 0
+END
+REC 7
+STATE me=0 np=1 na=0 va=nil agreed=nil n=1 phase=propose max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+EVENT MSG PRS s2 s1 1 true 0 0 nil
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=0 np=1 na=0 va=nil agreed=nil n=1 phase=propose max=0 value=s:v1 success=1 responses=1 bits=010 session=1 initial=s:v1 timer=true
+OUT 0
+END
+REC 8
+STATE me=0 np=1 na=0 va=nil agreed=nil n=1 phase=propose max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+EVENT MSG PRS s3 s1 1 true 0 0 nil
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=0 np=1 na=0 va=nil agreed=nil n=1 phase=propose max=0 value=s:v1 success=1 responses=1 bits=001 session=1 initial=s:v1 timer=true
+OUT 0
+END
+REC 9
+STATE me=0 np=0 na=0 va=nil agreed=nil n=1 phase=propose max=0 value=s:v1 success=1 responses=1 bits=010 session=1 initial=s:v1 timer=true
+EVENT MSG PRQ s1 s1 1 1
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=0 np=1 na=0 va=nil agreed=nil n=1 phase=propose max=0 value=s:v1 success=1 responses=1 bits=010 session=1 initial=s:v1 timer=true
+OUT 1
+MSG PRS s1 s1 1 true 0 0 nil
+END
+REC 10
+STATE me=0 np=0 na=0 va=nil agreed=nil n=1 phase=propose max=0 value=s:v1 success=1 responses=1 bits=001 session=1 initial=s:v1 timer=true
+EVENT MSG PRQ s1 s1 1 1
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=0 np=1 na=0 va=nil agreed=nil n=1 phase=propose max=0 value=s:v1 success=1 responses=1 bits=001 session=1 initial=s:v1 timer=true
+OUT 1
+MSG PRS s1 s1 1 true 0 0 nil
+END
+REC 11
+STATE me=0 np=1 na=0 va=nil agreed=nil n=1 phase=propose max=0 value=s:v1 success=1 responses=1 bits=100 session=1 initial=s:v1 timer=true
+EVENT MSG PRS s3 s1 1 true 0 0 nil
+STATUS PAXOS_OK
+SUCCESSORS 2 nil=false
+SUCC me=0 np=1 na=0 va=nil agreed=nil n=1 phase=accept max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+OUT 3
+MSG ARQ s1 s1 1 1 s:v1
+MSG ARQ s1 s2 1 1 s:v1
+MSG ARQ s1 s3 1 1 s:v1
+SUCC me=0 np=1 na=0 va=nil agreed=nil n=1 phase=propose max=0 value=s:v1 success=2 responses=2 bits=101 session=1 initial=s:v1 timer=true
+OUT 0
+END
+REC 12
+STATE me=0 np=1 na=0 va=nil agreed=nil n=1 phase=propose max=0 value=s:v1 success=1 responses=1 bits=100 session=1 initial=s:v1 timer=true
+EVENT MSG PRS s2 s1 1 true 0 0 nil
+STATUS PAXOS_OK
+SUCCESSORS 2 nil=false
+SUCC me=0 np=1 na=0 va=nil agreed=nil n=1 phase=accept max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+OUT 3
+MSG ARQ s1 s1 1 1 s:v1
+MSG ARQ s1 s2 1 1 s:v1
+MSG ARQ s1 s3 1 1 s:v1
+SUCC me=0 np=1 na=0 va=nil agreed=nil n=1 phase=propose max=0 value=s:v1 success=2 responses=2 bits=110 session=1 initial=s:v1 timer=true
+OUT 0
+END
+REC 13
+STATE me=0 np=1 na=0 va=nil agreed=nil n=1 phase=propose max=0 value=s:v1 success=1 responses=1 bits=010 session=1 initial=s:v1 timer=true
+EVENT MSG PRS s1 s1 1 true 0 0 nil
+STATUS PAXOS_OK
+SUCCESSORS 2 nil=false
+SUCC me=0 np=1 na=0 va=nil agreed=nil n=1 phase=accept max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+OUT 3
+MSG ARQ s1 s1 1 1 s:v1
+MSG ARQ s1 s2 1 1 s:v1
+MSG ARQ s1 s3 1 1 s:v1
+SUCC me=0 np=1 na=0 va=nil agreed=nil n=1 phase=propose max=0 value=s:v1 success=2 responses=2 bits=110 session=1 initial=s:v1 timer=true
+OUT 0
+END
+REC 14
+STATE me=0 np=1 na=0 va=nil agreed=nil n=1 phase=propose max=0 value=s:v1 success=1 responses=1 bits=001 session=1 initial=s:v1 timer=true
+EVENT MSG PRS s1 s1 1 true 0 0 nil
+STATUS PAXOS_OK
+SUCCESSORS 2 nil=false
+SUCC me=0 np=1 na=0 va=nil agreed=nil n=1 phase=accept max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+OUT 3
+MSG ARQ s1 s1 1 1 s:v1
+MSG ARQ s1 s2 1 1 s:v1
+MSG ARQ s1 s3 1 1 s:v1
+SUCC me=0 np=1 na=0 va=nil agreed=nil n=1 phase=propose max=0 value=s:v1 success=2 responses=2 bits=101 session=1 initial=s:v1 timer=true
+OUT 0
+END
+REC 15
+STATE me=0 np=0 na=0 va=nil agreed=nil n=1 phase=propose max=0 value=s:v1 success=1 responses=1 bits=010 session=1 initial=s:v1 timer=true
+EVENT MSG PRS s3 s1 1 true 0 0 nil
+STATUS PAXOS_OK
+SUCCESSORS 2 nil=false
+SUCC me=0 np=0 na=0 va=nil agreed=nil n=1 phase=accept max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+OUT 3
+MSG ARQ s1 s1 1 1 s:v1
+MSG ARQ s1 s2 1 1 s:v1
+MSG ARQ s1 s3 1 1 s:v1
+SUCC me=0 np=0 na=0 va=nil agreed=nil n=1 phase=propose max=0 value=s:v1 success=2 responses=2 bits=011 session=1 initial=s:v1 timer=true
+OUT 0
+END
+REC 16
+STATE me=0 np=0 na=0 va=nil agreed=nil n=1 phase=propose max=0 value=s:v1 success=1 responses=1 bits=001 session=1 initial=s:v1 timer=true
+EVENT MSG PRS s2 s1 1 true 0 0 nil
+STATUS PAXOS_OK
+SUCCESSORS 2 nil=false
+SUCC me=0 np=0 na=0 va=nil agreed=nil n=1 phase=accept max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+OUT 3
+MSG ARQ s1 s1 1 1 s:v1
+MSG ARQ s1 s2 1 1 s:v1
+MSG ARQ s1 s3 1 1 s:v1
+SUCC me=0 np=0 na=0 va=nil agreed=nil n=1 phase=propose max=0 value=s:v1 success=2 responses=2 bits=011 session=1 initial=s:v1 timer=true
+OUT 0
+END
+REC 17
+STATE me=2 np=1 na=0 va=nil agreed=nil n=0 phase= max=0 value=nil success=0 responses=0 bits=000 session=0 initial=nil timer=true
+EVENT MSG ARQ s1 s3 1 1 s:v1
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=2 np=1 na=1 va=s:v1 agreed=nil n=0 phase= max=0 value=nil success=0 responses=0 bits=000 session=0 initial=nil timer=true
+OUT 1
+MSG ARS s3 s1 1 true 1
+END
+REC 18
+STATE me=0 np=1 na=0 va=nil agreed=nil n=1 phase=accept max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+EVENT MSG ARQ s1 s1 1 1 s:v1
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=accept max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+OUT 1
+MSG ARS s1 s1 1 true 1
+END
+REC 19
+STATE me=1 np=0 na=0 va=nil agreed=nil n=0 phase= max=0 value=nil success=0 responses=0 bits=000 session=0 initial=nil timer=true
+EVENT MSG ARQ s1 s2 1 1 s:v1
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=1 np=1 na=1 va=s:v1 agreed=nil n=0 phase= max=0 value=nil success=0 responses=0 bits=000 session=0 initial=nil timer=true
+OUT 1
+MSG ARS s2 s1 1 true 0
+END
+REC 20
+STATE me=2 np=0 na=0 va=nil agreed=nil n=0 phase= max=0 value=nil success=0 responses=0 bits=000 session=0 initial=nil timer=true
+EVENT MSG ARQ s1 s3 1 1 s:v1
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=2 np=1 na=1 va=s:v1 agreed=nil n=0 phase= max=0 value=nil success=0 responses=0 bits=000 session=0 initial=nil timer=true
+OUT 1
+MSG ARS s3 s1 1 true 0
+END
+REC 21
+STATE me=1 np=1 na=0 va=nil agreed=nil n=0 phase= max=0 value=nil success=0 responses=0 bits=000 session=0 initial=nil timer=true
+EVENT MSG ARQ s1 s2 1 1 s:v1
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=1 np=1 na=1 va=s:v1 agreed=nil n=0 phase= max=0 value=nil success=0 responses=0 bits=000 session=0 initial=nil timer=true
+OUT 1
+MSG ARS s2 s1 1 true 1
+END
+REC 22
+STATE me=0 np=1 na=0 va=nil agreed=nil n=1 phase=propose max=0 value=s:v1 success=1 responses=1 bits=010 session=1 initial=s:v1 timer=true
+EVENT MSG PRS s3 s1 1 true 0 0 nil
+STATUS PAXOS_OK
+SUCCESSORS 2 nil=false
+SUCC me=0 np=1 na=0 va=nil agreed=nil n=1 phase=accept max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+OUT 3
+MSG ARQ s1 s1 1 1 s:v1
+MSG ARQ s1 s2 1 1 s:v1
+MSG ARQ s1 s3 1 1 s:v1
+SUCC me=0 np=1 na=0 va=nil agreed=nil n=1 phase=propose max=0 value=s:v1 success=2 responses=2 bits=011 session=1 initial=s:v1 timer=true
+OUT 0
+END
+REC 23
+STATE me=0 np=1 na=0 va=nil agreed=nil n=1 phase=propose max=0 value=s:v1 success=1 responses=1 bits=001 session=1 initial=s:v1 timer=true
+EVENT MSG PRS s2 s1 1 true 0 0 nil
+STATUS PAXOS_OK
+SUCCESSORS 2 nil=false
+SUCC me=0 np=1 na=0 va=nil agreed=nil n=1 phase=accept max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+OUT 3
+MSG ARQ s1 s1 1 1 s:v1
+MSG ARQ s1 s2 1 1 s:v1
+MSG ARQ s1 s3 1 1 s:v1
+SUCC me=0 np=1 na=0 va=nil agreed=nil n=1 phase=propose max=0 value=s:v1 success=2 responses=2 bits=011 session=1 initial=s:v1 timer=true
+OUT 0
+END
+REC 24
+STATE me=0 np=0 na=0 va=nil agreed=nil n=1 phase=accept max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+EVENT MSG PRQ s1 s1 1 1
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=0 np=1 na=0 va=nil agreed=nil n=1 phase=accept max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+OUT 1
+MSG PRS s1 s1 1 true 0 0 nil
+END
+REC 25
+STATE me=0 np=0 na=0 va=nil agreed=nil n=1 phase=accept max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+EVENT MSG ARQ s1 s1 1 1 s:v1
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=accept max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+OUT 1
+MSG ARS s1 s1 1 true 0
+END
+REC 26
+STATE me=0 np=0 na=0 va=nil agreed=nil n=1 phase=propose max=0 value=s:v1 success=2 responses=2 bits=011 session=1 initial=s:v1 timer=true
+EVENT MSG PRQ s1 s1 1 1
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=0 np=1 na=0 va=nil agreed=nil n=1 phase=propose max=0 value=s:v1 success=2 responses=2 bits=011 session=1 initial=s:v1 timer=true
+OUT 1
+MSG PRS s1 s1 1 true 0 0 nil
+END
+REC 27
+STATE me=0 np=1 na=0 va=nil agreed=nil n=1 phase=accept max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+EVENT MSG ARS s3 s1 1 true 1
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=0 np=1 na=0 va=nil agreed=nil n=1 phase=accept max=0 value=s:v1 success=1 responses=1 bits=001 session=1 initial=s:v1 timer=true
+OUT 0
+END
+REC 28
+STATE me=0 np=1 na=0 va=nil agreed=nil n=1 phase=accept max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+EVENT MSG PRS s2 s1 1 true 0 0 nil
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=0 np=1 na=0 va=nil agreed=nil n=1 phase=accept max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+OUT 0
+END
+REC 29
+STATE me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=accept max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+EVENT MSG ARS s1 s1 1 true 1
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=accept max=0 value=s:v1 success=1 responses=1 bits=100 session=1 initial=s:v1 timer=true
+OUT 0
+END
+REC 30
+STATE me=1 np=1 na=1 va=s:v1 agreed=nil n=0 phase= max=0 value=nil success=0 responses=0 bits=000 session=0 initial=nil timer=true
+EVENT MSG PRQ s1 s2 1 1
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=1 np=1 na=1 va=s:v1 agreed=nil n=0 phase= max=0 value=nil success=0 responses=0 bits=000 session=0 initial=nil timer=true
+OUT 1
+MSG PRS s2 s1 1 false 1 1 s:v1
+END
+REC 31
+STATE me=0 np=1 na=0 va=nil agreed=nil n=1 phase=accept max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+EVENT MSG ARS s2 s1 1 true 0
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=0 np=1 na=0 va=nil agreed=nil n=1 phase=accept max=0 value=s:v1 success=1 responses=1 bits=010 session=1 initial=s:v1 timer=true
+OUT 0
+END
+REC 32
+STATE me=0 np=1 na=0 va=nil agreed=nil n=1 phase=propose max=0 value=s:v1 success=2 responses=2 bits=101 session=1 initial=s:v1 timer=true
+EVENT MSG PRS s2 s1 1 true 0 0 nil
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=0 np=1 na=0 va=nil agreed=nil n=1 phase=accept max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+OUT 3
+MSG ARQ s1 s1 1 1 s:v1
+MSG ARQ s1 s2 1 1 s:v1
+MSG ARQ s1 s3 1 1 s:v1
+END
+REC 33
+STATE me=0 np=1 na=0 va=nil agreed=nil n=1 phase=accept max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+EVENT MSG PRS s3 s1 1 true 0 0 nil
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=0 np=1 na=0 va=nil agreed=nil n=1 phase=accept max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+OUT 0
+END
+REC 34
+STATE me=0 np=1 na=0 va=nil agreed=nil n=1 phase=propose max=0 value=s:v1 success=2 responses=2 bits=110 session=1 initial=s:v1 timer=true
+EVENT MSG PRS s3 s1 1 true 0 0 nil
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=0 np=1 na=0 va=nil agreed=nil n=1 phase=accept max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+OUT 3
+MSG ARQ s1 s1 1 1 s:v1
+MSG ARQ s1 s2 1 1 s:v1
+MSG ARQ s1 s3 1 1 s:v1
+END
+REC 35
+STATE me=2 np=1 na=1 va=s:v1 agreed=nil n=0 phase= max=0 value=nil success=0 responses=0 bits=000 session=0 initial=nil timer=true
+EVENT MSG PRQ s1 s3 1 1
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=2 np=1 na=1 va=s:v1 agreed=nil n=0 phase= max=0 value=nil success=0 responses=0 bits=000 session=0 initial=nil timer=true
+OUT 1
+MSG PRS s3 s1 1 false 1 1 s:v1
+END
+REC 36
+STATE me=0 np=1 na=0 va=nil agreed=nil n=1 phase=accept max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+EVENT MSG ARS s3 s1 1 true 0
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=0 np=1 na=0 va=nil agreed=nil n=1 phase=accept max=0 value=s:v1 success=1 responses=1 bits=001 session=1 initial=s:v1 timer=true
+OUT 0
+END
+REC 37
+STATE me=0 np=1 na=0 va=nil agreed=nil n=1 phase=accept max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+EVENT MSG ARS s2 s1 1 true 1
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=0 np=1 na=0 va=nil agreed=nil n=1 phase=accept max=0 value=s:v1 success=1 responses=1 bits=010 session=1 initial=s:v1 timer=true
+OUT 0
+END
+REC 38
+STATE me=0 np=1 na=0 va=nil agreed=nil n=1 phase=accept max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+EVENT MSG PRS s1 s1 1 true 0 0 nil
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=0 np=1 na=0 va=nil agreed=nil n=1 phase=accept max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+OUT 0
+END
+REC 39
+STATE me=0 np=1 na=0 va=nil agreed=nil n=1 phase=propose max=0 value=s:v1 success=2 responses=2 bits=011 session=1 initial=s:v1 timer=true
+EVENT MSG PRS s1 s1 1 true 0 0 nil
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=0 np=1 na=0 va=nil agreed=nil n=1 phase=accept max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+OUT 3
+MSG ARQ s1 s1 1 1 s:v1
+MSG ARQ s1 s2 1 1 s:v1
+MSG ARQ s1 s3 1 1 s:v1
+END
+REC 40
+STATE me=0 np=0 na=0 va=nil agreed=nil n=1 phase=accept max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+EVENT MSG ARS s3 s1 1 true 1
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=0 np=0 na=0 va=nil agreed=nil n=1 phase=accept max=0 value=s:v1 success=1 responses=1 bits=001 session=1 initial=s:v1 timer=true
+OUT 0
+END
+REC 41
+STATE me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=accept max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+EVENT MSG PRQ s1 s1 1 1
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=accept max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+OUT 1
+MSG PRS s1 s1 1 false 1 1 s:v1
+END
+REC 42
+STATE me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=accept max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+EVENT MSG ARS s1 s1 1 true 0
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=accept max=0 value=s:v1 success=1 responses=1 bits=100 session=1 initial=s:v1 timer=true
+OUT 0
+END
+REC 43
+STATE me=0 np=0 na=0 va=nil agreed=nil n=1 phase=accept max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+EVENT MSG ARS s2 s1 1 true 1
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=0 np=0 na=0 va=nil agreed=nil n=1 phase=accept max=0 value=s:v1 success=1 responses=1 bits=010 session=1 initial=s:v1 timer=true
+OUT 0
+END
+REC 44
+STATE me=0 np=1 na=0 va=nil agreed=nil n=1 phase=accept max=0 value=s:v1 success=1 responses=1 bits=001 session=1 initial=s:v1 timer=true
+EVENT MSG ARQ s1 s1 1 1 s:v1
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=accept max=0 value=s:v1 success=1 responses=1 bits=001 session=1 initial=s:v1 timer=true
+OUT 1
+MSG ARS s1 s1 1 true 1
+END
+REC 45
+STATE me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=accept max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+EVENT MSG ARS s3 s1 1 true 1
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=accept max=0 value=s:v1 success=1 responses=1 bits=001 session=1 initial=s:v1 timer=true
+OUT 0
+END
+REC 46
+STATE me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=accept max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+EVENT MSG PRS s2 s1 1 true 0 0 nil
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=accept max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+OUT 0
+END
+REC 47
+STATE me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=accept max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+EVENT MSG ARS s2 s1 1 true 0
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=accept max=0 value=s:v1 success=1 responses=1 bits=010 session=1 initial=s:v1 timer=true
+OUT 0
+END
+REC 48
+STATE me=0 np=1 na=0 va=nil agreed=nil n=1 phase=accept max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+EVENT MSG PRS s2 s1 1 false 1 1 s:v1
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=0 np=1 na=0 va=nil agreed=nil n=1 phase=accept max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+OUT 0
+END
+REC 49
+STATE me=0 np=1 na=0 va=nil agreed=nil n=1 phase=accept max=0 value=s:v1 success=1 responses=1 bits=010 session=1 initial=s:v1 timer=true
+EVENT MSG ARQ s1 s1 1 1 s:v1
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=accept max=0 value=s:v1 success=1 responses=1 bits=010 session=1 initial=s:v1 timer=true
+OUT 1
+MSG ARS s1 s1 1 true 1
+END
+REC 50
+STATE me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=accept max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+EVENT MSG PRS s3 s1 1 true 0 0 nil
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=accept max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+OUT 0
+END
+REC 51
+STATE me=0 np=1 na=0 va=nil agreed=nil n=1 phase=accept max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+EVENT MSG PRS s3 s1 1 false 1 1 s:v1
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=0 np=1 na=0 va=nil agreed=nil n=1 phase=accept max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+OUT 0
+END
+REC 52
+STATE me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=accept max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+EVENT MSG ARS s3 s1 1 true 0
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=accept max=0 value=s:v1 success=1 responses=1 bits=001 session=1 initial=s:v1 timer=true
+OUT 0
+END
+REC 53
+STATE me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=accept max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+EVENT MSG ARS s2 s1 1 true 1
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=accept max=0 value=s:v1 success=1 responses=1 bits=010 session=1 initial=s:v1 timer=true
+OUT 0
+END
+REC 54
+STATE me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=accept max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+EVENT MSG PRS s1 s1 1 true 0 0 nil
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=accept max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+OUT 0
+END
+REC 55
+STATE me=0 np=0 na=0 va=nil agreed=nil n=1 phase=accept max=0 value=s:v1 success=1 responses=1 bits=001 session=1 initial=s:v1 timer=true
+EVENT MSG PRQ s1 s1 1 1
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=0 np=1 na=0 va=nil agreed=nil n=1 phase=accept max=0 value=s:v1 success=1 responses=1 bits=001 session=1 initial=s:v1 timer=true
+OUT 1
+MSG PRS s1 s1 1 true 0 0 nil
+END
+REC 56
+STATE me=0 np=0 na=0 va=nil agreed=nil n=1 phase=accept max=0 value=s:v1 success=1 responses=1 bits=001 session=1 initial=s:v1 timer=true
+EVENT MSG ARQ s1 s1 1 1 s:v1
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=accept max=0 value=s:v1 success=1 responses=1 bits=001 session=1 initial=s:v1 timer=true
+OUT 1
+MSG ARS s1 s1 1 true 0
+END
+REC 57
+STATE me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=accept max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+EVENT MSG PRS s1 s1 1 false 1 1 s:v1
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=accept max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+OUT 0
+END
+REC 58
+STATE me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=accept max=0 value=s:v1 success=1 responses=1 bits=100 session=1 initial=s:v1 timer=true
+EVENT MSG PRQ s1 s1 1 1
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=accept max=0 value=s:v1 success=1 responses=1 bits=100 session=1 initial=s:v1 timer=true
+OUT 1
+MSG PRS s1 s1 1 false 1 1 s:v1
+END
+REC 59
+STATE me=0 np=0 na=0 va=nil agreed=nil n=1 phase=accept max=0 value=s:v1 success=1 responses=1 bits=010 session=1 initial=s:v1 timer=true
+EVENT MSG PRQ s1 s1 1 1
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=0 np=1 na=0 va=nil agreed=nil n=1 phase=accept max=0 value=s:v1 success=1 responses=1 bits=010 session=1 initial=s:v1 timer=true
+OUT 1
+MSG PRS s1 s1 1 true 0 0 nil
+END
+REC 60
+STATE me=0 np=0 na=0 va=nil agreed=nil n=1 phase=accept max=0 value=s:v1 success=1 responses=1 bits=010 session=1 initial=s:v1 timer=true
+EVENT MSG ARQ s1 s1 1 1 s:v1
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=accept max=0 value=s:v1 success=1 responses=1 bits=010 session=1 initial=s:v1 timer=true
+OUT 1
+MSG ARS s1 s1 1 true 0
+END
+REC 61
+STATE me=0 np=1 na=0 va=nil agreed=nil n=1 phase=accept max=0 value=s:v1 success=1 responses=1 bits=001 session=1 initial=s:v1 timer=true
+EVENT MSG ARS s2 s1 1 true 0
+STATUS PAXOS_OK
+SUCCESSORS 2 nil=false
+SUCC me=0 np=1 na=0 va=nil agreed=nil n=1 phase=decide max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+OUT 3
+MSG DRQ s1 s1 1 s:v1
+MSG DRQ s1 s2 1 s:v1
+MSG DRQ s1 s3 1 s:v1
+SUCC me=0 np=1 na=0 va=nil agreed=nil n=1 phase=accept max=0 value=s:v1 success=2 responses=2 bits=011 session=1 initial=s:v1 timer=true
+OUT 0
+END
+REC 62
+STATE me=0 np=1 na=0 va=nil agreed=nil n=1 phase=accept max=0 value=s:v1 success=1 responses=1 bits=001 session=1 initial=s:v1 timer=true
+EVENT MSG PRS s2 s1 1 true 0 0 nil
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=0 np=1 na=0 va=nil agreed=nil n=1 phase=accept max=0 value=s:v1 success=1 responses=1 bits=001 session=1 initial=s:v1 timer=true
+OUT 0
+END
+REC 63
+STATE me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=accept max=0 value=s:v1 success=1 responses=1 bits=001 session=1 initial=s:v1 timer=true
+EVENT MSG ARS s1 s1 1 true 1
+STATUS PAXOS_OK
+SUCCESSORS 2 nil=false
+SUCC me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=decide max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+OUT 3
+MSG DRQ s1 s1 1 s:v1
+MSG DRQ s1 s2 1 s:v1
+MSG DRQ s1 s3 1 s:v1
+SUCC me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=accept max=0 value=s:v1 success=2 responses=2 bits=101 session=1 initial=s:v1 timer=true
+OUT 0
+END
+REC 64
+STATE me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=accept max=0 value=s:v1 success=1 responses=1 bits=100 session=1 initial=s:v1 timer=true
+EVENT MSG ARS s3 s1 1 true 1
+STATUS PAXOS_OK
+SUCCESSORS 2 nil=false
+SUCC me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=decide max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+OUT 3
+MSG DRQ s1 s1 1 s:v1
+MSG DRQ s1 s2 1 s:v1
+MSG DRQ s1 s3 1 s:v1
+SUCC me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=accept max=0 value=s:v1 success=2 responses=2 bits=101 session=1 initial=s:v1 timer=true
+OUT 0
+END
+REC 65
+STATE me=0 np=1 na=0 va=nil agreed=nil n=1 phase=accept max=0 value=s:v1 success=1 responses=1 bits=010 session=1 initial=s:v1 timer=true
+EVENT MSG ARS s3 s1 1 true 1
+STATUS PAXOS_OK
+SUCCESSORS 2 nil=false
+SUCC me=0 np=1 na=0 va=nil agreed=nil n=1 phase=decide max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+OUT 3
+MSG DRQ s1 s1 1 s:v1
+MSG DRQ s1 s2 1 s:v1
+MSG DRQ s1 s3 1 s:v1
+SUCC me=0 np=1 na=0 va=nil agreed=nil n=1 phase=accept max=0 value=s:v1 success=2 responses=2 bits=011 session=1 initial=s:v1 timer=true
+OUT 0
+END
+REC 66
+STATE me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=accept max=0 value=s:v1 success=1 responses=1 bits=100 session=1 initial=s:v1 timer=true
+EVENT MSG PRS s2 s1 1 true 0 0 nil
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=accept max=0 value=s:v1 success=1 responses=1 bits=100 session=1 initial=s:v1 timer=true
+OUT 0
+END
+REC 67
+STATE me=0 np=1 na=0 va=nil agreed=nil n=1 phase=accept max=0 value=s:v1 success=1 responses=1 bits=010 session=1 initial=s:v1 timer=true
+EVENT MSG PRS s2 s1 1 true 0 0 nil
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=0 np=1 na=0 va=nil agreed=nil n=1 phase=accept max=0 value=s:v1 success=1 responses=1 bits=010 session=1 initial=s:v1 timer=true
+OUT 0
+END
+REC 68
+STATE me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=accept max=0 value=s:v1 success=1 responses=1 bits=100 session=1 initial=s:v1 timer=true
+EVENT MSG ARS s2 s1 1 true 0
+STATUS PAXOS_OK
+SUCCESSORS 2 nil=false
+SUCC me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=decide max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+OUT 3
+MSG DRQ s1 s1 1 s:v1
+MSG DRQ s1 s2 1 s:v1
+MSG DRQ s1 s3 1 s:v1
+SUCC me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=accept max=0 value=s:v1 success=2 responses=2 bits=110 session=1 initial=s:v1 timer=true
+OUT 0
+END
+REC 69
+STATE me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=accept max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+EVENT MSG PRS s2 s1 1 false 1 1 s:v1
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=accept max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+OUT 0
+END
+REC 70
+STATE me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=accept max=0 value=s:v1 success=1 responses=1 bits=010 session=1 initial=s:v1 timer=true
+EVENT MSG ARS s1 s1 1 true 1
+STATUS PAXOS_OK
+SUCCESSORS 2 nil=false
+SUCC me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=decide max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+OUT 3
+MSG DRQ s1 s1 1 s:v1
+MSG DRQ s1 s2 1 s:v1
+MSG DRQ s1 s3 1 s:v1
+SUCC me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=accept max=0 value=s:v1 success=2 responses=2 bits=110 session=1 initial=s:v1 timer=true
+OUT 0
+END
+REC 71
+STATE me=0 np=1 na=0 va=nil agreed=nil n=1 phase=accept max=0 value=s:v1 success=1 responses=1 bits=010 session=1 initial=s:v1 timer=true
+EVENT MSG PRS s2 s1 1 false 1 1 s:v1
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=0 np=1 na=0 va=nil agreed=nil n=1 phase=accept max=0 value=s:v1 success=1 responses=1 bits=010 session=1 initial=s:v1 timer=true
+OUT 0
+END
+REC 72
+STATE me=0 np=1 na=0 va=nil agreed=nil n=1 phase=accept max=0 value=s:v1 success=1 responses=1 bits=001 session=1 initial=s:v1 timer=true
+EVENT MSG PRS s3 s1 1 true 0 0 nil
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=0 np=1 na=0 va=nil agreed=nil n=1 phase=accept max=0 value=s:v1 success=1 responses=1 bits=001 session=1 initial=s:v1 timer=true
+OUT 0
+END
+REC 73
+STATE me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=accept max=0 value=s:v1 success=1 responses=1 bits=100 session=1 initial=s:v1 timer=true
+EVENT MSG PRS s3 s1 1 true 0 0 nil
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=accept max=0 value=s:v1 success=1 responses=1 bits=100 session=1 initial=s:v1 timer=true
+OUT 0
+END
+REC 74
+STATE me=0 np=1 na=0 va=nil agreed=nil n=1 phase=accept max=0 value=s:v1 success=1 responses=1 bits=010 session=1 initial=s:v1 timer=true
+EVENT MSG PRS s3 s1 1 true 0 0 nil
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=0 np=1 na=0 va=nil agreed=nil n=1 phase=accept max=0 value=s:v1 success=1 responses=1 bits=010 session=1 initial=s:v1 timer=true
+OUT 0
+END
+REC 75
+STATE me=0 np=1 na=0 va=nil agreed=nil n=1 phase=accept max=0 value=s:v1 success=1 responses=1 bits=001 session=1 initial=s:v1 timer=true
+EVENT MSG PRS s3 s1 1 false 1 1 s:v1
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=0 np=1 na=0 va=nil agreed=nil n=1 phase=accept max=0 value=s:v1 success=1 responses=1 bits=001 session=1 initial=s:v1 timer=true
+OUT 0
+END
+REC 76
+STATE me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=accept max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+EVENT MSG PRS s3 s1 1 false 1 1 s:v1
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=accept max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+OUT 0
+END
+REC 77
+STATE me=0 np=1 na=0 va=nil agreed=nil n=1 phase=accept max=0 value=s:v1 success=1 responses=1 bits=001 session=1 initial=s:v1 timer=true
+EVENT MSG ARS s2 s1 1 true 1
+STATUS PAXOS_OK
+SUCCESSORS 2 nil=false
+SUCC me=0 np=1 na=0 va=nil agreed=nil n=1 phase=decide max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+OUT 3
+MSG DRQ s1 s1 1 s:v1
+MSG DRQ s1 s2 1 s:v1
+MSG DRQ s1 s3 1 s:v1
+SUCC me=0 np=1 na=0 va=nil agreed=nil n=1 phase=accept max=0 value=s:v1 success=2 responses=2 bits=011 session=1 initial=s:v1 timer=true
+OUT 0
+END
+REC 78
+STATE me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=accept max=0 value=s:v1 success=1 responses=1 bits=100 session=1 initial=s:v1 timer=true
+EVENT MSG ARS s3 s1 1 true 0
+STATUS PAXOS_OK
+SUCCESSORS 2 nil=false
+SUCC me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=decide max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+OUT 3
+MSG DRQ s1 s1 1 s:v1
+MSG DRQ s1 s2 1 s:v1
+MSG DRQ s1 s3 1 s:v1
+SUCC me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=accept max=0 value=s:v1 success=2 responses=2 bits=101 session=1 initial=s:v1 timer=true
+OUT 0
+END
+REC 79
+STATE me=0 np=1 na=0 va=nil agreed=nil n=1 phase=accept max=0 value=s:v1 success=1 responses=1 bits=010 session=1 initial=s:v1 timer=true
+EVENT MSG ARS s3 s1 1 true 0
+STATUS PAXOS_OK
+SUCCESSORS 2 nil=false
+SUCC me=0 np=1 na=0 va=nil agreed=nil n=1 phase=decide max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+OUT 3
+MSG DRQ s1 s1 1 s:v1
+MSG DRQ s1 s2 1 s:v1
+MSG DRQ s1 s3 1 s:v1
+SUCC me=0 np=1 na=0 va=nil agreed=nil n=1 phase=accept max=0 value=s:v1 success=2 responses=2 bits=011 session=1 initial=s:v1 timer=true
+OUT 0
+END
+REC 80
+STATE me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=accept max=0 value=s:v1 success=1 responses=1 bits=100 session=1 initial=s:v1 timer=true
+EVENT MSG ARS s2 s1 1 true 1
+STATUS PAXOS_OK
+SUCCESSORS 2 nil=false
+SUCC me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=decide max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+OUT 3
+MSG DRQ s1 s1 1 s:v1
+MSG DRQ s1 s2 1 s:v1
+MSG DRQ s1 s3 1 s:v1
+SUCC me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=accept max=0 value=s:v1 success=2 responses=2 bits=110 session=1 initial=s:v1 timer=true
+OUT 0
+END
+REC 81
+STATE me=0 np=1 na=0 va=nil agreed=nil n=1 phase=accept max=0 value=s:v1 success=1 responses=1 bits=001 session=1 initial=s:v1 timer=true
+EVENT MSG PRS s1 s1 1 true 0 0 nil
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=0 np=1 na=0 va=nil agreed=nil n=1 phase=accept max=0 value=s:v1 success=1 responses=1 bits=001 session=1 initial=s:v1 timer=true
+OUT 0
+END
+REC 82
+STATE me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=accept max=0 value=s:v1 success=1 responses=1 bits=100 session=1 initial=s:v1 timer=true
+EVENT MSG PRS s1 s1 1 true 0 0 nil
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=accept max=0 value=s:v1 success=1 responses=1 bits=100 session=1 initial=s:v1 timer=true
+OUT 0
+END
+REC 83
+STATE me=0 np=1 na=0 va=nil agreed=nil n=1 phase=accept max=0 value=s:v1 success=1 responses=1 bits=010 session=1 initial=s:v1 timer=true
+EVENT MSG PRS s1 s1 1 true 0 0 nil
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=0 np=1 na=0 va=nil agreed=nil n=1 phase=accept max=0 value=s:v1 success=1 responses=1 bits=010 session=1 initial=s:v1 timer=true
+OUT 0
+END
+REC 84
+STATE me=0 np=0 na=0 va=nil agreed=nil n=1 phase=accept max=0 value=s:v1 success=1 responses=1 bits=001 session=1 initial=s:v1 timer=true
+EVENT MSG ARS s2 s1 1 true 1
+STATUS PAXOS_OK
+SUCCESSORS 2 nil=false
+SUCC me=0 np=0 na=0 va=nil agreed=nil n=1 phase=decide max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+OUT 3
+MSG DRQ s1 s1 1 s:v1
+MSG DRQ s1 s2 1 s:v1
+MSG DRQ s1 s3 1 s:v1
+SUCC me=0 np=0 na=0 va=nil agreed=nil n=1 phase=accept max=0 value=s:v1 success=2 responses=2 bits=011 session=1 initial=s:v1 timer=true
+OUT 0
+END
+REC 85
+STATE me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=accept max=0 value=s:v1 success=1 responses=1 bits=001 session=1 initial=s:v1 timer=true
+EVENT MSG PRQ s1 s1 1 1
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=accept max=0 value=s:v1 success=1 responses=1 bits=001 session=1 initial=s:v1 timer=true
+OUT 1
+MSG PRS s1 s1 1 false 1 1 s:v1
+END
+REC 86
+STATE me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=accept max=0 value=s:v1 success=1 responses=1 bits=001 session=1 initial=s:v1 timer=true
+EVENT MSG ARS s1 s1 1 true 0
+STATUS PAXOS_OK
+SUCCESSORS 2 nil=false
+SUCC me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=decide max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+OUT 3
+MSG DRQ s1 s1 1 s:v1
+MSG DRQ s1 s2 1 s:v1
+MSG DRQ s1 s3 1 s:v1
+SUCC me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=accept max=0 value=s:v1 success=2 responses=2 bits=101 session=1 initial=s:v1 timer=true
+OUT 0
+END
+REC 87
+STATE me=0 np=0 na=0 va=nil agreed=nil n=1 phase=accept max=0 value=s:v1 success=1 responses=1 bits=010 session=1 initial=s:v1 timer=true
+EVENT MSG ARS s3 s1 1 true 1
+STATUS PAXOS_OK
+SUCCESSORS 2 nil=false
+SUCC me=0 np=0 na=0 va=nil agreed=nil n=1 phase=decide max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+OUT 3
+MSG DRQ s1 s1 1 s:v1
+MSG DRQ s1 s2 1 s:v1
+MSG DRQ s1 s3 1 s:v1
+SUCC me=0 np=0 na=0 va=nil agreed=nil n=1 phase=accept max=0 value=s:v1 success=2 responses=2 bits=011 session=1 initial=s:v1 timer=true
+OUT 0
+END
+REC 88
+STATE me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=accept max=0 value=s:v1 success=1 responses=1 bits=100 session=1 initial=s:v1 timer=true
+EVENT MSG PRS s1 s1 1 false 1 1 s:v1
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=accept max=0 value=s:v1 success=1 responses=1 bits=100 session=1 initial=s:v1 timer=true
+OUT 0
+END
+REC 89
+STATE me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=accept max=0 value=s:v1 success=1 responses=1 bits=010 session=1 initial=s:v1 timer=true
+EVENT MSG PRQ s1 s1 1 1
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=accept max=0 value=s:v1 success=1 responses=1 bits=010 session=1 initial=s:v1 timer=true
+OUT 1
+MSG PRS s1 s1 1 false 1 1 s:v1
+END
+REC 90
+STATE me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=accept max=0 value=s:v1 success=1 responses=1 bits=010 session=1 initial=s:v1 timer=true
+EVENT MSG ARS s1 s1 1 true 0
+STATUS PAXOS_OK
+SUCCESSORS 2 nil=false
+SUCC me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=decide max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+OUT 3
+MSG DRQ s1 s1 1 s:v1
+MSG DRQ s1 s2 1 s:v1
+MSG DRQ s1 s3 1 s:v1
+SUCC me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=accept max=0 value=s:v1 success=2 responses=2 bits=110 session=1 initial=s:v1 timer=true
+OUT 0
+END
+REC 91
+STATE me=2 np=1 na=1 va=s:v1 agreed=nil n=0 phase= max=0 value=nil success=0 responses=0 bits=000 session=0 initial=nil timer=true
+EVENT MSG DRQ s1 s3 1 s:v1
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=2 np=1 na=1 va=s:v1 agreed=s:v1 n=0 phase= max=0 value=nil success=0 responses=0 bits=000 session=0 initial=nil timer=true
+OUT 0
+END
+REC 92
+STATE me=0 np=1 na=0 va=nil agreed=nil n=1 phase=decide max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+EVENT MSG ARQ s1 s1 1 1 s:v1
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=decide max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+OUT 1
+MSG ARS s1 s1 1 true 1
+END
+REC 93
+STATE me=0 np=1 na=0 va=nil agreed=nil n=1 phase=decide max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+EVENT MSG DRQ s1 s1 1 s:v1
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=0 np=1 na=0 va=s:v1 agreed=s:v1 n=1 phase=decide max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+OUT 0
+END
+REC 94
+STATE me=1 np=1 na=1 va=s:v1 agreed=nil n=0 phase= max=0 value=nil success=0 responses=0 bits=000 session=0 initial=nil timer=true
+EVENT MSG DRQ s1 s2 1 s:v1
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=1 np=1 na=1 va=s:v1 agreed=s:v1 n=0 phase= max=0 value=nil success=0 responses=0 bits=000 session=0 initial=nil timer=true
+OUT 0
+END
+REC 95
+STATE me=0 np=1 na=0 va=nil agreed=nil n=1 phase=accept max=0 value=s:v1 success=2 responses=2 bits=011 session=1 initial=s:v1 timer=true
+EVENT MSG ARQ s1 s1 1 1 s:v1
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=accept max=0 value=s:v1 success=2 responses=2 bits=011 session=1 initial=s:v1 timer=true
+OUT 1
+MSG ARS s1 s1 1 true 1
+END
+REC 96
+STATE me=0 np=1 na=0 va=nil agreed=nil n=1 phase=accept max=0 value=s:v1 success=1 responses=1 bits=001 session=1 initial=s:v1 timer=true
+EVENT MSG PRS s2 s1 1 false 1 1 s:v1
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=0 np=1 na=0 va=nil agreed=nil n=1 phase=accept max=0 value=s:v1 success=1 responses=1 bits=001 session=1 initial=s:v1 timer=true
+OUT 0
+END
+REC 97
+STATE me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=accept max=0 value=s:v1 success=1 responses=1 bits=001 session=1 initial=s:v1 timer=true
+EVENT MSG ARS s2 s1 1 true 0
+STATUS PAXOS_OK
+SUCCESSORS 2 nil=false
+SUCC me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=decide max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+OUT 3
+MSG DRQ s1 s1 1 s:v1
+MSG DRQ s1 s2 1 s:v1
+MSG DRQ s1 s3 1 s:v1
+SUCC me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=accept max=0 value=s:v1 success=2 responses=2 bits=011 session=1 initial=s:v1 timer=true
+OUT 0
+END
+REC 98
+STATE me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=accept max=0 value=s:v1 success=1 responses=1 bits=001 session=1 initial=s:v1 timer=true
+EVENT MSG PRS s2 s1 1 true 0 0 nil
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=accept max=0 value=s:v1 success=1 responses=1 bits=001 session=1 initial=s:v1 timer=true
+OUT 0
+END
+REC 99
+STATE me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=decide max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+EVENT MSG DRQ s1 s1 1 s:v1
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=0 np=1 na=1 va=s:v1 agreed=s:v1 n=1 phase=decide max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+OUT 0
+END
+REC 100
+STATE me=1 np=0 na=0 va=nil agreed=nil n=0 phase= max=0 value=nil success=0 responses=0 bits=000 session=0 initial=nil timer=true
+EVENT MSG DRQ s1 s2 1 s:v1
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=1 np=0 na=0 va=s:v1 agreed=s:v1 n=0 phase= max=0 value=nil success=0 responses=0 bits=000 session=0 initial=nil timer=true
+OUT 0
+END
+REC 101
+STATE me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=accept max=0 value=s:v1 success=1 responses=1 bits=010 session=1 initial=s:v1 timer=true
+EVENT MSG ARS s3 s1 1 true 1
+STATUS PAXOS_OK
+SUCCESSORS 2 nil=false
+SUCC me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=decide max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+OUT 3
+MSG DRQ s1 s1 1 s:v1
+MSG DRQ s1 s2 1 s:v1
+MSG DRQ s1 s3 1 s:v1
+SUCC me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=accept max=0 value=s:v1 success=2 responses=2 bits=011 session=1 initial=s:v1 timer=true
+OUT 0
+END
+REC 102
+STATE me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=accept max=0 value=s:v1 success=1 responses=1 bits=010 session=1 initial=s:v1 timer=true
+EVENT MSG PRS s2 s1 1 true 0 0 nil
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=accept max=0 value=s:v1 success=1 responses=1 bits=010 session=1 initial=s:v1 timer=true
+OUT 0
+END
+REC 103
+STATE me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=accept max=0 value=s:v1 success=1 responses=1 bits=100 session=1 initial=s:v1 timer=true
+EVENT MSG PRS s2 s1 1 false 1 1 s:v1
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=accept max=0 value=s:v1 success=1 responses=1 bits=100 session=1 initial=s:v1 timer=true
+OUT 0
+END
+REC 104
+STATE me=2 np=1 na=0 va=nil agreed=nil n=0 phase= max=0 value=nil success=0 responses=0 bits=000 session=0 initial=nil timer=true
+EVENT MSG DRQ s1 s3 1 s:v1
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=2 np=1 na=0 va=s:v1 agreed=s:v1 n=0 phase= max=0 value=nil success=0 responses=0 bits=000 session=0 initial=nil timer=true
+OUT 0
+END
+REC 105
+STATE me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=accept max=0 value=s:v1 success=1 responses=1 bits=010 session=1 initial=s:v1 timer=true
+EVENT MSG PRS s2 s1 1 false 1 1 s:v1
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=accept max=0 value=s:v1 success=1 responses=1 bits=010 session=1 initial=s:v1 timer=true
+OUT 0
+END
+REC 106
+STATE me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=accept max=0 value=s:v1 success=1 responses=1 bits=001 session=1 initial=s:v1 timer=true
+EVENT MSG PRS s3 s1 1 true 0 0 nil
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=accept max=0 value=s:v1 success=1 responses=1 bits=001 session=1 initial=s:v1 timer=true
+OUT 0
+END
+REC 107
+STATE me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=accept max=0 value=s:v1 success=1 responses=1 bits=010 session=1 initial=s:v1 timer=true
+EVENT MSG PRS s3 s1 1 true 0 0 nil
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=accept max=0 value=s:v1 success=1 responses=1 bits=010 session=1 initial=s:v1 timer=true
+OUT 0
+END
+REC 108
+STATE me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=accept max=0 value=s:v1 success=1 responses=1 bits=001 session=1 initial=s:v1 timer=true
+EVENT MSG PRS s3 s1 1 false 1 1 s:v1
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=accept max=0 value=s:v1 success=1 responses=1 bits=001 session=1 initial=s:v1 timer=true
+OUT 0
+END
+REC 109
+STATE me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=accept max=0 value=s:v1 success=1 responses=1 bits=100 session=1 initial=s:v1 timer=true
+EVENT MSG PRS s3 s1 1 false 1 1 s:v1
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=accept max=0 value=s:v1 success=1 responses=1 bits=100 session=1 initial=s:v1 timer=true
+OUT 0
+END
+REC 110
+STATE me=0 np=1 na=0 va=nil agreed=nil n=1 phase=accept max=0 value=s:v1 success=1 responses=1 bits=010 session=1 initial=s:v1 timer=true
+EVENT MSG PRS s3 s1 1 false 1 1 s:v1
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=0 np=1 na=0 va=nil agreed=nil n=1 phase=accept max=0 value=s:v1 success=1 responses=1 bits=010 session=1 initial=s:v1 timer=true
+OUT 0
+END
+REC 111
+STATE me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=accept max=0 value=s:v1 success=1 responses=1 bits=001 session=1 initial=s:v1 timer=true
+EVENT MSG ARS s2 s1 1 true 1
+STATUS PAXOS_OK
+SUCCESSORS 2 nil=false
+SUCC me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=decide max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+OUT 3
+MSG DRQ s1 s1 1 s:v1
+MSG DRQ s1 s2 1 s:v1
+MSG DRQ s1 s3 1 s:v1
+SUCC me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=accept max=0 value=s:v1 success=2 responses=2 bits=011 session=1 initial=s:v1 timer=true
+OUT 0
+END
+REC 112
+STATE me=1 np=1 na=0 va=nil agreed=nil n=0 phase= max=0 value=nil success=0 responses=0 bits=000 session=0 initial=nil timer=true
+EVENT MSG DRQ s1 s2 1 s:v1
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=1 np=1 na=0 va=s:v1 agreed=s:v1 n=0 phase= max=0 value=nil success=0 responses=0 bits=000 session=0 initial=nil timer=true
+OUT 0
+END
+REC 113
+STATE me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=accept max=0 value=s:v1 success=1 responses=1 bits=010 session=1 initial=s:v1 timer=true
+EVENT MSG ARS s3 s1 1 true 0
+STATUS PAXOS_OK
+SUCCESSORS 2 nil=false
+SUCC me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=decide max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+OUT 3
+MSG DRQ s1 s1 1 s:v1
+MSG DRQ s1 s2 1 s:v1
+MSG DRQ s1 s3 1 s:v1
+SUCC me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=accept max=0 value=s:v1 success=2 responses=2 bits=011 session=1 initial=s:v1 timer=true
+OUT 0
+END
+REC 114
+STATE me=2 np=0 na=0 va=nil agreed=nil n=0 phase= max=0 value=nil success=0 responses=0 bits=000 session=0 initial=nil timer=true
+EVENT MSG DRQ s1 s3 1 s:v1
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=2 np=0 na=0 va=s:v1 agreed=s:v1 n=0 phase= max=0 value=nil success=0 responses=0 bits=000 session=0 initial=nil timer=true
+OUT 0
+END
+REC 115
+STATE me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=accept max=0 value=s:v1 success=1 responses=1 bits=001 session=1 initial=s:v1 timer=true
+EVENT MSG PRS s1 s1 1 true 0 0 nil
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=accept max=0 value=s:v1 success=1 responses=1 bits=001 session=1 initial=s:v1 timer=true
+OUT 0
+END
+REC 116
+STATE me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=accept max=0 value=s:v1 success=1 responses=1 bits=010 session=1 initial=s:v1 timer=true
+EVENT MSG PRS s1 s1 1 true 0 0 nil
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=accept max=0 value=s:v1 success=1 responses=1 bits=010 session=1 initial=s:v1 timer=true
+OUT 0
+END
+REC 117
+STATE me=0 np=0 na=0 va=nil agreed=nil n=1 phase=decide max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+EVENT MSG PRQ s1 s1 1 1
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=0 np=1 na=0 va=nil agreed=nil n=1 phase=decide max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+OUT 1
+MSG PRS s1 s1 1 true 0 0 nil
+END
+REC 118
+STATE me=0 np=0 na=0 va=nil agreed=nil n=1 phase=decide max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+EVENT MSG ARQ s1 s1 1 1 s:v1
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=decide max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+OUT 1
+MSG ARS s1 s1 1 true 0
+END
+REC 119
+STATE me=0 np=0 na=0 va=nil agreed=nil n=1 phase=decide max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+EVENT MSG DRQ s1 s1 1 s:v1
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=0 np=0 na=0 va=s:v1 agreed=s:v1 n=1 phase=decide max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+OUT 0
+END
+REC 120
+STATE me=0 np=0 na=0 va=nil agreed=nil n=1 phase=accept max=0 value=s:v1 success=2 responses=2 bits=011 session=1 initial=s:v1 timer=true
+EVENT MSG PRQ s1 s1 1 1
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=0 np=1 na=0 va=nil agreed=nil n=1 phase=accept max=0 value=s:v1 success=2 responses=2 bits=011 session=1 initial=s:v1 timer=true
+OUT 1
+MSG PRS s1 s1 1 true 0 0 nil
+END
+REC 121
+STATE me=0 np=0 na=0 va=nil agreed=nil n=1 phase=accept max=0 value=s:v1 success=2 responses=2 bits=011 session=1 initial=s:v1 timer=true
+EVENT MSG ARQ s1 s1 1 1 s:v1
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=accept max=0 value=s:v1 success=2 responses=2 bits=011 session=1 initial=s:v1 timer=true
+OUT 1
+MSG ARS s1 s1 1 true 0
+END
+REC 122
+STATE me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=accept max=0 value=s:v1 success=1 responses=1 bits=001 session=1 initial=s:v1 timer=true
+EVENT MSG PRS s1 s1 1 false 1 1 s:v1
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=accept max=0 value=s:v1 success=1 responses=1 bits=001 session=1 initial=s:v1 timer=true
+OUT 0
+END
+REC 123
+STATE me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=decide max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+EVENT MSG PRQ s1 s1 1 1
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=decide max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+OUT 1
+MSG PRS s1 s1 1 false 1 1 s:v1
+END
+REC 124
+STATE me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=accept max=0 value=s:v1 success=2 responses=2 bits=101 session=1 initial=s:v1 timer=true
+EVENT MSG PRQ s1 s1 1 1
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=accept max=0 value=s:v1 success=2 responses=2 bits=101 session=1 initial=s:v1 timer=true
+OUT 1
+MSG PRS s1 s1 1 false 1 1 s:v1
+END
+REC 125
+STATE me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=accept max=0 value=s:v1 success=1 responses=1 bits=010 session=1 initial=s:v1 timer=true
+EVENT MSG PRS s1 s1 1 false 1 1 s:v1
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=accept max=0 value=s:v1 success=1 responses=1 bits=010 session=1 initial=s:v1 timer=true
+OUT 0
+END
+REC 126
+STATE me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=accept max=0 value=s:v1 success=2 responses=2 bits=110 session=1 initial=s:v1 timer=true
+EVENT MSG PRQ s1 s1 1 1
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=accept max=0 value=s:v1 success=2 responses=2 bits=110 session=1 initial=s:v1 timer=true
+OUT 1
+MSG PRS s1 s1 1 false 1 1 s:v1
+END
+REC 127
+STATE me=0 np=1 na=0 va=nil agreed=nil n=1 phase=decide max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+EVENT MSG PRS s2 s1 1 false 1 1 s:v1
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=0 np=1 na=0 va=nil agreed=nil n=1 phase=decide max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+OUT 0
+END
+REC 128
+STATE me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=decide max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+EVENT MSG ARS s1 s1 1 true 1
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=decide max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+OUT 0
+END
+REC 129
+STATE me=0 np=1 na=0 va=s:v1 agreed=s:v1 n=1 phase=decide max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+EVENT MSG ARQ s1 s1 1 1 s:v1
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=0 np=1 na=1 va=s:v1 agreed=s:v1 n=1 phase=decide max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+OUT 1
+MSG ARS s1 s1 1 true 1
+END
+REC 130
+STATE me=1 np=1 na=1 va=s:v1 agreed=s:v1 n=0 phase= max=0 value=nil success=0 responses=0 bits=000 session=0 initial=nil timer=true
+EVENT MSG PRQ s1 s2 1 1
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=1 np=1 na=1 va=s:v1 agreed=s:v1 n=0 phase= max=0 value=nil success=0 responses=0 bits=000 session=0 initial=nil timer=true
+OUT 1
+MSG PRS s2 s1 1 false 1 1 s:v1
+END
+REC 131
+STATE me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=accept max=0 value=s:v1 success=2 responses=2 bits=011 session=1 initial=s:v1 timer=true
+EVENT MSG ARS s1 s1 1 true 1
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=decide max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+OUT 3
+MSG DRQ s1 s1 1 s:v1
+MSG DRQ s1 s2 1 s:v1
+MSG DRQ s1 s3 1 s:v1
+END
+REC 132
+STATE me=0 np=1 na=0 va=nil agreed=nil n=1 phase=accept max=0 value=s:v1 success=2 responses=2 bits=011 session=1 initial=s:v1 timer=true
+EVENT MSG PRS s2 s1 1 false 1 1 s:v1
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=0 np=1 na=0 va=nil agreed=nil n=1 phase=accept max=0 value=s:v1 success=2 responses=2 bits=011 session=1 initial=s:v1 timer=true
+OUT 0
+END
+REC 133
+STATE me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=accept max=0 value=s:v1 success=1 responses=1 bits=001 session=1 initial=s:v1 timer=true
+EVENT MSG PRS s2 s1 1 false 1 1 s:v1
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=accept max=0 value=s:v1 success=1 responses=1 bits=001 session=1 initial=s:v1 timer=true
+OUT 0
+END
+REC 134
+STATE me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=decide max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+EVENT MSG ARS s2 s1 1 true 0
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=decide max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+OUT 0
+END
+REC 135
+STATE me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=accept max=0 value=s:v1 success=2 responses=2 bits=101 session=1 initial=s:v1 timer=true
+EVENT MSG ARS s2 s1 1 true 0
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=decide max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+OUT 3
+MSG DRQ s1 s1 1 s:v1
+MSG DRQ s1 s2 1 s:v1
+MSG DRQ s1 s3 1 s:v1
+END
+REC 136
+STATE me=0 np=1 na=0 va=nil agreed=nil n=1 phase=decide max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+EVENT MSG PRS s2 s1 1 true 0 0 nil
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=0 np=1 na=0 va=nil agreed=nil n=1 phase=decide max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+OUT 0
+END
+REC 137
+STATE me=0 np=1 na=0 va=nil agreed=nil n=1 phase=accept max=0 value=s:v1 success=2 responses=2 bits=011 session=1 initial=s:v1 timer=true
+EVENT MSG PRS s2 s1 1 true 0 0 nil
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=0 np=1 na=0 va=nil agreed=nil n=1 phase=accept max=0 value=s:v1 success=2 responses=2 bits=011 session=1 initial=s:v1 timer=true
+OUT 0
+END
+REC 138
+STATE me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=decide max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+EVENT MSG PRS s2 s1 1 true 0 0 nil
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=decide max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+OUT 0
+END
+REC 139
+STATE me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=accept max=0 value=s:v1 success=2 responses=2 bits=101 session=1 initial=s:v1 timer=true
+EVENT MSG PRS s2 s1 1 true 0 0 nil
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=accept max=0 value=s:v1 success=2 responses=2 bits=101 session=1 initial=s:v1 timer=true
+OUT 0
+END
+REC 140
+STATE me=1 np=0 na=0 va=s:v1 agreed=s:v1 n=0 phase= max=0 value=nil success=0 responses=0 bits=000 session=0 initial=nil timer=true
+EVENT MSG ARQ s1 s2 1 1 s:v1
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=1 np=1 na=1 va=s:v1 agreed=s:v1 n=0 phase= max=0 value=nil success=0 responses=0 bits=000 session=0 initial=nil timer=true
+OUT 1
+MSG ARS s2 s1 1 true 0
+END
+REC 141
+STATE me=1 np=0 na=0 va=s:v1 agreed=s:v1 n=0 phase= max=0 value=nil success=0 responses=0 bits=000 session=0 initial=nil timer=true
+EVENT MSG PRQ s1 s2 1 1
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=1 np=1 na=0 va=s:v1 agreed=s:v1 n=0 phase= max=0 value=nil success=0 responses=0 bits=000 session=0 initial=nil timer=true
+OUT 1
+MSG PRS s2 s1 1 true 0 0 s:v1
+END
+REC 142
+STATE me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=decide max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+EVENT MSG ARS s3 s1 1 true 1
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=decide max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+OUT 0
+END
+REC 143
+STATE me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=accept max=0 value=s:v1 success=2 responses=2 bits=110 session=1 initial=s:v1 timer=true
+EVENT MSG ARS s3 s1 1 true 1
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=decide max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+OUT 3
+MSG DRQ s1 s1 1 s:v1
+MSG DRQ s1 s2 1 s:v1
+MSG DRQ s1 s3 1 s:v1
+END
+REC 144
+STATE me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=accept max=0 value=s:v1 success=2 responses=2 bits=110 session=1 initial=s:v1 timer=true
+EVENT MSG PRS s2 s1 1 true 0 0 nil
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=accept max=0 value=s:v1 success=2 responses=2 bits=110 session=1 initial=s:v1 timer=true
+OUT 0
+END
+REC 145
+STATE me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=decide max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+EVENT MSG PRS s2 s1 1 false 1 1 s:v1
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=decide max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+OUT 0
+END
+REC 146
+STATE me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=accept max=0 value=s:v1 success=2 responses=2 bits=110 session=1 initial=s:v1 timer=true
+EVENT MSG PRS s2 s1 1 false 1 1 s:v1
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=accept max=0 value=s:v1 success=2 responses=2 bits=110 session=1 initial=s:v1 timer=true
+OUT 0
+END
+REC 147
+STATE me=2 np=1 na=0 va=s:v1 agreed=s:v1 n=0 phase= max=0 value=nil success=0 responses=0 bits=000 session=0 initial=nil timer=true
+EVENT MSG ARQ s1 s3 1 1 s:v1
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=2 np=1 na=1 va=s:v1 agreed=s:v1 n=0 phase= max=0 value=nil success=0 responses=0 bits=000 session=0 initial=nil timer=true
+OUT 1
+MSG ARS s3 s1 1 true 1
+END
+REC 148
+STATE me=0 np=1 na=0 va=nil agreed=nil n=1 phase=decide max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+EVENT MSG PRS s3 s1 1 true 0 0 nil
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=0 np=1 na=0 va=nil agreed=nil n=1 phase=decide max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+OUT 0
+END
+REC 149
+STATE me=0 np=1 na=0 va=nil agreed=nil n=1 phase=accept max=0 value=s:v1 success=2 responses=2 bits=011 session=1 initial=s:v1 timer=true
+EVENT MSG PRS s3 s1 1 true 0 0 nil
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=0 np=1 na=0 va=nil agreed=nil n=1 phase=accept max=0 value=s:v1 success=2 responses=2 bits=011 session=1 initial=s:v1 timer=true
+OUT 0
+END
+REC 150
+STATE me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=decide max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+EVENT MSG PRS s3 s1 1 true 0 0 nil
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=decide max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+OUT 0
+END
+REC 151
+STATE me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=accept max=0 value=s:v1 success=2 responses=2 bits=101 session=1 initial=s:v1 timer=true
+EVENT MSG PRS s3 s1 1 true 0 0 nil
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=accept max=0 value=s:v1 success=2 responses=2 bits=101 session=1 initial=s:v1 timer=true
+OUT 0
+END
+REC 152
+STATE me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=accept max=0 value=s:v1 success=2 responses=2 bits=110 session=1 initial=s:v1 timer=true
+EVENT MSG PRS s3 s1 1 true 0 0 nil
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=accept max=0 value=s:v1 success=2 responses=2 bits=110 session=1 initial=s:v1 timer=true
+OUT 0
+END
+REC 153
+STATE me=0 np=1 na=0 va=nil agreed=nil n=1 phase=decide max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+EVENT MSG PRS s3 s1 1 false 1 1 s:v1
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=0 np=1 na=0 va=nil agreed=nil n=1 phase=decide max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+OUT 0
+END
+REC 154
+STATE me=0 np=1 na=0 va=nil agreed=nil n=1 phase=accept max=0 value=s:v1 success=2 responses=2 bits=011 session=1 initial=s:v1 timer=true
+EVENT MSG PRS s3 s1 1 false 1 1 s:v1
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=0 np=1 na=0 va=nil agreed=nil n=1 phase=accept max=0 value=s:v1 success=2 responses=2 bits=011 session=1 initial=s:v1 timer=true
+OUT 0
+END
+REC 155
+STATE me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=decide max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+EVENT MSG PRS s3 s1 1 false 1 1 s:v1
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=decide max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+OUT 0
+END
+REC 156
+STATE me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=accept max=0 value=s:v1 success=2 responses=2 bits=101 session=1 initial=s:v1 timer=true
+EVENT MSG PRS s3 s1 1 false 1 1 s:v1
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=accept max=0 value=s:v1 success=2 responses=2 bits=101 session=1 initial=s:v1 timer=true
+OUT 0
+END
+REC 157
+STATE me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=accept max=0 value=s:v1 success=1 responses=1 bits=010 session=1 initial=s:v1 timer=true
+EVENT MSG PRS s3 s1 1 false 1 1 s:v1
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=accept max=0 value=s:v1 success=1 responses=1 bits=010 session=1 initial=s:v1 timer=true
+OUT 0
+END
+REC 158
+STATE me=2 np=1 na=1 va=s:v1 agreed=s:v1 n=0 phase= max=0 value=nil success=0 responses=0 bits=000 session=0 initial=nil timer=true
+EVENT MSG PRQ s1 s3 1 1
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=2 np=1 na=1 va=s:v1 agreed=s:v1 n=0 phase= max=0 value=nil success=0 responses=0 bits=000 session=0 initial=nil timer=true
+OUT 1
+MSG PRS s3 s1 1 false 1 1 s:v1
+END
+REC 159
+STATE me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=decide max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+EVENT MSG ARS s2 s1 1 true 1
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=decide max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+OUT 0
+END
+REC 160
+STATE me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=accept max=0 value=s:v1 success=2 responses=2 bits=101 session=1 initial=s:v1 timer=true
+EVENT MSG ARS s2 s1 1 true 1
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=decide max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+OUT 3
+MSG DRQ s1 s1 1 s:v1
+MSG DRQ s1 s2 1 s:v1
+MSG DRQ s1 s3 1 s:v1
+END
+REC 161
+STATE me=1 np=1 na=0 va=s:v1 agreed=s:v1 n=0 phase= max=0 value=nil success=0 responses=0 bits=000 session=0 initial=nil timer=true
+EVENT MSG ARQ s1 s2 1 1 s:v1
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=1 np=1 na=1 va=s:v1 agreed=s:v1 n=0 phase= max=0 value=nil success=0 responses=0 bits=000 session=0 initial=nil timer=true
+OUT 1
+MSG ARS s2 s1 1 true 1
+END
+REC 162
+STATE me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=decide max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+EVENT MSG ARS s3 s1 1 true 0
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=decide max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+OUT 0
+END
+REC 163
+STATE me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=accept max=0 value=s:v1 success=2 responses=2 bits=110 session=1 initial=s:v1 timer=true
+EVENT MSG ARS s3 s1 1 true 0
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=decide max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+OUT 3
+MSG DRQ s1 s1 1 s:v1
+MSG DRQ s1 s2 1 s:v1
+MSG DRQ s1 s3 1 s:v1
+END
+REC 164
+STATE me=2 np=0 na=0 va=s:v1 agreed=s:v1 n=0 phase= max=0 value=nil success=0 responses=0 bits=000 session=0 initial=nil timer=true
+EVENT MSG PRQ s1 s3 1 1
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=2 np=1 na=0 va=s:v1 agreed=s:v1 n=0 phase= max=0 value=nil success=0 responses=0 bits=000 session=0 initial=nil timer=true
+OUT 1
+MSG PRS s3 s1 1 true 0 0 s:v1
+END
+REC 165
+STATE me=2 np=0 na=0 va=s:v1 agreed=s:v1 n=0 phase= max=0 value=nil success=0 responses=0 bits=000 session=0 initial=nil timer=true
+EVENT MSG ARQ s1 s3 1 1 s:v1
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=2 np=1 na=1 va=s:v1 agreed=s:v1 n=0 phase= max=0 value=nil success=0 responses=0 bits=000 session=0 initial=nil timer=true
+OUT 1
+MSG ARS s3 s1 1 true 0
+END
+REC 166
+STATE me=0 np=1 na=0 va=nil agreed=nil n=1 phase=decide max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+EVENT MSG PRS s1 s1 1 true 0 0 nil
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=0 np=1 na=0 va=nil agreed=nil n=1 phase=decide max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+OUT 0
+END
+REC 167
+STATE me=0 np=1 na=0 va=nil agreed=nil n=1 phase=accept max=0 value=s:v1 success=2 responses=2 bits=011 session=1 initial=s:v1 timer=true
+EVENT MSG PRS s1 s1 1 true 0 0 nil
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=0 np=1 na=0 va=nil agreed=nil n=1 phase=accept max=0 value=s:v1 success=2 responses=2 bits=011 session=1 initial=s:v1 timer=true
+OUT 0
+END
+REC 168
+STATE me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=decide max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+EVENT MSG PRS s1 s1 1 true 0 0 nil
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=decide max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+OUT 0
+END
+REC 169
+STATE me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=accept max=0 value=s:v1 success=2 responses=2 bits=101 session=1 initial=s:v1 timer=true
+EVENT MSG PRS s1 s1 1 true 0 0 nil
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=accept max=0 value=s:v1 success=2 responses=2 bits=101 session=1 initial=s:v1 timer=true
+OUT 0
+END
+REC 170
+STATE me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=accept max=0 value=s:v1 success=2 responses=2 bits=110 session=1 initial=s:v1 timer=true
+EVENT MSG PRS s1 s1 1 true 0 0 nil
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=accept max=0 value=s:v1 success=2 responses=2 bits=110 session=1 initial=s:v1 timer=true
+OUT 0
+END
+REC 171
+STATE me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=decide max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+EVENT MSG ARS s1 s1 1 true 0
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=decide max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+OUT 0
+END
+REC 172
+STATE me=0 np=0 na=0 va=s:v1 agreed=s:v1 n=1 phase=decide max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+EVENT MSG PRQ s1 s1 1 1
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=0 np=1 na=0 va=s:v1 agreed=s:v1 n=1 phase=decide max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+OUT 1
+MSG PRS s1 s1 1 true 0 0 s:v1
+END
+REC 173
+STATE me=0 np=0 na=0 va=s:v1 agreed=s:v1 n=1 phase=decide max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+EVENT MSG ARQ s1 s1 1 1 s:v1
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=0 np=1 na=1 va=s:v1 agreed=s:v1 n=1 phase=decide max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+OUT 1
+MSG ARS s1 s1 1 true 0
+END
+REC 174
+STATE me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=accept max=0 value=s:v1 success=2 responses=2 bits=011 session=1 initial=s:v1 timer=true
+EVENT MSG PRQ s1 s1 1 1
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=accept max=0 value=s:v1 success=2 responses=2 bits=011 session=1 initial=s:v1 timer=true
+OUT 1
+MSG PRS s1 s1 1 false 1 1 s:v1
+END
+REC 175
+STATE me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=accept max=0 value=s:v1 success=2 responses=2 bits=011 session=1 initial=s:v1 timer=true
+EVENT MSG ARS s1 s1 1 true 0
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=decide max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+OUT 3
+MSG DRQ s1 s1 1 s:v1
+MSG DRQ s1 s2 1 s:v1
+MSG DRQ s1 s3 1 s:v1
+END
+REC 176
+STATE me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=decide max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+EVENT MSG PRS s1 s1 1 false 1 1 s:v1
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=decide max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+OUT 0
+END
+REC 177
+STATE me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=accept max=0 value=s:v1 success=2 responses=2 bits=101 session=1 initial=s:v1 timer=true
+EVENT MSG PRS s1 s1 1 false 1 1 s:v1
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=accept max=0 value=s:v1 success=2 responses=2 bits=101 session=1 initial=s:v1 timer=true
+OUT 0
+END
+REC 178
+STATE me=0 np=1 na=1 va=s:v1 agreed=s:v1 n=1 phase=decide max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+EVENT MSG PRQ s1 s1 1 1
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=0 np=1 na=1 va=s:v1 agreed=s:v1 n=1 phase=decide max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+OUT 1
+MSG PRS s1 s1 1 false 1 1 s:v1
+END
+REC 179
+STATE me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=accept max=0 value=s:v1 success=2 responses=2 bits=110 session=1 initial=s:v1 timer=true
+EVENT MSG PRS s1 s1 1 false 1 1 s:v1
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=accept max=0 value=s:v1 success=2 responses=2 bits=110 session=1 initial=s:v1 timer=true
+OUT 0
+END
+REC 180
+STATE me=0 np=1 na=0 va=s:v1 agreed=s:v1 n=1 phase=decide max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+EVENT MSG PRS s2 s1 1 false 1 1 s:v1
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=0 np=1 na=0 va=s:v1 agreed=s:v1 n=1 phase=decide max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+OUT 0
+END
+REC 181
+STATE me=0 np=1 na=1 va=s:v1 agreed=s:v1 n=1 phase=decide max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+EVENT MSG ARS s1 s1 1 true 1
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=0 np=1 na=1 va=s:v1 agreed=s:v1 n=1 phase=decide max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+OUT 0
+END
+REC 182
+STATE me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=accept max=0 value=s:v1 success=2 responses=2 bits=011 session=1 initial=s:v1 timer=true
+EVENT MSG PRS s2 s1 1 false 1 1 s:v1
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=accept max=0 value=s:v1 success=2 responses=2 bits=011 session=1 initial=s:v1 timer=true
+OUT 0
+END
+REC 183
+STATE me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=accept max=0 value=s:v1 success=2 responses=2 bits=101 session=1 initial=s:v1 timer=true
+EVENT MSG PRS s2 s1 1 false 1 1 s:v1
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=accept max=0 value=s:v1 success=2 responses=2 bits=101 session=1 initial=s:v1 timer=true
+OUT 0
+END
+REC 184
+STATE me=0 np=1 na=1 va=s:v1 agreed=s:v1 n=1 phase=decide max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+EVENT MSG ARS s2 s1 1 true 0
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=0 np=1 na=1 va=s:v1 agreed=s:v1 n=1 phase=decide max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+OUT 0
+END
+REC 185
+STATE me=0 np=1 na=0 va=s:v1 agreed=s:v1 n=1 phase=decide max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+EVENT MSG PRS s2 s1 1 true 0 0 nil
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=0 np=1 na=0 va=s:v1 agreed=s:v1 n=1 phase=decide max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+OUT 0
+END
+REC 186
+STATE me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=accept max=0 value=s:v1 success=2 responses=2 bits=011 session=1 initial=s:v1 timer=true
+EVENT MSG PRS s2 s1 1 true 0 0 nil
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=accept max=0 value=s:v1 success=2 responses=2 bits=011 session=1 initial=s:v1 timer=true
+OUT 0
+END
+REC 187
+STATE me=0 np=1 na=1 va=s:v1 agreed=s:v1 n=1 phase=decide max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+EVENT MSG PRS s2 s1 1 true 0 0 nil
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=0 np=1 na=1 va=s:v1 agreed=s:v1 n=1 phase=decide max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+OUT 0
+END
+REC 188
+STATE me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=decide max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+EVENT MSG PRS s2 s1 1 true 0 0 s:v1
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=decide max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+OUT 0
+END
+REC 189
+STATE me=0 np=1 na=1 va=s:v1 agreed=s:v1 n=1 phase=decide max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+EVENT MSG ARS s3 s1 1 true 1
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=0 np=1 na=1 va=s:v1 agreed=s:v1 n=1 phase=decide max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+OUT 0
+END
+REC 190
+STATE me=0 np=1 na=1 va=s:v1 agreed=s:v1 n=1 phase=decide max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+EVENT MSG PRS s2 s1 1 false 1 1 s:v1
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=0 np=1 na=1 va=s:v1 agreed=s:v1 n=1 phase=decide max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+OUT 0
+END
+REC 191
+STATE me=0 np=1 na=0 va=s:v1 agreed=s:v1 n=1 phase=decide max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+EVENT MSG PRS s3 s1 1 true 0 0 nil
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=0 np=1 na=0 va=s:v1 agreed=s:v1 n=1 phase=decide max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+OUT 0
+END
+REC 192
+STATE me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=accept max=0 value=s:v1 success=2 responses=2 bits=011 session=1 initial=s:v1 timer=true
+EVENT MSG PRS s3 s1 1 true 0 0 nil
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=accept max=0 value=s:v1 success=2 responses=2 bits=011 session=1 initial=s:v1 timer=true
+OUT 0
+END
+REC 193
+STATE me=0 np=1 na=1 va=s:v1 agreed=s:v1 n=1 phase=decide max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+EVENT MSG PRS s3 s1 1 true 0 0 nil
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=0 np=1 na=1 va=s:v1 agreed=s:v1 n=1 phase=decide max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+OUT 0
+END
+REC 194
+STATE me=0 np=1 na=0 va=s:v1 agreed=s:v1 n=1 phase=decide max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+EVENT MSG PRS s3 s1 1 false 1 1 s:v1
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=0 np=1 na=0 va=s:v1 agreed=s:v1 n=1 phase=decide max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+OUT 0
+END
+REC 195
+STATE me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=accept max=0 value=s:v1 success=2 responses=2 bits=011 session=1 initial=s:v1 timer=true
+EVENT MSG PRS s3 s1 1 false 1 1 s:v1
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=accept max=0 value=s:v1 success=2 responses=2 bits=011 session=1 initial=s:v1 timer=true
+OUT 0
+END
+REC 196
+STATE me=0 np=1 na=1 va=s:v1 agreed=s:v1 n=1 phase=decide max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+EVENT MSG PRS s3 s1 1 false 1 1 s:v1
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=0 np=1 na=1 va=s:v1 agreed=s:v1 n=1 phase=decide max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+OUT 0
+END
+REC 197
+STATE me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=accept max=0 value=s:v1 success=2 responses=2 bits=110 session=1 initial=s:v1 timer=true
+EVENT MSG PRS s3 s1 1 false 1 1 s:v1
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=accept max=0 value=s:v1 success=2 responses=2 bits=110 session=1 initial=s:v1 timer=true
+OUT 0
+END
+REC 198
+STATE me=0 np=1 na=1 va=s:v1 agreed=s:v1 n=1 phase=decide max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+EVENT MSG ARS s2 s1 1 true 1
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=0 np=1 na=1 va=s:v1 agreed=s:v1 n=1 phase=decide max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+OUT 0
+END
+REC 199
+STATE me=0 np=1 na=1 va=s:v1 agreed=s:v1 n=1 phase=decide max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+EVENT MSG ARS s3 s1 1 true 0
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=0 np=1 na=1 va=s:v1 agreed=s:v1 n=1 phase=decide max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+OUT 0
+END
+REC 200
+STATE me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=decide max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+EVENT MSG PRS s3 s1 1 true 0 0 s:v1
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=decide max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+OUT 0
+END
+REC 201
+STATE me=0 np=1 na=0 va=s:v1 agreed=s:v1 n=1 phase=decide max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+EVENT MSG PRS s1 s1 1 true 0 0 nil
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=0 np=1 na=0 va=s:v1 agreed=s:v1 n=1 phase=decide max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+OUT 0
+END
+REC 202
+STATE me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=accept max=0 value=s:v1 success=2 responses=2 bits=011 session=1 initial=s:v1 timer=true
+EVENT MSG PRS s1 s1 1 true 0 0 nil
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=accept max=0 value=s:v1 success=2 responses=2 bits=011 session=1 initial=s:v1 timer=true
+OUT 0
+END
+REC 203
+STATE me=0 np=1 na=1 va=s:v1 agreed=s:v1 n=1 phase=decide max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+EVENT MSG PRS s1 s1 1 true 0 0 nil
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=0 np=1 na=1 va=s:v1 agreed=s:v1 n=1 phase=decide max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+OUT 0
+END
+REC 204
+STATE me=0 np=1 na=1 va=s:v1 agreed=s:v1 n=1 phase=decide max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+EVENT MSG ARS s1 s1 1 true 0
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=0 np=1 na=1 va=s:v1 agreed=s:v1 n=1 phase=decide max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+OUT 0
+END
+REC 205
+STATE me=0 np=1 na=0 va=s:v1 agreed=s:v1 n=1 phase=decide max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+EVENT MSG PRS s1 s1 1 true 0 0 s:v1
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=0 np=1 na=0 va=s:v1 agreed=s:v1 n=1 phase=decide max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+OUT 0
+END
+REC 206
+STATE me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=accept max=0 value=s:v1 success=2 responses=2 bits=011 session=1 initial=s:v1 timer=true
+EVENT MSG PRS s1 s1 1 false 1 1 s:v1
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=0 np=1 na=1 va=s:v1 agreed=nil n=1 phase=accept max=0 value=s:v1 success=2 responses=2 bits=011 session=1 initial=s:v1 timer=true
+OUT 0
+END
+REC 207
+STATE me=0 np=1 na=1 va=s:v1 agreed=s:v1 n=1 phase=decide max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+EVENT MSG PRS s1 s1 1 false 1 1 s:v1
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=0 np=1 na=1 va=s:v1 agreed=s:v1 n=1 phase=decide max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+OUT 0
+END
+REC 208
+STATE me=0 np=1 na=1 va=s:v1 agreed=s:v1 n=1 phase=decide max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+EVENT MSG PRS s2 s1 1 true 0 0 s:v1
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=0 np=1 na=1 va=s:v1 agreed=s:v1 n=1 phase=decide max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+OUT 0
+END
+REC 209
+STATE me=0 np=1 na=1 va=s:v1 agreed=s:v1 n=1 phase=decide max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+EVENT MSG PRS s3 s1 1 true 0 0 s:v1
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=0 np=1 na=1 va=s:v1 agreed=s:v1 n=1 phase=decide max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+OUT 0
+END
+REC 210
+STATE me=0 np=1 na=1 va=s:v1 agreed=s:v1 n=1 phase=decide max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+EVENT MSG PRS s1 s1 1 true 0 0 s:v1
+STATUS PAXOS_OK
+SUCCESSORS 1 nil=false
+SUCC me=0 np=1 na=1 va=s:v1 agreed=s:v1 n=1 phase=decide max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+OUT 0
+END

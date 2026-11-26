@@ -1,0 +1,31 @@
+r22_sliced_k2                PASS               45.09s    3094 MB  ** 0 of 1451 failed (1 iterations)
+r22_cover_k2                 COVER              83.68s    6527 MB  ** 11 of 16 covered (68.8%)
+r22p_replay12                PASS                9.34s     183 MB  ** 0 of 1377 failed (1 iterations)
+r22p_m01_f1                  PASS                5.19s     283 MB  ** 0 of 1447 failed (1 iterations)
+r22p_m02_f1                  PASS                5.72s     288 MB  ** 0 of 1446 failed (1 iterations)
+r22p_m03_f1                  PASS                5.19s     290 MB  ** 0 of 1446 failed (1 iterations)
+r22p_m04_f1                  PASS                8.81s     724 MB  ** 0 of 1447 failed (1 iterations)
+r22p_m05_f1                  PASS                7.78s     373 MB  ** 0 of 1446 failed (1 iterations)
+r22p_m06_f1                  PASS                9.19s     391 MB  ** 0 of 1446 failed (1 iterations)
+r22p_m07_f1                  PASS               10.70s     380 MB  ** 0 of 1446 failed (1 iterations)
+r22p_m08_f1                  PASS               15.50s     863 MB  ** 0 of 1447 failed (1 iterations)
+r22p_m09_f1                  PASS               13.71s     470 MB  ** 0 of 1446 failed (1 iterations)
+r22p_m10_f1                  PASS               13.69s     442 MB  ** 0 of 1446 failed (1 iterations)
+r22p_m11_f1                  PASS               14.34s     436 MB  ** 0 of 1446 failed (1 iterations)
+r22p_m12_f1                  PASS               14.78s     415 MB  ** 0 of 1446 failed (1 iterations)
+summary: verify/cbmc/logs_capped/summary.tsv
+=== K=3 by first event ===
+r22f_cases                   FAIL                0.33s      26 MB  ** 1 of 222 failed (2 iterations) :: [main.no-body.__CPROVER_cover] line 28 no body for callee __CPROVER_cover: FAILURE;   <-- expected PASS
+r22f_op3_n1_f2               PASS               54.02s    3611 MB  ** 0 of 1451 failed (1 iterations)
+r22f_op3_n2_f2               PASS               53.61s    3418 MB  ** 0 of 1451 failed (1 iterations)
+r22f_op3_n0_f2               PASS              173.13s    5908 MB  ** 0 of 1451 failed (1 iterations)
+r22f_op4_n0_f2               PASS              181.93s    5888 MB  ** 0 of 1451 failed (1 iterations)
+r22f_op5_n0_f2               PASS              183.25s    5869 MB  ** 0 of 1451 failed (1 iterations)
+r22f_op4_n1_f2               PASS              170.38s    6685 MB  ** 0 of 1451 failed (1 iterations)
+r22f_op5_n1_f2               PASS              175.26s    6737 MB  ** 0 of 1451 failed (1 iterations)
+r22f_op4_n2_f2               PASS              193.46s    7306 MB  ** 0 of 1451 failed (1 iterations)
+r22f_op5_n2_f2               PASS              190.37s    6717 MB  ** 0 of 1451 failed (1 iterations)
+summary: verify/cbmc/logs_capped/summary.tsv
+=== K=3 monolithic ===
+r22_sliced_k3                MEMORY-LIMIT         838s    8212 MB  killed at the 8 GB memory cap; last phase: converting SSA
+summary: verify/cbmc/logs_capped/summary.tsv

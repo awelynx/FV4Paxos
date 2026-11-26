@@ -1,0 +1,58 @@
+# run: r53_b4_fair
+# generate: spin -o2 -a -DLOCK -DBCAP=4 -DSCAP=4 -DPOOLSZ=8 -DMARKS -DNOWAIT paxos.pml
+# compile:  cc -O2 -w -DMEMLIM=4096 -DNOREDUCE -DNOSTUTTER -o pan pan.c
+# execute:  python3 verify/tools/run_capped.py --mem-gb 6 --time-s 600 -- ./pan -a -m80
+ltl nolock: ! ((([] (<> ((ev==4)))) && ([] (<> ((ev==2))))) && ([] (! ((((agreed[0]!=0)) || ((agreed[1]!=0))) || ((agreed[2]!=0))))))
+error: max search depth too small
+Depth=      79 States=    1e+06 Transitions= 4.47e+06 Memory=   227.902	t=     1.06 R=   9e+05
+Depth=      79 States=    2e+06 Transitions= 8.68e+06 Memory=   322.922	t=     2.07 R=   1e+06
+Depth=      79 States=    3e+06 Transitions= 1.28e+07 Memory=   421.359	t=      3.1 R=   1e+06
+Depth=      79 States=    4e+06 Transitions= 1.69e+07 Memory=   506.320	t=     4.11 R=   1e+06
+Depth=      79 States=    5e+06 Transitions= 2.08e+07 Memory=   584.055	t=     5.08 R=   1e+06
+Depth=      79 States=    6e+06 Transitions= 2.47e+07 Memory=   673.605	t=     6.12 R=   1e+06
+Depth=      79 States=    7e+06 Transitions= 2.83e+07 Memory=   774.582	t=     7.17 R=   1e+06
+Depth=      79 States=    8e+06 Transitions= 3.19e+07 Memory=   869.016	t=     8.21 R=   1e+06
+Depth=      79 States=    9e+06 Transitions= 3.56e+07 Memory=   956.125	t=     9.23 R=   1e+06
+Depth=      79 States=    1e+07 Transitions= 3.92e+07 Memory=  1054.074	t=     10.3 R=   1e+06
+Depth=      79 States=  1.1e+07 Transitions= 4.34e+07 Memory=  1155.734	t=     11.5 R=   1e+06
+Depth=      79 States=  1.2e+07 Transitions= 4.76e+07 Memory=  1255.539	t=     12.6 R=   1e+06
+Depth=      79 States=  1.3e+07 Transitions= 5.18e+07 Memory=  1346.262	t=     13.7 R=   9e+05
+Depth=      79 States=  1.4e+07 Transitions= 5.57e+07 Memory=  1439.328	t=     14.8 R=   9e+05
+Depth=      79 States=  1.5e+07 Transitions= 6.01e+07 Memory=  1529.367	t=       16 R=   9e+05
+Depth=      79 States=  1.6e+07 Transitions= 6.42e+07 Memory=  1622.629	t=     17.1 R=   9e+05
+Depth=      79 States=  1.7e+07 Transitions= 6.78e+07 Memory=  1716.672	t=     18.3 R=   9e+05
+Depth=      79 States=  1.8e+07 Transitions= 7.16e+07 Memory=  1818.918	t=     19.4 R=   9e+05
+pan:1: acceptance cycle (at depth 30)
+pan: wrote paxos.pml.trail
+
+(Spin Version 6.5.2 -- 6 December 2019)
+Warning: Search not completed
+
+Full statespace search for:
+	never claim         	+ (nolock)
+	assertion violations	+ (if within scope of claim)
+	acceptance   cycles 	+ (fairness disabled)
+	invalid end states	- (disabled by never claim)
+
+State-vector 100 byte, depth reached 79, errors: 1
+ 15903693 states, stored (1.80882e+07 visited)
+ 53809941 states, matched
+ 71898146 transitions (= visited+matched)
+        0 atomic steps
+hash conflicts:   8128835 (resolved)
+
+Stats on memory usage (in Megabytes):
+ 1941.369	equivalent memory usage for states (stored*(State-vector + overhead))
+ 1699.948	actual memory usage for states (compression: 87.56%)
+         	state-vector as stored = 84 byte + 28 byte overhead
+  128.000	memory used for hash table (-w24)
+    0.004	memory used for DFS stack (-m80)
+ 1827.414	total actual memory usage
+
+
+
+pan: elapsed time 19.5 seconds
+pan: rate 925701.38 states/second
+run_capped: finished wall=19.7s peak_rss=1.98GB cap=6GB limit=600s
+# exit status: 0
+# trail: out/r53_b4_fair.trail (replay: tools/replay.sh)

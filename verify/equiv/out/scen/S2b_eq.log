@@ -1,0 +1,5 @@
+EQUIV_EQ_NODES nodes=310 ordered_pairs=96100 go_equal=488 c_equal=488 agree=96100 disagree=0 c_status_not_ok=0 diagonal_equal_both=310 equal_both_but_canonical_differs=178
+EQUIV_EQ_NODES_BLIND_FIELDS agreed=178
+EQUIV_EQ_MESSAGES messages=82 ordered_pairs=6724 go_equal=100 c_equal=100 agree=6724 disagree=0 diagonal_equal_both=82 equal_both_but_canonical_differs=18
+EQUIV_EQ_MESSAGES_BLIND_FIELDS n_p=18
+EQUIV_EQ_ROUNDTRIP bad=0

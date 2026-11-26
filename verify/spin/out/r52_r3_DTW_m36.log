@@ -1,0 +1,66 @@
+# run: r52_r3_DTW_m36
+# generate: spin -o2 -a -DLIVE -DDUMP -DRETRIES=3 -DPREM_A2 -DPREM_A3 paxos.pml
+# compile:  cc -O2 -w -DMEMLIM=4096 -DNOREDUCE  -o pan pan.c
+# execute:  python3 verify/tools/run_capped.py --mem-gb 6 --time-s 600 -- ./pan -a -f -m36
+# binary reused from run r52_r3_DTW_m24 (identical generate/compile commands)
+error: max search depth too small
+Depth=      35 States=    1e+06 Transitions=  1.5e+07 Memory=   172.546	t=     3.43 R=   3e+05
+Depth=      35 States=    2e+06 Transitions= 3.04e+07 Memory=   215.905	t=     7.04 R=   3e+05
+Depth=      35 States=    3e+06 Transitions= 4.49e+07 Memory=   257.995	t=     10.5 R=   3e+05
+Depth=      35 States=    4e+06 Transitions= 5.79e+07 Memory=   294.714	t=     13.9 R=   3e+05
+Depth=      35 States=    5e+06 Transitions= 7.19e+07 Memory=   332.702	t=     17.5 R=   3e+05
+Depth=      35 States=    6e+06 Transitions= 8.68e+07 Memory=   367.956	t=     21.4 R=   3e+05
+Depth=      35 States=    7e+06 Transitions= 1.02e+08 Memory=   403.698	t=     25.6 R=   3e+05
+Depth=      35 States=    8e+06 Transitions= 1.16e+08 Memory=   442.272	t=     29.2 R=   3e+05
+Depth=      35 States=    9e+06 Transitions= 1.31e+08 Memory=   480.749	t=     32.9 R=   3e+05
+Depth=      35 States=    1e+07 Transitions= 1.47e+08 Memory=   517.761	t=       37 R=   3e+05
+Depth=      35 States=  1.1e+07 Transitions= 1.62e+08 Memory=   557.995	t=     40.6 R=   3e+05
+Depth=      35 States=  1.2e+07 Transitions= 1.77e+08 Memory=   602.233	t=     44.4 R=   3e+05
+Depth=      35 States=  1.3e+07 Transitions= 1.91e+08 Memory=   639.831	t=     47.9 R=   3e+05
+Depth=      35 States=  1.4e+07 Transitions= 2.06e+08 Memory=   675.378	t=       52 R=   3e+05
+Depth=      35 States=  1.5e+07 Transitions= 2.22e+08 Memory=   712.780	t=       56 R=   3e+05
+Depth=      35 States=  1.6e+07 Transitions= 2.37e+08 Memory=   750.182	t=       60 R=   3e+05
+Depth=      35 States=  1.7e+07 Transitions= 2.53e+08 Memory=   789.050	t=       64 R=   3e+05
+Depth=      35 States=  1.8e+07 Transitions= 2.68e+08 Memory=   829.675	t=     67.8 R=   3e+05
+Depth=      35 States=  1.9e+07 Transitions= 2.84e+08 Memory=   865.807	t=     72.1 R=   3e+05
+Depth=      35 States=    2e+07 Transitions= 2.99e+08 Memory=   905.065	t=     76.2 R=   3e+05
+
+(Spin Version 6.5.2 -- 6 December 2019)
+
+Full statespace search for:
+	never claim         	+ (live)
+	assertion violations	+ (if within scope of claim)
+	acceptance   cycles 	+ (fairness enabled)
+	invalid end states	- (disabled by never claim)
+
+State-vector 164 byte, depth reached 35, errors: 0
+  4639923 states, stored (2.01346e+07 visited)
+2.8102292e+08 states, matched
+3.0115748e+08 transitions (= visited+matched)
+        0 atomic steps
+hash conflicts:  12906134 (resolved)
+
+Stats on memory usage (in Megabytes):
+  849.595	equivalent memory usage for states (stored*(State-vector + overhead))
+  781.652	actual memory usage for states (compression: 92.00%)
+         	state-vector as stored = 149 byte + 28 byte overhead
+  128.000	memory used for hash table (-w24)
+    0.002	memory used for DFS stack (-m36)
+    1.272	memory lost to fragmentation
+  908.386	total actual memory usage
+
+
+unreached in proctype Env
+	paxos.pml:619, state 275, "-end-"
+	(1 of 275 states)
+unreached in proctype Net
+	paxos.pml:627, state 14692, "-end-"
+	(1 of 14692 states)
+unreached in claim live
+	_spin_nvr.tmp:22, state 31, "-end-"
+	(1 of 31 states)
+
+pan: elapsed time 76.8 seconds
+pan: rate 262237.11 states/second
+run_capped: finished wall=76.9s peak_rss=0.98GB cap=6GB limit=600s
+# exit status: 0

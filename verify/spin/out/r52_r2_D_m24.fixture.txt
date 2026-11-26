@@ -1,0 +1,6 @@
+init r52_r2_D_m24 v1 - -
+timer 0 0 0
+deliver 1 0 1 0
+deliver 2 1 0 0
+deliver 3 0 0 0
+deliver 4 3 0 1

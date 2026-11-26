@@ -1,0 +1,28 @@
+EQUIV_C records=211 timer_events=1 delivery_events=210 status_ok=211 status_other=0 two_successor_records=26 roundtrip_ok=211 roundtrip_fail=0
+Process 68435 is not debuggable. Due to security restrictions, leaks can only show or save contents of readonly memory of restricted processes.
+
+Process:         equiv_C1_plain [68435]
+Path:            /Users/USER/Downloads/*/equiv_C1_plain
+Load Address:    0x100794000
+Identifier:      equiv_C1_plain
+Version:         0
+Code Type:       ARM64
+Platform:        macOS
+Parent Process:  leaks [68434]
+Target Type:     live task
+
+Date/Time:       2026-11-25 23:27:28.872 -0500
+Launch Time:     2026-11-25 23:27:28.800 -0500
+OS Version:      macOS 27.2.1 (26B131)
+Report Version:  7
+Analysis Tool:   /usr/bin/leaks
+
+Physical footprint:         2880K
+Physical footprint (peak):  2880K
+Idle exit:                  untracked
+----
+
+leaks Report Version: 4.0, multi-line stacks
+Process 68435: 183 nodes malloced for 15 KB
+Process 68435: 0 leaks for 0 total leaked bytes.
+

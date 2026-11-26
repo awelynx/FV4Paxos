@@ -1,0 +1,211 @@
+date: 2026-11-26T04:37:58Z  mode: small  large scenarios: S2b S1b S2c
+go: go version go1.25.1 darwin/arm64
+commit: 06596fb9cdf0b0f6ec3e90125321fb6956b7719b (yuxuan/part-c-verify)
+frozen dirs dirty (expect empty): 
+sha256 server.go:           93ff4b5aa0c992d9d1480e1c929b7becc8e06ac01d57feee526d3c8331d17e8c
+sha256 server_k1.go:        4e82789949ebb5478540b8b7501cb5ee562c3b4a107f41452d88722711ab7de7
+sha256 monitor.go:          e7f99d34c03331c8edc5f4965c04012a1146178314f9f9aa0880cc6c67cbf142
+sha256 search_driver.go:    36ab2734be0d68c450adc32b0a7f4af3a0fac20c4d0c445dbb9f33f14bed083c
+sha256 monitor_selftest.go: cb36b6cc8f22140d119948e106bcf0e08aa7f76f81311a0e2910a2c09924b83e
+== mutant diff (original vs K1) ==
+172c172
+< 			if cur.proposer.SuccessCount >= (total/2)+1 {
+---
+> 			if cur.proposer.SuccessCount >= (total/2) {
+237c237
+< 			if cur.proposer.SuccessCount >= (total/2)+1 {
+---
+> 			if cur.proposer.SuccessCount >= (total/2) {
+== 0. monitor self-test (synthetic observations) and the stale-AcceptRequest test ==
+MON SELFTEST synthetic cases=25 (must-stay-silent=7 must-fire=18) failed=false
+--- PASS: TestMonitorSelf (0.00s)
+MON STALE step 1: accept-request s1->s2 (sid=1 N=1 V=v1) -> emitted [accept-response s2->s1 (sid=1 ok=true Np=0)], alarms []
+MON STALE step 2: prepare s3->s2 (sid=1 N=2) -> emitted [promise s2->s3 (sid=1 ok=true Np=1 Na=1 Va=v1)], alarms []
+MON STALE step 3: accept-request s1->s2 (sid=1 N=1 V=v1) -> emitted [accept-response s2->s1 (sid=1 ok=false Np=2)], alarms []
+MON STALE votes afterwards: {(s2,1,"v1")} alarms_total=0
+--- PASS: TestMonitorStaleAcceptRequest (0.00s)
+ok  	coms4113/hw5/pkg/paxos	0.061s
+exit=0
+== 1. unmodified code, small scenarios, one process each ==
+== scenario S3 (direct) ==
+MON S3/protocol-only FINISHED states=23 edges=33 max_depth=11 max_frontier=3 max_pending=5 zero_successor_deliveries=0 time=0.00s peak_rss=6MB mode=lean (hashed visited set only)
+MON S3/protocol-only pilot check: states MATCHES pilot 23, edges MATCHES pilot 33
+MON S3/protocol-only terminal states: total=3 by_number_of_learned_nodes: 0=2 1=0 2=1 3=0
+MON S3/with-history FINISHED states=23 edges=33 max_depth=11 max_frontier=3 max_pending=5 zero_successor_deliveries=0 time=0.00s peak_rss=6MB mode=full (parent indices and edge list kept)
+MON S3/with-history projection: protocol_states=23 (MATCHES pilot 23) protocol_edges=33 (MATCHES pilot 33) distinct_monitor_histories=9
+MON S3/with-history terminal states: total=3 by_number_of_learned_nodes: 0=2 1=0 2=1 3=0
+MON S3 projection cross-check against the separate protocol-only search: states 23 vs 23, edges 33 vs 33: true
+MON S3/with-history alarm_edges=0
+MON S3/with-history ALARMS: none (Q2a Q2b Q3 Q4 Q5a Q5b accept-evidence-mismatch H1 H2 H3)
+MON S3/with-history W1 shortest example (7 events): timer s1; prepare s1->s1; promise s1->s1; prepare s1->s2; promise s2->s1 #0/2; accept-request s1->s1; accept-request s1->s2
+MON S3/with-history W2 shortest example (10 events): timer s1; prepare s1->s1; promise s1->s1; prepare s1->s2; promise s2->s1 #0/2; accept-request s1->s1; accept-response s1->s1; accept-request s1->s2; accept-response s2->s1 #0/2; decide s1->s1
+MON S3/with-history W3 shortest example: after 4 events the next delivery has two successors: timer s1; prepare s1->s1; promise s1->s1; prepare s1->s2
+MON S3/with-history W9 shortest example (11 events): timer s1; prepare s1->s1; promise s1->s1; prepare s1->s2; promise s2->s1 #0/2; accept-request s1->s1; accept-response s1->s1; accept-request s1->s2; accept-response s2->s1 #0/2; decide s1->s1; decide s1->s2
+MON S3/with-history PROGRESS   shortest example (5 events; before the last event: any_time_timers_used=[0 0 0] drop_used=0): timer s1; prepare s1->s1; promise s1->s1; prepare s1->s2; promise s2->s1 #1/2
+MON S3 process peak_rss=6MB
+--- PASS: TestMonitorSearch (0.00s)
+ok  	coms4113/hw5/pkg/paxos	0.063s
+exit=0
+== scenario S3d (direct) ==
+MON S3d/protocol-only FINISHED states=37 edges=56 max_depth=11 max_frontier=5 max_pending=5 zero_successor_deliveries=0 time=0.00s peak_rss=6MB mode=lean (hashed visited set only)
+MON S3d/protocol-only pilot check: states MATCHES pilot 37, edges MATCHES pilot 56
+MON S3d/protocol-only terminal states: total=8 by_number_of_learned_nodes: 0=6 1=1 2=1 3=0
+MON S3d/with-history FINISHED states=37 edges=56 max_depth=11 max_frontier=5 max_pending=5 zero_successor_deliveries=0 time=0.00s peak_rss=6MB mode=full (parent indices and edge list kept)
+MON S3d/with-history projection: protocol_states=37 (MATCHES pilot 37) protocol_edges=56 (MATCHES pilot 56) distinct_monitor_histories=9
+MON S3d/with-history terminal states: total=8 by_number_of_learned_nodes: 0=6 1=1 2=1 3=0
+MON S3d projection cross-check against the separate protocol-only search: states 37 vs 37, edges 56 vs 56: true
+MON S3d/with-history alarm_edges=0
+MON S3d/with-history ALARMS: none (Q2a Q2b Q3 Q4 Q5a Q5b accept-evidence-mismatch H1 H2 H3)
+MON S3d/with-history W1 shortest example (7 events): timer s1; prepare s1->s1; promise s1->s1; prepare s1->s2; promise s2->s1 #0/2; accept-request s1->s1; accept-request s1->s2
+MON S3d/with-history W2 shortest example (10 events): timer s1; prepare s1->s1; promise s1->s1; prepare s1->s2; promise s2->s1 #0/2; accept-request s1->s1; accept-response s1->s1; accept-request s1->s2; accept-response s2->s1 #0/2; decide s1->s1
+MON S3d/with-history W3 shortest example: after 4 events the next delivery has two successors: timer s1; prepare s1->s1; promise s1->s1; prepare s1->s2
+MON S3d/with-history W9 shortest example (11 events): timer s1; prepare s1->s1; promise s1->s1; prepare s1->s2; promise s2->s1 #0/2; accept-request s1->s1; accept-response s1->s1; accept-request s1->s2; accept-response s2->s1 #0/2; decide s1->s1; decide s1->s2
+MON S3d/with-history PROGRESS   shortest example (5 events; before the last event: any_time_timers_used=[0 0 0] drop_used=0): timer s1; prepare s1->s1; promise s1->s1; prepare s1->s2; promise s2->s1 #1/2
+MON S3d/with-history PROGRESS   shortest example (2 events; before the last event: any_time_timers_used=[0 0 0] drop_used=0): timer s1; DROP prepare s1->s2
+MON S3d process peak_rss=7MB
+--- PASS: TestMonitorSearch (0.00s)
+ok  	coms4113/hw5/pkg/paxos	0.058s
+exit=0
+== scenario S1c (direct) ==
+MON S1c/protocol-only FINISHED states=847 edges=2746 max_depth=16 max_frontier=171 max_pending=5 zero_successor_deliveries=0 time=0.01s peak_rss=12MB mode=lean (hashed visited set only)
+MON S1c/protocol-only pilot check: states MATCHES pilot 847, edges MATCHES pilot 2746
+MON S1c/protocol-only terminal states: total=1 by_number_of_learned_nodes: 0=0 1=0 2=0 3=1
+MON S1c/with-history FINISHED states=991 edges=3070 max_depth=16 max_frontier=201 max_pending=5 zero_successor_deliveries=0 time=0.02s peak_rss=14MB mode=full (parent indices and edge list kept)
+MON S1c/with-history projection: protocol_states=847 (MATCHES pilot 847) protocol_edges=2746 (MATCHES pilot 2746) distinct_monitor_histories=40
+MON S1c/with-history terminal states: total=4 by_number_of_learned_nodes: 0=0 1=0 2=0 3=4
+MON S1c projection cross-check against the separate protocol-only search: states 847 vs 847, edges 2746 vs 2746: true
+MON S1c/with-history alarm_edges=0
+MON S1c/with-history ALARMS: none (Q2a Q2b Q3 Q4 Q5a Q5b accept-evidence-mismatch H1 H2 H3)
+MON S1c/with-history W1 shortest example (0 events): 
+MON S1c/with-history W2 shortest example (0 events): 
+MON S1c/with-history W3 shortest example: after 4 events the next delivery has two successors: timer s1; prepare s1->s1; promise s1->s1; prepare s1->s3
+MON S1c/with-history W9 shortest example (0 events): 
+MON S1c process peak_rss=14MB
+--- PASS: TestMonitorSearch (0.06s)
+ok  	coms4113/hw5/pkg/paxos	0.121s
+exit=0
+== scenario S0 (direct) ==
+MON S0/protocol-only FINISHED states=883 edges=2842 max_depth=16 max_frontier=180 max_pending=5 zero_successor_deliveries=0 time=0.01s peak_rss=12MB mode=lean (hashed visited set only)
+MON S0/protocol-only pilot check: states MATCHES pilot 883, edges MATCHES pilot 2842
+MON S0/protocol-only terminal states: total=1 by_number_of_learned_nodes: 0=0 1=0 2=0 3=1
+MON S0/with-history FINISHED states=883 edges=2842 max_depth=16 max_frontier=180 max_pending=5 zero_successor_deliveries=0 time=0.02s peak_rss=13MB mode=full (parent indices and edge list kept)
+MON S0/with-history projection: protocol_states=883 (MATCHES pilot 883) protocol_edges=2842 (MATCHES pilot 2842) distinct_monitor_histories=38
+MON S0/with-history terminal states: total=1 by_number_of_learned_nodes: 0=0 1=0 2=0 3=1
+MON S0 projection cross-check against the separate protocol-only search: states 883 vs 883, edges 2842 vs 2842: true
+MON S0/with-history alarm_edges=0
+MON S0/with-history ALARMS: none (Q2a Q2b Q3 Q4 Q5a Q5b accept-evidence-mismatch H1 H2 H3)
+MON S0/with-history W1 shortest example (7 events): timer s1; prepare s1->s1; promise s1->s1; prepare s1->s3; promise s3->s1 #0/2; accept-request s1->s3; accept-request s1->s1
+MON S0/with-history W2 shortest example (10 events): timer s1; prepare s1->s1; promise s1->s1; prepare s1->s3; promise s3->s1 #0/2; accept-request s1->s3; accept-response s3->s1; accept-request s1->s2; accept-response s2->s1 #0/2; decide s1->s3
+MON S0/with-history W3 shortest example: after 4 events the next delivery has two successors: timer s1; prepare s1->s1; promise s1->s1; prepare s1->s3
+MON S0/with-history W9 shortest example (11 events): timer s1; prepare s1->s1; promise s1->s1; prepare s1->s3; promise s3->s1 #0/2; accept-request s1->s3; accept-response s3->s1; accept-request s1->s2; accept-response s2->s1 #0/2; decide s1->s1; decide s1->s2
+MON S0/with-history W10 shortest example (10 events): timer s1; prepare s1->s1; promise s1->s1; prepare s1->s3; promise s3->s1 #0/2; accept-request s1->s3; accept-response s3->s1; accept-request s1->s2; accept-response s2->s1 #0/2; decide s1->s1
+MON S0 process peak_rss=13MB
+--- PASS: TestMonitorSearch (0.03s)
+ok  	coms4113/hw5/pkg/paxos	0.096s
+exit=0
+== scenario S3r (direct) ==
+MON S3r/protocol-only FINISHED states=1114 edges=2989 max_depth=22 max_frontier=112 max_pending=10 zero_successor_deliveries=0 time=0.01s peak_rss=11MB mode=lean (hashed visited set only)
+MON S3r/protocol-only pilot check: states MATCHES pilot 1114, edges MATCHES pilot 2989
+MON S3r/protocol-only terminal states: total=19 by_number_of_learned_nodes: 0=12 1=0 2=7 3=0
+MON S3r/with-history FINISHED states=1154 edges=3061 max_depth=22 max_frontier=112 max_pending=10 zero_successor_deliveries=0 time=0.02s peak_rss=13MB mode=full (parent indices and edge list kept)
+MON S3r/with-history projection: protocol_states=1114 (MATCHES pilot 1114) protocol_edges=2989 (MATCHES pilot 2989) distinct_monitor_histories=82
+MON S3r/with-history terminal states: total=23 by_number_of_learned_nodes: 0=14 1=0 2=9 3=0
+MON S3r projection cross-check against the separate protocol-only search: states 1114 vs 1114, edges 2989 vs 2989: true
+MON S3r/with-history alarm_edges=0
+MON S3r/with-history ALARMS: none (Q2a Q2b Q3 Q4 Q5a Q5b accept-evidence-mismatch H1 H2 H3)
+MON S3r/with-history W1 shortest example (7 events): timer s1; prepare s1->s1; promise s1->s1; prepare s1->s2; promise s2->s1 #0/2; accept-request s1->s1; accept-request s1->s2
+MON S3r/with-history W2 shortest example (10 events): timer s1; prepare s1->s1; promise s1->s1; prepare s1->s2; promise s2->s1 #0/2; accept-request s1->s1; accept-response s1->s1; accept-request s1->s2; accept-response s2->s1 #0/2; decide s1->s1
+MON S3r/with-history W3 shortest example: after 4 events the next delivery has two successors: timer s1; prepare s1->s1; promise s1->s1; prepare s1->s2
+MON S3r/with-history W6 shortest example (4 events): timer s1; prepare s1->s1; timer s1; promise s1->s1
+MON S3r/with-history W9 shortest example (11 events): timer s1; prepare s1->s1; promise s1->s1; prepare s1->s2; promise s2->s1 #0/2; accept-request s1->s1; accept-response s1->s1; accept-request s1->s2; accept-response s2->s1 #0/2; decide s1->s1; decide s1->s2
+MON S3r/with-history PROGRESS   shortest example (6 events; before the last event: any_time_timers_used=[2 0 0] drop_used=0): timer s1; timer s1; prepare s1->s1; promise s1->s1; prepare s1->s2; promise s2->s1 #1/2
+MON S3r/with-history PROGRESS   shortest example (3 events; before the last event: any_time_timers_used=[1 0 0] drop_used=0): timer s1; prepare s1->s2; timer s1
+MON S3r/with-history PROGRESS   shortest example (3 events; before the last event: any_time_timers_used=[2 0 0] drop_used=0): timer s1; timer s1; prepare s1->s1
+MON S3r process peak_rss=13MB
+--- PASS: TestMonitorSearch (0.03s)
+ok  	coms4113/hw5/pkg/paxos	0.093s
+exit=0
+== scenario S1a (direct) ==
+MON S1a/protocol-only FINISHED states=24676 edges=121270 max_depth=17 max_frontier=5247 max_pending=6 zero_successor_deliveries=0 time=0.40s peak_rss=23MB mode=lean (hashed visited set only)
+MON S1a/protocol-only pilot check: states MATCHES pilot 24676, edges MATCHES pilot 121270
+MON S1a/protocol-only terminal states: total=32 by_number_of_learned_nodes: 0=20 1=0 2=4 3=8
+MON S1a/with-history FINISHED states=24676 edges=121270 max_depth=17 max_frontier=5247 max_pending=6 zero_successor_deliveries=0 time=0.51s peak_rss=50MB mode=full (parent indices and edge list kept)
+MON S1a/with-history projection: protocol_states=24676 (MATCHES pilot 24676) protocol_edges=121270 (MATCHES pilot 121270) distinct_monitor_histories=38
+MON S1a/with-history terminal states: total=32 by_number_of_learned_nodes: 0=20 1=0 2=4 3=8
+MON S1a projection cross-check against the separate protocol-only search: states 24676 vs 24676, edges 121270 vs 121270: true
+MON S1a/with-history alarm_edges=0
+MON S1a/with-history ALARMS: none (Q2a Q2b Q3 Q4 Q5a Q5b accept-evidence-mismatch H1 H2 H3)
+MON S1a/with-history W1 shortest example (7 events): timer s1; prepare s1->s1; promise s1->s1; prepare s1->s3; promise s3->s1 #0/2; accept-request s1->s3; accept-request s1->s1
+MON S1a/with-history W2 shortest example (10 events): timer s1; prepare s1->s1; promise s1->s1; prepare s1->s3; promise s3->s1 #0/2; accept-request s1->s3; accept-response s3->s1; accept-request s1->s2; accept-response s2->s1 #0/2; decide s1->s3
+MON S1a/with-history W3 shortest example: after 4 events the next delivery has two successors: timer s1; prepare s1->s1; promise s1->s1; prepare s1->s3
+MON S1a/with-history W5 shortest example (4 events): timer s1; prepare s1->s2; DUP promise s2->s1; promise s2->s1
+MON S1a/with-history W9 shortest example (11 events): timer s1; prepare s1->s1; promise s1->s1; prepare s1->s3; promise s3->s1 #0/2; accept-request s1->s3; accept-response s3->s1; accept-request s1->s2; accept-response s2->s1 #0/2; decide s1->s1; decide s1->s2
+MON S1a/with-history W10 shortest example (10 events): timer s1; prepare s1->s1; promise s1->s1; prepare s1->s3; promise s3->s1 #0/2; accept-request s1->s3; accept-response s3->s1; accept-request s1->s2; accept-response s2->s1 #0/2; decide s1->s1
+MON S1a process peak_rss=50MB
+--- PASS: TestMonitorSearch (0.90s)
+ok  	coms4113/hw5/pkg/paxos	0.959s
+exit=0
+== scenario S2a (direct) ==
+MON S2a/protocol-only FINISHED states=152462 edges=796736 max_depth=23 max_frontier=26790 max_pending=8 zero_successor_deliveries=0 time=3.02s peak_rss=81MB mode=lean (hashed visited set only)
+MON S2a/protocol-only pilot check: states DIFFERS from pilot 152460, edges DIFFERS from pilot 796734
+MON S2a/protocol-only terminal states: total=4 by_number_of_learned_nodes: 0=0 1=0 2=0 3=4
+MON S2a/with-history FINISHED states=152462 edges=796736 max_depth=23 max_frontier=26790 max_pending=8 zero_successor_deliveries=0 time=4.31s peak_rss=222MB mode=full (parent indices and edge list kept)
+MON S2a/with-history projection: protocol_states=152462 (DIFFERS from pilot 152460) protocol_edges=796736 (DIFFERS from pilot 796734) distinct_monitor_histories=75
+MON S2a/with-history terminal states: total=4 by_number_of_learned_nodes: 0=0 1=0 2=0 3=4
+MON S2a projection cross-check against the separate protocol-only search: states 152462 vs 152462, edges 796736 vs 796736: true
+MON S2a/with-history alarm_edges=0
+MON S2a/with-history ALARMS: none (Q2a Q2b Q3 Q4 Q5a Q5b accept-evidence-mismatch H1 H2 H3)
+MON S2a/with-history W1 shortest example (8 events): timer s1; timer s2; prepare s1->s1; promise s1->s1; prepare s1->s2; promise s2->s1 #0/2; accept-request s1->s3; accept-request s1->s1
+MON S2a/with-history W2 shortest example (11 events): timer s1; timer s2; prepare s1->s1; promise s1->s1; prepare s1->s2; promise s2->s1 #0/2; accept-request s1->s3; accept-response s3->s1; accept-request s1->s2; accept-response s2->s1 #0/2; decide s1->s3
+MON S2a/with-history W3 shortest example: after 5 events the next delivery has two successors: timer s1; timer s2; prepare s1->s1; promise s1->s1; prepare s1->s2
+MON S2a/with-history W9 shortest example (12 events): timer s1; timer s2; prepare s1->s1; promise s1->s1; prepare s1->s2; promise s2->s1 #0/2; accept-request s1->s3; accept-response s3->s1; accept-request s1->s2; accept-response s2->s1 #0/2; decide s1->s1; dec
+MON S2a/with-history W10 shortest example (11 events): timer s1; timer s2; prepare s1->s1; promise s1->s1; prepare s1->s2; promise s2->s1 #0/2; accept-request s1->s3; accept-response s3->s1; accept-request s1->s2; accept-response s2->s1 #0/2; decide s1->s1
+MON S2a process peak_rss=222MB
+--- PASS: TestMonitorSearch (7.33s)
+ok  	coms4113/hw5/pkg/paxos	7.393s
+exit=0
+== 2. calibration K1 (R04) on S0: both majority thresholds weakened ==
+MON S0/with-history FINISHED states=7927 edges=36217 max_depth=16 max_frontier=1693 max_pending=7 zero_successor_deliveries=0 time=0.21s peak_rss=23MB mode=full (parent indices and edge list kept)
+MON S0/with-history projection: protocol_states=7927 (DIFFERS from pilot 883) protocol_edges=36217 (DIFFERS from pilot 2842) distinct_monitor_histories=59
+MON S0/with-history terminal states: total=1 by_number_of_learned_nodes: 0=0 1=0 2=0 3=1
+MON S0/with-history alarm_edges=1098
+MON S0/with-history   alarm Q5a: 1011 edges
+MON S0/with-history   alarm Q5b: 87 edges
+MON S0/with-history FIRST ALARM at event 5 (BFS order: no alarm on a shorter path):
+MON K1 RESULT: alarm fired at event 5: Q5b
+MON K1 alarm edges at event 5: 9
+MON K1 planned path (timer s1; prepare s1->s1; promise s1->s1 #0/2; accept-request s1->s1; accept-response s1->s1 #0/2) is among the minimal alarms: true
+--- PASS: TestMonitorSearch (0.22s)
+ok  	coms4113/hw5/pkg/paxos	0.292s
+exit=0
+== 3. K1 counterexample as a tests/scenarios.txt fixture ==
+# K1 counterexample found by verify/monitor (BFS, shortest path to the first alarm).
+# Valid only on the K1 mutant verify/monitor/mutants/server_k1.go
+# (both majority thresholds (total/2)+1 weakened to (total/2)).
+# Format: see the header of tests/scenarios.txt.
+init k1 v1 - -
+timer 0 0 0
+deliver 1 0 0 0
+deliver 2 1 0 0
+deliver 3 2 2 0
+deliver 4 3 0 0
+
+# The equally short variant predicted in the experiment plan (everything through s1).
+init k1_planned v1 - -
+timer 0 0 0
+deliver 1 0 0 0
+deliver 2 1 0 0
+deliver 3 2 0 0
+deliver 4 3 0 0
+-- replay on the K1 mutant with the existing driver tests/go_oracle_test.go --
+trace lines: 107  exit=0
+phase=decide successor lines in the trace: 2
+-- same fixture on the UNMODIFIED code (expected to be rejected: the path does not exist) --
+--- FAIL: TestPaxosTranslationTrace (0.00s)
+panic: runtime error: index out of range [2] with length 0 [recovered, repanicked]
+FAIL	coms4113/hw5/pkg/paxos	0.078s
+FAIL
+exit=1
+phase=decide lines on unmodified code: 0
+== frozen dirs after the run (expect empty) ==
+done; logs in verify/monitor/out/

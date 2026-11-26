@@ -1,0 +1,2 @@
+r22_sliced_k2                PASS               57.09s    3188 MB  ** 0 of 1451 failed (1 iterations)
+summary: verify/cbmc/logs/summary.tsv

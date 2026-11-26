@@ -1,0 +1,6 @@
+model steps expected: 79 (prefix 19 + 3 x cycle 20); Go steps replayed: 79
+go test verdict line present ('ok'): True
+steps whose Go successor state differs from the model: 0
+Go successor states with agreedValue != nil: 0
+per-cycle shift taken from the model: ballots +1, s1 sessions +1, s2 sessions +1
+RESULT: path reproduced on the Go handlers for all replayed steps, nobody learned

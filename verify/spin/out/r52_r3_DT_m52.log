@@ -1,0 +1,70 @@
+# run: r52_r3_DT_m52
+# generate: spin -o2 -a -DLIVE -DDUMP -DRETRIES=3 -DPREM_A2 paxos.pml
+# compile:  cc -O2 -w -DMEMLIM=4096 -DNOREDUCE  -o pan pan.c
+# execute:  python3 verify/tools/run_capped.py --mem-gb 6 --time-s 600 -- ./pan -a -f -m52
+# binary reused from run r52_r3_DT_m24 (identical generate/compile commands)
+error: max search depth too small
+Depth=      51 States=    1e+06 Transitions= 8.36e+06 Memory=   169.616	t=     2.32 R=   4e+05
+Depth=      51 States=    2e+06 Transitions=  1.9e+07 Memory=   203.307	t=     5.35 R=   4e+05
+Depth=      51 States=    3e+06 Transitions= 2.87e+07 Memory=   235.925	t=     8.21 R=   4e+05
+Depth=      51 States=    4e+06 Transitions= 3.84e+07 Memory=   271.179	t=     10.9 R=   4e+05
+Depth=      51 States=    5e+06 Transitions= 4.82e+07 Memory=   302.819	t=     13.9 R=   4e+05
+Depth=      51 States=    6e+06 Transitions= 5.83e+07 Memory=   334.557	t=     16.9 R=   4e+05
+Depth=      51 States=    7e+06 Transitions= 6.88e+07 Memory=   366.979	t=     19.9 R=   4e+05
+Depth=      51 States=    8e+06 Transitions= 8.01e+07 Memory=   399.206	t=     23.2 R=   3e+05
+Depth=      51 States=    9e+06 Transitions= 9.13e+07 Memory=   432.116	t=     26.5 R=   3e+05
+Depth=      51 States=    1e+07 Transitions= 1.03e+08 Memory=   462.780	t=     29.8 R=   3e+05
+Depth=      51 States=  1.1e+07 Transitions= 1.14e+08 Memory=   492.565	t=     33.4 R=   3e+05
+Depth=      51 States=  1.2e+07 Transitions= 1.24e+08 Memory=   527.331	t=     36.1 R=   3e+05
+Depth=      51 States=  1.3e+07 Transitions= 1.34e+08 Memory=   559.460	t=     39.1 R=   3e+05
+Depth=      51 States=  1.4e+07 Transitions= 1.44e+08 Memory=   591.003	t=     42.1 R=   3e+05
+Depth=      51 States=  1.5e+07 Transitions= 1.55e+08 Memory=   624.596	t=     45.4 R=   3e+05
+Depth=      51 States=  1.6e+07 Transitions= 1.67e+08 Memory=   655.163	t=     48.7 R=   3e+05
+Depth=      51 States=  1.7e+07 Transitions= 1.78e+08 Memory=   686.218	t=     52.1 R=   3e+05
+Depth=      51 States=  1.8e+07 Transitions= 1.88e+08 Memory=   718.737	t=     54.9 R=   3e+05
+Depth=      51 States=  1.9e+07 Transitions= 1.99e+08 Memory=   753.210	t=     58.1 R=   3e+05
+Depth=      51 States=    2e+07 Transitions=  2.1e+08 Memory=   785.143	t=     61.2 R=   3e+05
+Depth=      51 States=  2.1e+07 Transitions= 2.21e+08 Memory=   820.593	t=     64.3 R=   3e+05
+Depth=      51 States=  2.2e+07 Transitions= 2.33e+08 Memory=   856.432	t=     67.6 R=   3e+05
+Depth=      51 States=  2.3e+07 Transitions= 2.44e+08 Memory=   886.901	t=     70.8 R=   3e+05
+Depth=      51 States=  2.4e+07 Transitions= 2.54e+08 Memory=   916.686	t=     74.1 R=   3e+05
+Depth=      51 States=  2.5e+07 Transitions= 2.66e+08 Memory=   948.132	t=     77.4 R=   3e+05
+Depth=      51 States=  2.6e+07 Transitions= 2.76e+08 Memory=   980.065	t=     80.6 R=   3e+05
+Depth=      51 States=  2.7e+07 Transitions= 2.88e+08 Memory=  1012.682	t=     83.9 R=   3e+05
+Depth=      51 States=  2.8e+07 Transitions= 2.99e+08 Memory=  1044.909	t=     87.4 R=   3e+05
+Depth=      51 States=  2.9e+07 Transitions=  3.1e+08 Memory=  1073.132	t=     90.8 R=   3e+05
+pan:1: acceptance cycle (at depth 42)
+pan: wrote paxos.pml.trail
+
+(Spin Version 6.5.2 -- 6 December 2019)
+Warning: Search not completed
+
+Full statespace search for:
+	never claim         	+ (live)
+	assertion violations	+ (if within scope of claim)
+	acceptance   cycles 	+ (fairness enabled)
+	invalid end states	- (disabled by never claim)
+
+State-vector 164 byte, depth reached 51, errors: 1
+  5783074 states, stored (2.99364e+07 visited)
+2.8970775e+08 states, matched
+3.1964412e+08 transitions (= visited+matched)
+        0 atomic steps
+hash conflicts:  20745578 (resolved)
+
+Stats on memory usage (in Megabytes):
+ 1058.912	equivalent memory usage for states (stored*(State-vector + overhead))
+  974.010	actual memory usage for states (compression: 91.98%)
+         	state-vector as stored = 149 byte + 28 byte overhead
+  128.000	memory used for hash table (-w24)
+    0.003	memory used for DFS stack (-m52)
+    1.543	memory lost to fragmentation
+ 1100.475	total actual memory usage
+
+
+
+pan: elapsed time 93.6 seconds
+pan: rate 319764.69 states/second
+run_capped: finished wall=93.7s peak_rss=1.19GB cap=6GB limit=600s
+# exit status: 0
+# trail: out/r52_r3_DT_m52.trail (replay: tools/replay.sh)

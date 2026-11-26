@@ -1,0 +1,55 @@
+MISMATCH 1 of K5 (REC 11): go_successors=2 c_successors=1 c_status=PAXOS_OK go_only=1 c_only=0
+  STATE me=0 np=1 na=0 va=nil agreed=nil n=1 phase=propose max=0 value=s:v1 success=1 responses=1 bits=100 session=1 initial=s:v1 timer=true
+  EVENT MSG PRS s3 s1 1 true 0 0 nil
+  GO SUCCESSORS 2 nil=false
+  GO [0] SUCC me=0 np=1 na=0 va=nil agreed=nil n=1 phase=accept max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+  GO [0] OUT 3
+  GO [0]   MSG ARQ s1 s1 1 1 s:v1
+  GO [0]   MSG ARQ s1 s2 1 1 s:v1
+  GO [0]   MSG ARQ s1 s3 1 1 s:v1
+  GO [1] SUCC me=0 np=1 na=0 va=nil agreed=nil n=1 phase=propose max=0 value=s:v1 success=2 responses=2 bits=101 session=1 initial=s:v1 timer=true
+  GO [1] OUT 0
+  C  SUCCESSORS 1 nil=false
+  C  [0] SUCC me=0 np=1 na=0 va=nil agreed=nil n=1 phase=accept max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+  C  [0] OUT 3
+  C  [0]   MSG ARQ s1 s1 1 1 s:v1
+  C  [0]   MSG ARQ s1 s2 1 1 s:v1
+  C  [0]   MSG ARQ s1 s3 1 1 s:v1
+MISMATCH 2 of K5 (REC 12): go_successors=2 c_successors=1 c_status=PAXOS_OK go_only=1 c_only=0
+  STATE me=0 np=1 na=0 va=nil agreed=nil n=1 phase=propose max=0 value=s:v1 success=1 responses=1 bits=100 session=1 initial=s:v1 timer=true
+  EVENT MSG PRS s2 s1 1 true 0 0 nil
+  GO SUCCESSORS 2 nil=false
+  GO [0] SUCC me=0 np=1 na=0 va=nil agreed=nil n=1 phase=accept max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+  GO [0] OUT 3
+  GO [0]   MSG ARQ s1 s1 1 1 s:v1
+  GO [0]   MSG ARQ s1 s2 1 1 s:v1
+  GO [0]   MSG ARQ s1 s3 1 1 s:v1
+  GO [1] SUCC me=0 np=1 na=0 va=nil agreed=nil n=1 phase=propose max=0 value=s:v1 success=2 responses=2 bits=110 session=1 initial=s:v1 timer=true
+  GO [1] OUT 0
+  C  SUCCESSORS 1 nil=false
+  C  [0] SUCC me=0 np=1 na=0 va=nil agreed=nil n=1 phase=accept max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+  C  [0] OUT 3
+  C  [0]   MSG ARQ s1 s1 1 1 s:v1
+  C  [0]   MSG ARQ s1 s2 1 1 s:v1
+  C  [0]   MSG ARQ s1 s3 1 1 s:v1
+MISMATCH 3 of K5 (REC 13): go_successors=2 c_successors=1 c_status=PAXOS_OK go_only=1 c_only=0
+  STATE me=0 np=1 na=0 va=nil agreed=nil n=1 phase=propose max=0 value=s:v1 success=1 responses=1 bits=010 session=1 initial=s:v1 timer=true
+  EVENT MSG PRS s1 s1 1 true 0 0 nil
+  GO SUCCESSORS 2 nil=false
+  GO [0] SUCC me=0 np=1 na=0 va=nil agreed=nil n=1 phase=accept max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+  GO [0] OUT 3
+  GO [0]   MSG ARQ s1 s1 1 1 s:v1
+  GO [0]   MSG ARQ s1 s2 1 1 s:v1
+  GO [0]   MSG ARQ s1 s3 1 1 s:v1
+  GO [1] SUCC me=0 np=1 na=0 va=nil agreed=nil n=1 phase=propose max=0 value=s:v1 success=2 responses=2 bits=110 session=1 initial=s:v1 timer=true
+  GO [1] OUT 0
+  C  SUCCESSORS 1 nil=false
+  C  [0] SUCC me=0 np=1 na=0 va=nil agreed=nil n=1 phase=accept max=0 value=s:v1 success=0 responses=0 bits=000 session=1 initial=s:v1 timer=true
+  C  [0] OUT 3
+  C  [0]   MSG ARQ s1 s1 1 1 s:v1
+  C  [0]   MSG ARQ s1 s2 1 1 s:v1
+  C  [0]   MSG ARQ s1 s3 1 1 s:v1
+COMPARE label=K5 records=211 input_lines_equal=211 c_status_ok=211 set_equal=185 ordered_equal=185 multiset_equal=185 nil_flag_equal=211 mismatching_records=26
+COMPARE_DIRECTIONS label=K5 go_successors_missing_in_c=26 (in 26 records) c_successors_missing_in_go=0 (in 0 records)
+COMPARE_TOTALS label=K5 go_successors=237 c_successors=211 go_two_successor_records=26 c_two_successor_records=0
+COMPARE_MISMATCH_KINDS label=K5 status_not_ok=0 successor_count_differs=26 same_count_node_state_differs=0 same_count_same_node_states_outbox_differs=0 first_ids=11,12,13,14,15,16,22,23,61,63

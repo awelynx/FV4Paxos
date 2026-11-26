@@ -1,0 +1,40 @@
+# run: r52_r3_DW_exh_m36
+# generate: spin -o2 -a -DLIVE -DDUMP -DRETRIES=3 -DPREM_A3 -DGOAL_EXH paxos.pml
+# compile:  cc -O2 -w -DMEMLIM=4096 -DNOREDUCE  -o pan pan.c
+# execute:  python3 verify/tools/run_capped.py --mem-gb 6 --time-s 600 -- ./pan -a -f -m36
+# binary reused from run r52_r3_DW_exh_m24 (identical generate/compile commands)
+error: max search depth too small
+pan:1: acceptance cycle (at depth 28)
+pan: wrote paxos.pml.trail
+
+(Spin Version 6.5.2 -- 6 December 2019)
+Warning: Search not completed
+
+Full statespace search for:
+	never claim         	+ (live)
+	assertion violations	+ (if within scope of claim)
+	acceptance   cycles 	+ (fairness enabled)
+	invalid end states	- (disabled by never claim)
+
+State-vector 164 byte, depth reached 35, errors: 1
+    76663 states, stored (327980 visited)
+  1862377 states, matched
+  2190357 transitions (= visited+matched)
+        0 atomic steps
+hash conflicts:      1954 (resolved)
+
+Stats on memory usage (in Megabytes):
+   14.037	equivalent memory usage for states (stored*(State-vector + overhead))
+   13.485	actual memory usage for states (compression: 96.07%)
+         	state-vector as stored = 156 byte + 28 byte overhead
+  128.000	memory used for hash table (-w24)
+    0.002	memory used for DFS stack (-m36)
+  141.296	total actual memory usage
+
+
+
+pan: elapsed time 0.62 seconds
+pan: rate    529000 states/second
+run_capped: finished wall=0.9s peak_rss=0.14GB cap=6GB limit=600s
+# exit status: 0
+# trail: out/r52_r3_DW_exh_m36.trail (replay: tools/replay.sh)

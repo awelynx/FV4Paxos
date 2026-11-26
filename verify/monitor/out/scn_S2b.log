@@ -1,0 +1,54 @@
+=== RUN   TestMonitorSearch
+MON mode=clean monitor_quorum=2
+MON S2b scenario: init=[v1 v2 <nil>] prefix_timers=[0] any_time_timers=[0 1 0] s2_guard=true dup=0 drop=0 isolate_s3=false from_S0_terminal=false lean=true
+MON S2b/with-history progress: depth=1 states=2 edges=1 next_frontier=1 elapsed=0s peak_rss=6MB
+MON S2b/with-history progress: depth=2 states=5 edges=4 next_frontier=3 elapsed=0s peak_rss=6MB
+MON S2b/with-history progress: depth=3 states=11 edges=13 next_frontier=6 elapsed=0s peak_rss=6MB
+MON S2b/with-history progress: depth=4 states=18 edges=28 next_frontier=7 elapsed=0s peak_rss=6MB
+MON S2b/with-history progress: depth=5 states=27 edges=49 next_frontier=9 elapsed=0s peak_rss=6MB
+MON S2b/with-history progress: depth=6 states=42 edges=76 next_frontier=15 elapsed=0s peak_rss=6MB
+MON S2b/with-history progress: depth=7 states=73 edges=127 next_frontier=31 elapsed=0s peak_rss=6MB
+MON S2b/with-history progress: depth=8 states=136 edges=250 next_frontier=63 elapsed=0s peak_rss=7MB
+MON S2b/with-history progress: depth=9 states=276 edges=547 next_frontier=140 elapsed=0s peak_rss=9MB
+MON S2b/with-history progress: depth=10 states=651 edges=1359 next_frontier=375 elapsed=0s peak_rss=10MB
+MON S2b/with-history progress: depth=11 states=1590 edges=3710 next_frontier=939 elapsed=0s peak_rss=11MB
+MON S2b/with-history progress: depth=12 states=3623 edges=9726 next_frontier=2033 elapsed=0s peak_rss=15MB
+MON S2b/with-history progress: depth=13 states=7547 edges=22847 next_frontier=3924 elapsed=0s peak_rss=21MB
+MON S2b/with-history progress: depth=14 states=14617 edges=48272 next_frontier=7070 elapsed=0s peak_rss=29MB
+MON S2b/with-history progress: depth=15 states=26871 edges=94304 next_frontier=12254 elapsed=1s peak_rss=44MB
+MON S2b/with-history progress: depth=16 states=47588 edges=175092 next_frontier=20717 elapsed=1s peak_rss=70MB
+MON S2b/with-history progress: depth=17 states=81952 edges=314735 next_frontier=34364 elapsed=2s peak_rss=116MB
+MON S2b/with-history progress: depth=18 states=138112 edges=552616 next_frontier=56160 elapsed=4s peak_rss=186MB
+MON S2b/with-history progress: depth=19 states=227951 edges=950225 next_frontier=89839 elapsed=6s peak_rss=289MB
+MON S2b/with-history progress: depth=20 states=365273 edges=1593164 next_frontier=137322 elapsed=11s peak_rss=441MB
+MON S2b/with-history progress: depth=21 states=560051 edges=2571832 next_frontier=194778 elapsed=18s peak_rss=642MB
+MON S2b/with-history progress: depth=22 states=811020 edges=3933706 next_frontier=250969 elapsed=28s peak_rss=845MB
+MON S2b/with-history progress: depth=23 states=1101740 edges=5636906 next_frontier=290720 elapsed=41s peak_rss=1042MB
+MON S2b/with-history progress: depth=24 states=1400881 edges=7534879 next_frontier=299141 elapsed=55s peak_rss=1101MB
+MON S2b/with-history progress: depth=25 states=1667555 edges=9390731 next_frontier=266674 elapsed=69s peak_rss=1107MB
+MON S2b/with-history progress: depth=26 states=1865719 edges=10932313 next_frontier=198164 elapsed=79s peak_rss=1124MB
+MON S2b/with-history progress: depth=27 states=1982753 edges=11969615 next_frontier=117034 elapsed=85s peak_rss=1133MB
+MON S2b/with-history progress: depth=28 states=2034704 edges=12503062 next_frontier=51951 elapsed=88s peak_rss=1133MB
+MON S2b/with-history progress: depth=29 states=2050894 edges=12698885 next_frontier=16190 elapsed=89s peak_rss=1133MB
+MON S2b/with-history progress: depth=30 states=2054113 edges=12745821 next_frontier=3219 elapsed=89s peak_rss=1133MB
+MON S2b/with-history progress: depth=31 states=2054458 edges=12752172 next_frontier=345 elapsed=89s peak_rss=1133MB
+MON S2b/with-history progress: depth=32 states=2054471 edges=12752517 next_frontier=13 elapsed=89s peak_rss=1133MB
+MON S2b/with-history progress: depth=33 states=2054471 edges=12752517 next_frontier=0 elapsed=89s peak_rss=1133MB
+MON S2b/with-history FINISHED states=2054471 edges=12752517 max_depth=32 max_frontier=299141 max_pending=10 zero_successor_deliveries=0 time=89.10s peak_rss=1133MB mode=lean (hashed visited set only)
+MON S2b/with-history projection: protocol_states=1625357 (DIFFERS from pilot 1625356) protocol_edges=10412010 (DIFFERS from pilot 10412009) distinct_monitor_histories=1022
+MON S2b/with-history events: timer=799 deliver=12751718 duplicate=0 drop=0
+MON S2b/with-history terminal states: total=15 by_number_of_learned_nodes: 0=0 1=0 2=0 3=15
+MON S2b/with-history   terminal class x13 (first at depth 32): learned=3 s1:phase=decide,sid=1,N=1,ok=0/0 s2:phase=decide,sid=1,N=2,ok=0/0 any_time_timers_used=[0 1 0] dup=0 drop=0 undeliverable_pending=0
+MON S2b/with-history   terminal class x1 (first at depth 23): learned=3 s1:phase=decide,sid=1,N=1,ok=0/0 s2:phase=propose,sid=1,N=1,ok=0/3 any_time_timers_used=[0 1 0] dup=0 drop=0 undeliverable_pending=0
+MON S2b/with-history   terminal class x1 (first at depth 23): learned=3 s1:phase=decide,sid=1,N=1,ok=0/0 s2:phase=propose,sid=1,N=1,ok=1/3 any_time_timers_used=[0 1 0] dup=0 drop=0 undeliverable_pending=0
+MON S2b/with-history alarm_edges=0
+MON S2b/with-history ALARMS: none (Q2a Q2b Q3 Q4 Q5a Q5b accept-evidence-mismatch H1 H2 H3)
+MON S2b/with-history antecedents (edges): Q5a learn_transitions=2756452 | Q5b decide_emissions=809565 | Q4 handler_already_learned=6143280 (decide_redelivered=1559328 timer=304) | votes: accept_requests_handled=1526055 answered_ok=1047047 new_votes=1047047 answered_not_ok=479008 | H1: n_p_increased=204375 accept_request_below_promise=479008 | H2: accept_emissions=28842 of_which_ballot_already_used_by_other_sender_or_session=0 | H3: accept_emissions=28842 of_which_promise_log_had_accepted_value=28827 ok_promises_with_accepted_ballot_logged=462280 ok_promises_with_va_but_na_zero_delivered=126544
+MON S2b/with-history antecedents (states): Q2a some_value_chosen=2054386 two_values_activated=2053588 | Q2b at_least_two_nodes_learned=1320865 | W9 s1_and_s2_learned=814284
+MON S2b/with-history witness counts: W1 chosen_states=2054386 W2 learned_states=1771571 W3 two_successor_deliveries=586344 W5 already_counted_edges=0 W6 old_session_reply_edges=0 (of_which_noop_verified=0) W7 adoption_edges=28827 W8a edges=0 states=0 W10 states=149832 prepare_rejected_edges=799779
+MON S2b process peak_rss=1133MB
+--- PASS: TestMonitorSearch (89.10s)
+PASS
+ok  	coms4113/hw5/pkg/paxos	89.181s
+run_capped: finished wall=89.5s peak_rss=1.13GB cap=8GB limit=900s
+exit=0

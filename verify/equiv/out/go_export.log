@@ -1,0 +1,8 @@
+=== RUN   TestEquivS0Export
+EQUIV_S0 states=883 edges=2842 max_depth=16 max_pending=5 terminal=1 terminal_all_learned=1 two_successor_deliveries=144
+EQUIV_S0_GLOBAL deliveries=2697 deliveries_with_0_successors=0 deliveries_with_1_successor=2553 deliveries_with_2_successors=144 deliveries_with_more=0
+EQUIV_S0_LOCAL visits=2698 distinct_transitions=211 with_0_successors=0 with_1_successor=185 with_2_successors=26
+EQUIV_S0_LOCAL_BY_EVENT TIMER=1 PRQ=27 PRS=106 ARQ=20 ARS=48 DRQ=9 DRS=0
+--- PASS: TestEquivS0Export (0.03s)
+PASS
+ok  	coms4113/hw5/pkg/paxos	0.088s

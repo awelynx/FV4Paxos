@@ -1,0 +1,12 @@
+=== RUN   TestMonitorSelf
+MON SELFTEST synthetic cases=25 (must-stay-silent=7 must-fire=18) failed=false
+--- PASS: TestMonitorSelf (0.00s)
+=== RUN   TestMonitorStaleAcceptRequest
+MON STALE step 1: accept-request s1->s2 (sid=1 N=1 V=v1) -> emitted [accept-response s2->s1 (sid=1 ok=true Np=0)], alarms []
+MON STALE step 2: prepare s3->s2 (sid=1 N=2) -> emitted [promise s2->s3 (sid=1 ok=true Np=1 Na=1 Va=v1)], alarms []
+MON STALE step 3: accept-request s1->s2 (sid=1 N=1 V=v1) -> emitted [accept-response s2->s1 (sid=1 ok=false Np=2)], alarms []
+MON STALE votes afterwards: {(s2,1,"v1")} alarms_total=0
+--- PASS: TestMonitorStaleAcceptRequest (0.00s)
+PASS
+ok  	coms4113/hw5/pkg/paxos	0.084s
+exit=0

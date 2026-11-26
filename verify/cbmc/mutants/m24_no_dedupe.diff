@@ -1,0 +1,14 @@
+--- c1/paxos.c
++++ verify/cbmc/mutants/m24_no_dedupe.c
+@@ -440,10 +440,7 @@
+         paxos_server_free(&current);
+         return PAXOS_PANIC;
+     }
+-    if (proposer->responses[from]) {
+-        out->nodes[out->count++] = current;
+-        return PAXOS_OK;
+-    }
++    /* MUTANT m24_no_dedupe: a second reply from the same peer is counted again. */
+     proposer->response_count = next_int(proposer->response_count);
+     proposer->responses[from] = true;
+     if (preparing && message->data.propose_response.ok) {

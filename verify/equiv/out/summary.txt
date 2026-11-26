@@ -1,0 +1,260 @@
+== environment (default run)
+date: 2026-11-26T04:27:25Z
+host: Darwin 27.2.0 arm64, 16 cpus, 64 GB
+go: go version go1.25.1 darwin/arm64
+clang: Apple clang version 21.0.0 (clang-2100.4.1.1)
+commit: 06596fb9cdf0b0f6ec3e90125321fb6956b7719b (yuxuan/part-c-verify)
+frozen directories: clean against the commit
+sha256 93ff4b5aa0c992d9d1480e1c929b7becc8e06ac01d57feee526d3c8331d17e8c  go_original/pkg/paxos/server.go
+sha256 5aa2ed03c276511a94ea5ba6be4296d0fe1b712ad8cb635195f7a7dbfc952348  go_original/pkg/paxos/message.go
+sha256 959b53725257cf68bac9920e5f118a272323949862cff812758122d893afc2b2  go_original/pkg/base/state.go
+sha256 52a3754dd98d1127a6df75a9008e1c59de77c15a4f1472fcbaae203f96a9bcd1  c1/paxos.c
+sha256 cdb8a8e8bd85ebe58379f80d3b18cf28a91807b00a1daf0c8eb128d3ef42a445  c1/paxos.h
+sha256 8e8b9d35d53ecedd607a7f064bcaae39cb992553aaa4edf378682b0541ce741d  c1/hash.c
+
+== R01a: rerun of the reference pilot (verify/reference/zz_pilot3_test.go)
+PILOT3 states=883 edges=2842 two_successor_steps=144 max_depth=16 max_pending=5 terminal=1 terminal_all_learned=1
+
+== R01/R02: S0 exploration and export of local transitions (Go)
+EQUIV_S0 states=883 edges=2842 max_depth=16 max_pending=5 terminal=1 terminal_all_learned=1 two_successor_deliveries=144
+EQUIV_S0_GLOBAL deliveries=2697 deliveries_with_0_successors=0 deliveries_with_1_successor=2553 deliveries_with_2_successors=144 deliveries_with_more=0
+EQUIV_S0_LOCAL visits=2698 distinct_transitions=211 with_0_successors=0 with_1_successor=185 with_2_successors=26
+EQUIV_S0_LOCAL_BY_EVENT TIMER=1 PRQ=27 PRS=106 ARQ=20 ARS=48 DRQ=9 DRS=0
+R01 reference numbers: MATCH
+export is identical on a second run: yes
+export: 211 records, sha256 61f45852e14aa915f878312d94c80586c34a35ec329e43725f0e0f60156fad6e
+Go statement coverage under S0 alone: MessageHandler 90.6%, TriggerTimer 80.0%, StartPropose 94.4%
+
+== R02: Go vs unmodified c1/paxos.c on S0
+EQUIV_C records=211 timer_events=1 delivery_events=210 status_ok=211 status_other=0 two_successor_records=26 roundtrip_ok=211 roundtrip_fail=0
+C1: ASan/UBSan run clean (exit 0, empty stderr)
+COMPARE label=C1 records=211 input_lines_equal=211 c_status_ok=211 set_equal=211 ordered_equal=211 multiset_equal=211 nil_flag_equal=211 mismatching_records=0
+COMPARE_DIRECTIONS label=C1 go_successors_missing_in_c=0 (in 0 records) c_successors_missing_in_go=0 (in 0 records)
+COMPARE_TOTALS label=C1 go_successors=237 c_successors=237 go_two_successor_records=26 c_two_successor_records=26
+COMPARE_MISMATCH_KINDS label=C1 status_not_ok=0 successor_count_differs=0 same_count_node_state_differs=0 same_count_same_node_states_outbox_differs=0 first_ids=
+R02 verdict: successor sets equal on every exported record
+leaks (plain build): 0 leaks for 0 total leaked bytes. (exit 0)
+leaks self-test (one free removed on purpose): 211 leaks for 3376 total leaked bytes. (exit 1)
+
+== R04 calibration: mutant K4 (verify/equiv/mutants/paxos_K4.c), S0 only
+K4: mutant differs from c1/paxos.c exactly by mutants/K4.diff
+EQUIV_C records=211 timer_events=1 delivery_events=210 status_ok=211 status_other=0 two_successor_records=26 roundtrip_ok=211 roundtrip_fail=0
+K4: ASan/UBSan run clean (exit 0, empty stderr)
+COMPARE label=K4 records=211 input_lines_equal=211 c_status_ok=211 set_equal=197 ordered_equal=197 multiset_equal=197 nil_flag_equal=211 mismatching_records=14
+COMPARE_DIRECTIONS label=K4 go_successors_missing_in_c=14 (in 14 records) c_successors_missing_in_go=14 (in 14 records)
+COMPARE_TOTALS label=K4 go_successors=237 c_successors=237 go_two_successor_records=26 c_two_successor_records=26
+COMPARE_MISMATCH_KINDS label=K4 status_not_ok=0 successor_count_differs=0 same_count_node_state_differs=0 same_count_same_node_states_outbox_differs=14 first_ids=1,2,3,9,10,24,26,55,59,117
+K4 verdict: DETECTED (first mismatches in out/compare_K4.log)
+
+== R04 calibration: mutant K5 (verify/equiv/mutants/paxos_K5.c), S0 only
+K5: mutant differs from c1/paxos.c exactly by mutants/K5.diff
+EQUIV_C records=211 timer_events=1 delivery_events=210 status_ok=211 status_other=0 two_successor_records=0 roundtrip_ok=211 roundtrip_fail=0
+K5: ASan/UBSan run clean (exit 0, empty stderr)
+COMPARE label=K5 records=211 input_lines_equal=211 c_status_ok=211 set_equal=185 ordered_equal=185 multiset_equal=185 nil_flag_equal=211 mismatching_records=26
+COMPARE_DIRECTIONS label=K5 go_successors_missing_in_c=26 (in 26 records) c_successors_missing_in_go=0 (in 0 records)
+COMPARE_TOTALS label=K5 go_successors=237 c_successors=211 go_two_successor_records=26 c_two_successor_records=0
+COMPARE_MISMATCH_KINDS label=K5 status_not_ok=0 successor_count_differs=26 same_count_node_state_differs=0 same_count_same_node_states_outbox_differs=0 first_ids=11,12,13,14,15,16,22,23,61,63
+K5 verdict: DETECTED (first mismatches in out/compare_K5.log)
+
+== R02 scenario S0 (full mode, run directly)
+EQUIV_SCN name=S0 mode=full finished=true states=883 edges=2842 expanded=883 frontier=0 max_depth=16 max_pending=5 terminal=1 deliveries=2697 duplicates=0 drops=0 timer_events=1 two_successor_handler_events=144 distinct_local=211 local_two_successors=26 local_TIMER=1 local_PRQ=27 local_PRS=106 local_ARQ=20 local_ARS=48 local_DRQ=9 node_states=45 messages=24 seconds=0.1 maxrss_mb=13
+EQUIV_PATHS paths=883 steps=9657
+EQUIV_EQ_GO nodes=45 node_pairs=2025 node_pairs_equal=51 messages=24 message_pairs=576 message_pairs_equal=24
+S0 pilot numbers (883 states, 2842 edges): MATCH
+EQUIV_C records=211 timer_events=1 delivery_events=210 status_ok=211 status_other=0 two_successor_records=26 roundtrip_ok=211 roundtrip_fail=0
+S0: C evaluator ASan/UBSan clean (exit 0, empty stderr)
+COMPARE label=S0 records=211 input_lines_equal=211 c_status_ok=211 set_equal=211 ordered_equal=211 multiset_equal=211 nil_flag_equal=211 mismatching_records=0
+COMPARE_DIRECTIONS label=S0 go_successors_missing_in_c=0 (in 0 records) c_successors_missing_in_go=0 (in 0 records)
+COMPARE_TOTALS label=S0 go_successors=237 c_successors=237 go_two_successor_records=26 c_two_successor_records=26
+COMPARE_MISMATCH_KINDS label=S0 status_not_ok=0 successor_count_differs=0 same_count_node_state_differs=0 same_count_same_node_states_outbox_differs=0 first_ids=
+S0 verdict (complete export): successor sets equal on every exported record
+R11 S0: EQUIV_EQ_NODES nodes=45 ordered_pairs=2025 go_equal=51 c_equal=51 agree=2025 disagree=0 c_status_not_ok=0 diagonal_equal_both=45 equal_both_but_canonical_differs=6
+R11 S0: EQUIV_EQ_NODES_BLIND_FIELDS agreed=6
+R11 S0: EQUIV_EQ_MESSAGES messages=24 ordered_pairs=576 go_equal=24 c_equal=24 agree=576 disagree=0 diagonal_equal_both=24 equal_both_but_canonical_differs=0
+R11 S0: EQUIV_EQ_MESSAGES_BLIND_FIELDS
+R11 S0: EQUIV_EQ_ROUNDTRIP bad=0
+
+== R02 scenario S1a (full mode, run directly)
+EQUIV_SCN name=S1a mode=full finished=true states=24676 edges=121270 expanded=24676 frontier=0 max_depth=17 max_pending=6 terminal=32 deliveries=86405 duplicates=3798 drops=27932 timer_events=1 two_successor_handler_events=3134 distinct_local=385 local_two_successors=26 local_TIMER=1 local_PRQ=34 local_PRS=227 local_ARQ=24 local_ARS=84 local_DRQ=15 node_states=53 messages=28 seconds=1.5 maxrss_mb=86
+EQUIV_PATHS paths=24676 steps=294200
+EQUIV_EQ_GO nodes=53 node_pairs=2809 node_pairs_equal=59 messages=28 message_pairs=784 message_pairs_equal=28
+S1a pilot numbers (24676 states, 121270 edges): MATCH
+EQUIV_C records=385 timer_events=1 delivery_events=384 status_ok=385 status_other=0 two_successor_records=26 roundtrip_ok=385 roundtrip_fail=0
+S1a: C evaluator ASan/UBSan clean (exit 0, empty stderr)
+COMPARE label=S1a records=385 input_lines_equal=385 c_status_ok=385 set_equal=385 ordered_equal=385 multiset_equal=385 nil_flag_equal=385 mismatching_records=0
+COMPARE_DIRECTIONS label=S1a go_successors_missing_in_c=0 (in 0 records) c_successors_missing_in_go=0 (in 0 records)
+COMPARE_TOTALS label=S1a go_successors=411 c_successors=411 go_two_successor_records=26 c_two_successor_records=26
+COMPARE_MISMATCH_KINDS label=S1a status_not_ok=0 successor_count_differs=0 same_count_node_state_differs=0 same_count_same_node_states_outbox_differs=0 first_ids=
+S1a verdict (complete export): successor sets equal on every exported record
+R11 S1a: EQUIV_EQ_NODES nodes=53 ordered_pairs=2809 go_equal=59 c_equal=59 agree=2809 disagree=0 c_status_not_ok=0 diagonal_equal_both=53 equal_both_but_canonical_differs=6
+R11 S1a: EQUIV_EQ_NODES_BLIND_FIELDS agreed=6
+R11 S1a: EQUIV_EQ_MESSAGES messages=28 ordered_pairs=784 go_equal=28 c_equal=28 agree=784 disagree=0 diagonal_equal_both=28 equal_both_but_canonical_differs=0
+R11 S1a: EQUIV_EQ_MESSAGES_BLIND_FIELDS
+R11 S1a: EQUIV_EQ_ROUNDTRIP bad=0
+
+== R02 scenario S1c (full mode, run directly)
+EQUIV_SCN_ROOT S1c starts from the S0 terminal state (S0: states=883 edges=2842)
+EQUIV_SCN name=S1c mode=full finished=true states=847 edges=2746 expanded=847 frontier=0 max_depth=16 max_pending=5 terminal=1 deliveries=2601 duplicates=0 drops=0 timer_events=1 two_successor_handler_events=144 distinct_local=176 local_two_successors=26 local_TIMER=1 local_PRQ=21 local_PRS=89 local_ARQ=14 local_ARS=42 local_DRQ=9 node_states=36 messages=21 seconds=0.0 maxrss_mb=14
+EQUIV_EQ_GO nodes=36 node_pairs=1296 node_pairs_equal=36 messages=21 message_pairs=441 message_pairs_equal=21
+S1c pilot numbers (847 states, 2746 edges): MATCH
+EQUIV_C records=176 timer_events=1 delivery_events=175 status_ok=176 status_other=0 two_successor_records=26 roundtrip_ok=176 roundtrip_fail=0
+S1c: C evaluator ASan/UBSan clean (exit 0, empty stderr)
+COMPARE label=S1c records=176 input_lines_equal=176 c_status_ok=176 set_equal=176 ordered_equal=176 multiset_equal=176 nil_flag_equal=176 mismatching_records=0
+COMPARE_DIRECTIONS label=S1c go_successors_missing_in_c=0 (in 0 records) c_successors_missing_in_go=0 (in 0 records)
+COMPARE_TOTALS label=S1c go_successors=202 c_successors=202 go_two_successor_records=26 c_two_successor_records=26
+COMPARE_MISMATCH_KINDS label=S1c status_not_ok=0 successor_count_differs=0 same_count_node_state_differs=0 same_count_same_node_states_outbox_differs=0 first_ids=
+S1c verdict (complete export): successor sets equal on every exported record
+R11 S1c: EQUIV_EQ_NODES nodes=36 ordered_pairs=1296 go_equal=36 c_equal=36 agree=1296 disagree=0 c_status_not_ok=0 diagonal_equal_both=36 equal_both_but_canonical_differs=0
+R11 S1c: EQUIV_EQ_NODES_BLIND_FIELDS
+R11 S1c: EQUIV_EQ_MESSAGES messages=21 ordered_pairs=441 go_equal=21 c_equal=21 agree=441 disagree=0 diagonal_equal_both=21 equal_both_but_canonical_differs=0
+R11 S1c: EQUIV_EQ_MESSAGES_BLIND_FIELDS
+R11 S1c: EQUIV_EQ_ROUNDTRIP bad=0
+
+== R02 scenario S2a (full mode, run directly)
+EQUIV_SCN name=S2a mode=full finished=true states=152462 edges=796736 expanded=152462 frontier=0 max_depth=23 max_pending=8 terminal=4 deliveries=775722 duplicates=0 drops=0 timer_events=2 two_successor_handler_events=21012 distinct_local=1484 local_two_successors=52 local_TIMER=2 local_PRQ=302 local_PRS=896 local_ARQ=108 local_ARS=96 local_DRQ=80 node_states=204 messages=78 seconds=12.6 maxrss_mb=523
+EQUIV_EQ_GO nodes=204 node_pairs=41616 node_pairs_equal=272 messages=78 message_pairs=6084 message_pairs_equal=78
+S2a pilot numbers (152460 states, 796734 edges): measured 152462 and 796736 = pilot + 2, the 2 forced timer step(s) before the first delivery
+EQUIV_C records=1484 timer_events=2 delivery_events=1482 status_ok=1484 status_other=0 two_successor_records=52 roundtrip_ok=1484 roundtrip_fail=0
+S2a: C evaluator ASan/UBSan clean (exit 0, empty stderr)
+COMPARE label=S2a records=1484 input_lines_equal=1484 c_status_ok=1484 set_equal=1484 ordered_equal=1484 multiset_equal=1484 nil_flag_equal=1484 mismatching_records=0
+COMPARE_DIRECTIONS label=S2a go_successors_missing_in_c=0 (in 0 records) c_successors_missing_in_go=0 (in 0 records)
+COMPARE_TOTALS label=S2a go_successors=1536 c_successors=1536 go_two_successor_records=52 c_two_successor_records=52
+COMPARE_MISMATCH_KINDS label=S2a status_not_ok=0 successor_count_differs=0 same_count_node_state_differs=0 same_count_same_node_states_outbox_differs=0 first_ids=
+S2a verdict (complete export): successor sets equal on every exported record
+R11 S2a: EQUIV_EQ_NODES nodes=204 ordered_pairs=41616 go_equal=272 c_equal=272 agree=41616 disagree=0 c_status_not_ok=0 diagonal_equal_both=204 equal_both_but_canonical_differs=68
+R11 S2a: EQUIV_EQ_NODES_BLIND_FIELDS agreed=68
+R11 S2a: EQUIV_EQ_MESSAGES messages=78 ordered_pairs=6084 go_equal=78 c_equal=78 agree=6084 disagree=0 diagonal_equal_both=78 equal_both_but_canonical_differs=0
+R11 S2a: EQUIV_EQ_MESSAGES_BLIND_FIELDS
+R11 S2a: EQUIV_EQ_ROUNDTRIP bad=0
+
+== R02 scenario S3 (full mode, run directly)
+EQUIV_SCN name=S3 mode=full finished=true states=23 edges=33 expanded=23 frontier=0 max_depth=11 max_pending=5 terminal=3 deliveries=28 duplicates=0 drops=0 timer_events=1 two_successor_handler_events=4 distinct_local=19 local_two_successors=4 local_TIMER=1 local_PRQ=3 local_PRS=5 local_ARQ=3 local_ARS=5 local_DRQ=2 node_states=20 messages=13 seconds=0.0 maxrss_mb=6
+EQUIV_PATHS paths=23 steps=130
+EQUIV_EQ_GO nodes=20 node_pairs=400 node_pairs_equal=24 messages=13 message_pairs=169 message_pairs_equal=13
+S3 pilot numbers (23 states, 33 edges): MATCH
+EQUIV_C records=19 timer_events=1 delivery_events=18 status_ok=19 status_other=0 two_successor_records=4 roundtrip_ok=19 roundtrip_fail=0
+S3: C evaluator ASan/UBSan clean (exit 0, empty stderr)
+COMPARE label=S3 records=19 input_lines_equal=19 c_status_ok=19 set_equal=19 ordered_equal=19 multiset_equal=19 nil_flag_equal=19 mismatching_records=0
+COMPARE_DIRECTIONS label=S3 go_successors_missing_in_c=0 (in 0 records) c_successors_missing_in_go=0 (in 0 records)
+COMPARE_TOTALS label=S3 go_successors=23 c_successors=23 go_two_successor_records=4 c_two_successor_records=4
+COMPARE_MISMATCH_KINDS label=S3 status_not_ok=0 successor_count_differs=0 same_count_node_state_differs=0 same_count_same_node_states_outbox_differs=0 first_ids=
+S3 verdict (complete export): successor sets equal on every exported record
+R11 S3: EQUIV_EQ_NODES nodes=20 ordered_pairs=400 go_equal=24 c_equal=24 agree=400 disagree=0 c_status_not_ok=0 diagonal_equal_both=20 equal_both_but_canonical_differs=4
+R11 S3: EQUIV_EQ_NODES_BLIND_FIELDS agreed=4
+R11 S3: EQUIV_EQ_MESSAGES messages=13 ordered_pairs=169 go_equal=13 c_equal=13 agree=169 disagree=0 diagonal_equal_both=13 equal_both_but_canonical_differs=0
+R11 S3: EQUIV_EQ_MESSAGES_BLIND_FIELDS
+R11 S3: EQUIV_EQ_ROUNDTRIP bad=0
+
+== R02 scenario S3d (full mode, run directly)
+EQUIV_SCN name=S3d mode=full finished=true states=37 edges=56 expanded=37 frontier=0 max_depth=11 max_pending=5 terminal=8 deliveries=37 duplicates=0 drops=14 timer_events=1 two_successor_handler_events=4 distinct_local=19 local_two_successors=4 local_TIMER=1 local_PRQ=3 local_PRS=5 local_ARQ=3 local_ARS=5 local_DRQ=2 node_states=20 messages=13 seconds=0.0 maxrss_mb=6
+EQUIV_PATHS paths=37 steps=217
+EQUIV_EQ_GO nodes=20 node_pairs=400 node_pairs_equal=24 messages=13 message_pairs=169 message_pairs_equal=13
+S3d pilot numbers (37 states, 56 edges): MATCH
+EQUIV_C records=19 timer_events=1 delivery_events=18 status_ok=19 status_other=0 two_successor_records=4 roundtrip_ok=19 roundtrip_fail=0
+S3d: C evaluator ASan/UBSan clean (exit 0, empty stderr)
+COMPARE label=S3d records=19 input_lines_equal=19 c_status_ok=19 set_equal=19 ordered_equal=19 multiset_equal=19 nil_flag_equal=19 mismatching_records=0
+COMPARE_DIRECTIONS label=S3d go_successors_missing_in_c=0 (in 0 records) c_successors_missing_in_go=0 (in 0 records)
+COMPARE_TOTALS label=S3d go_successors=23 c_successors=23 go_two_successor_records=4 c_two_successor_records=4
+COMPARE_MISMATCH_KINDS label=S3d status_not_ok=0 successor_count_differs=0 same_count_node_state_differs=0 same_count_same_node_states_outbox_differs=0 first_ids=
+S3d verdict (complete export): successor sets equal on every exported record
+R11 S3d: EQUIV_EQ_NODES nodes=20 ordered_pairs=400 go_equal=24 c_equal=24 agree=400 disagree=0 c_status_not_ok=0 diagonal_equal_both=20 equal_both_but_canonical_differs=4
+R11 S3d: EQUIV_EQ_NODES_BLIND_FIELDS agreed=4
+R11 S3d: EQUIV_EQ_MESSAGES messages=13 ordered_pairs=169 go_equal=13 c_equal=13 agree=169 disagree=0 diagonal_equal_both=13 equal_both_but_canonical_differs=0
+R11 S3d: EQUIV_EQ_MESSAGES_BLIND_FIELDS
+R11 S3d: EQUIV_EQ_ROUNDTRIP bad=0
+
+== R02 scenario S3r (full mode, run directly)
+EQUIV_SCN name=S3r mode=full finished=true states=1114 edges=2989 expanded=1114 frontier=0 max_depth=22 max_pending=10 terminal=19 deliveries=2766 duplicates=0 drops=0 timer_events=23 two_successor_handler_events=200 distinct_local=399 local_two_successors=25 local_TIMER=15 local_PRQ=46 local_PRS=153 local_ARQ=45 local_ARS=114 local_DRQ=26 node_states=91 messages=48 seconds=0.0 maxrss_mb=14
+EQUIV_PATHS paths=1114 steps=12704
+EQUIV_EQ_GO nodes=91 node_pairs=8281 node_pairs_equal=161 messages=48 message_pairs=2304 message_pairs_equal=54
+S3r pilot numbers (1114 states, 2989 edges): MATCH
+EQUIV_C records=399 timer_events=15 delivery_events=384 status_ok=399 status_other=0 two_successor_records=25 roundtrip_ok=399 roundtrip_fail=0
+S3r: C evaluator ASan/UBSan clean (exit 0, empty stderr)
+COMPARE label=S3r records=399 input_lines_equal=399 c_status_ok=399 set_equal=399 ordered_equal=399 multiset_equal=399 nil_flag_equal=399 mismatching_records=0
+COMPARE_DIRECTIONS label=S3r go_successors_missing_in_c=0 (in 0 records) c_successors_missing_in_go=0 (in 0 records)
+COMPARE_TOTALS label=S3r go_successors=424 c_successors=424 go_two_successor_records=25 c_two_successor_records=25
+COMPARE_MISMATCH_KINDS label=S3r status_not_ok=0 successor_count_differs=0 same_count_node_state_differs=0 same_count_same_node_states_outbox_differs=0 first_ids=
+S3r verdict (complete export): successor sets equal on every exported record
+R11 S3r: EQUIV_EQ_NODES nodes=91 ordered_pairs=8281 go_equal=161 c_equal=161 agree=8281 disagree=0 c_status_not_ok=0 diagonal_equal_both=91 equal_both_but_canonical_differs=70
+R11 S3r: EQUIV_EQ_NODES_BLIND_FIELDS agreed=42 session=32
+R11 S3r: EQUIV_EQ_MESSAGES messages=48 ordered_pairs=2304 go_equal=54 c_equal=54 agree=2304 disagree=0 diagonal_equal_both=48 equal_both_but_canonical_differs=6
+R11 S3r: EQUIV_EQ_MESSAGES_BLIND_FIELDS n_p=6
+R11 S3r: EQUIV_EQ_ROUNDTRIP bad=0
+
+S0: the scenario engine writes the same export, byte for byte, as the S0-only exporter
+
+== lean engine cross-check on S2a
+EQUIV_SCN name=S2a mode=lean finished=true states=152462 edges=796736 expanded=152462 frontier=0 max_depth=n/a max_pending=8 terminal=4 deliveries=775722 duplicates=0 drops=0 timer_events=2 two_successor_handler_events=21012 distinct_local=1484 local_two_successors=52 local_TIMER=2 local_PRQ=302 local_PRS=896 local_ARQ=108 local_ARS=96 local_DRQ=80 node_states=204 messages=78 seconds=2.3 maxrss_mb=21
+lean engine: same states, edges and record set as the full engine on S2a
+
+== R10: path replay on live C objects (one path to every global state)
+R10 S0: EQUIV_PATHS paths=883 steps=9657 path file 664638 bytes, sha256 7bbbda1f003e7b79
+R10 S0: EQUIV_REPLAY paths=883 steps=9657 longest_path=16 handler_calls=12355 status_not_ok=0 states_checked=883 state_equal=883 state_differ=0 enabled_events=2698 successors_equal=2698 successors_differ=0 missing_in_evaluator=0 live_node_mutated=0 shape_checks=34269 shape_bad=0 evaluator_records=211
+R10 S0: no difference; ASan/UBSan clean (exit 0, empty stderr)
+R10 S0: leaks (plain build): 0 leaks for 0 total leaked bytes. (exit 0)
+R10 S1a: EQUIV_PATHS paths=24676 steps=294200 path file 19456181 bytes, sha256 d9675e3e5188d5f6
+R10 S1a: EQUIV_REPLAY paths=24676 steps=294200 longest_path=17 handler_calls=365963 status_not_ok=0 states_checked=24676 state_equal=24676 state_differ=0 enabled_events=86406 successors_equal=86406 successors_differ=0 missing_in_evaluator=0 live_node_mutated=0 shape_checks=1030656 shape_bad=0 evaluator_records=385
+R10 S1a: no difference; ASan/UBSan clean (exit 0, empty stderr)
+R10 S1a: leaks (plain build): 0 leaks for 0 total leaked bytes. (exit 0)
+R10 S3: EQUIV_PATHS paths=23 steps=130 path file 13936 bytes, sha256 64e4590d753e6a7c
+R10 S3: EQUIV_REPLAY paths=23 steps=130 longest_path=11 handler_calls=159 status_not_ok=0 states_checked=23 state_equal=23 state_differ=0 enabled_events=29 successors_equal=29 successors_differ=0 missing_in_evaluator=0 live_node_mutated=0 shape_checks=528 shape_bad=0 evaluator_records=19
+R10 S3: no difference; ASan/UBSan clean (exit 0, empty stderr)
+R10 S3: leaks (plain build): 0 leaks for 0 total leaked bytes. (exit 0)
+R10 S3d: EQUIV_PATHS paths=37 steps=217 path file 22366 bytes, sha256 2b679a5e7738d47a
+R10 S3d: EQUIV_REPLAY paths=37 steps=217 longest_path=11 handler_calls=241 status_not_ok=0 states_checked=37 state_equal=37 state_differ=0 enabled_events=38 successors_equal=38 successors_differ=0 missing_in_evaluator=0 live_node_mutated=0 shape_checks=873 shape_bad=0 evaluator_records=19
+R10 S3d: no difference; ASan/UBSan clean (exit 0, empty stderr)
+R10 S3d: leaks (plain build): 0 leaks for 0 total leaked bytes. (exit 0)
+R10 S3r: EQUIV_PATHS paths=1114 steps=12704 path file 877557 bytes, sha256 c79b5fe142745c22
+R10 S3r: EQUIV_REPLAY paths=1114 steps=12704 longest_path=22 handler_calls=15493 status_not_ok=0 states_checked=1114 state_equal=1114 state_differ=0 enabled_events=2789 successors_equal=2789 successors_differ=0 missing_in_evaluator=0 live_node_mutated=0 shape_checks=44796 shape_bad=0 evaluator_records=399
+R10 S3r: no difference; ASan/UBSan clean (exit 0, empty stderr)
+R10 S3r: leaks (plain build): 0 leaks for 0 total leaked bytes. (exit 0)
+
+== table (new = local transitions not in any scenario above it)
+| Scenario | States | Edges | Distinct local transitions | New | Set-equal | Ordered-equal | Mismatches | Search time (s) | Peak RSS (MB) | Finished |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| S0 | 883 | 2842 | 211 | 211 | 211 | 211 | 0 | 0.1 | 13 | yes |
+| S1a | 24676 | 121270 | 385 | 174 | 385 | 385 | 0 | 1.5 | 86 | yes |
+| S1c | 847 | 2746 | 176 | 176 | 176 | 176 | 0 | 0.0 | 14 | yes |
+| S2a | 152462 | 796736 | 1484 | 1224 | 1484 | 1484 | 0 | 12.6 | 523 | yes |
+| S3 | 23 | 33 | 19 | 0 | 19 | 19 | 0 | 0.0 | 6 | yes |
+| S3d | 37 | 56 | 19 | 0 | 19 | 19 | 0 | 0.0 | 6 | yes |
+| S3r | 1114 | 2989 | 399 | 358 | 399 | 399 | 0 | 0.0 | 14 | yes |
+| S2b | 1625357 | 10412010 | 3440 | 2970 | 3440 | 3440 | 0 | 24.1 | 87 | yes |
+| S1b | 2305022 | 14283573 | 5593 | 4822 | 5593 | 5593 | 0 | 33.5 | 159 | yes |
+| S2c | 5149125 | 31935104 | 13384 | 8927 | 13384 | 13384 | 0 | 76.4 | 312 | yes |
+UNION_TOTAL distinct=18862 conflicts=0
+
+== Go statement coverage of server.go, union of: S0 S1a S1c S2a S3 S3d S3r S2b S1b S2c
+  coms4113/hw5/pkg/paxos/server.go:16:		DPrintf			66.7%
+  coms4113/hw5/pkg/paxos/server.go:63:		NewServer		100.0%
+  coms4113/hw5/pkg/paxos/server.go:79:		MessageHandler		100.0%
+  coms4113/hw5/pkg/paxos/server.go:285:		serverIndex		75.0%
+  coms4113/hw5/pkg/paxos/server.go:295:		StartPropose		94.4%
+  coms4113/hw5/pkg/paxos/server.go:328:		copy			100.0%
+  coms4113/hw5/pkg/paxos/server.go:360:		NextTimer		100.0%
+  coms4113/hw5/pkg/paxos/server.go:368:		TriggerTimer		80.0%
+  coms4113/hw5/pkg/paxos/server.go:379:		Attribute		0.0%
+  coms4113/hw5/pkg/paxos/server.go:383:		Copy			0.0%
+  coms4113/hw5/pkg/paxos/server.go:387:		Hash			100.0%
+  coms4113/hw5/pkg/paxos/server.go:391:		Equals			100.0%
+  coms4113/hw5/pkg/paxos/server.go:417:		Address			0.0%
+server.go blocks never executed (file:start,end statements count):
+  coms4113/hw5/pkg/paxos/server.go:17.15,19.3 1 0
+  coms4113/hw5/pkg/paxos/server.go:291.2,291.11 1 0
+  coms4113/hw5/pkg/paxos/server.go:296.41,298.3 1 0
+  coms4113/hw5/pkg/paxos/server.go:369.27,371.3 1 0
+  coms4113/hw5/pkg/paxos/server.go:379.47,381.2 1 0
+  coms4113/hw5/pkg/paxos/server.go:383.40,385.2 1 0
+  coms4113/hw5/pkg/paxos/server.go:417.46,419.2 1 0
+handler branches that S0 alone never reached, and the scenarios that execute them:
+  server.go:129.9,131.4 AcceptRequest-rejected: S3r S2b S1b S2c
+  server.go:166.46,169.6 adopt-accepted-value: S1c S3r S2b S1b S2c
+  server.go:205.9,208.4 duplicate-ProposeResponse: S1a
+  server.go:214.61,217.3 stale-session-ProposeResponse: S3r S1b
+  server.go:268.9,271.4 duplicate-AcceptResponse: S1a
+  server.go:277.60,280.3 stale-session-AcceptResponse: S3r S1b
+  server.go:296.41,298.3 StartPropose-nil-initial-value: NEVER
+  server.go:369.27,371.3 TriggerTimer-nil-timer: NEVER
+  server.go:291.2,291.11 serverIndex-miss: NEVER
+
+ALL CHECKS PASSED

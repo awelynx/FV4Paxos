@@ -1,0 +1,2 @@
+r22_count_k3                 DID-NOT-FINISH    600.19s    1990 MB  killed at the 600s limit; last phase: Starting Bounded Model Checking
+summary: verify/cbmc/logs/summary.tsv

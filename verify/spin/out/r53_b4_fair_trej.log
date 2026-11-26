@@ -1,0 +1,47 @@
+# run: r53_b4_fair_trej
+# generate: spin -o2 -a -DLOCK -DBCAP=4 -DSCAP=4 -DPOOLSZ=8 -DMARKS -DNOWAIT -DTREJ paxos.pml
+# compile:  cc -O2 -w -DMEMLIM=4096 -DNOREDUCE -DNOSTUTTER -o pan pan.c
+# execute:  python3 verify/tools/run_capped.py --mem-gb 6 --time-s 600 -- ./pan -a -m80
+ltl nolock: ! ((([] (<> ((ev==4)))) && ([] (<> ((ev==2))))) && ([] (! ((((agreed[0]!=0)) || ((agreed[1]!=0))) || ((agreed[2]!=0))))))
+error: max search depth too small
+Depth=      79 States=    1e+06 Transitions= 4.19e+06 Memory=   184.250	t=     1.03 R=   1e+06
+Depth=      79 States=    2e+06 Transitions= 8.01e+06 Memory=   241.184	t=     2.07 R=   1e+06
+Depth=      79 States=    3e+06 Transitions= 1.19e+07 Memory=   301.340	t=      3.1 R=   1e+06
+Depth=      79 States=    4e+06 Transitions= 1.57e+07 Memory=   358.371	t=     4.11 R=   1e+06
+Depth=      79 States=    5e+06 Transitions= 1.97e+07 Memory=   419.797	t=     5.18 R=   1e+06
+Depth=      79 States=    6e+06 Transitions= 2.39e+07 Memory=   474.387	t=     6.26 R=   1e+06
+Depth=      79 States=    7e+06 Transitions= 2.78e+07 Memory=   540.207	t=     7.35 R=   1e+06
+pan:1: acceptance cycle (at depth 32)
+pan: wrote paxos.pml.trail
+
+(Spin Version 6.5.2 -- 6 December 2019)
+Warning: Search not completed
+
+Full statespace search for:
+	never claim         	+ (nolock)
+	assertion violations	+ (if within scope of claim)
+	acceptance   cycles 	+ (fairness disabled)
+	invalid end states	- (disabled by never claim)
+
+State-vector 100 byte, depth reached 79, errors: 1
+  4535740 states, stored (7.98045e+06 visited)
+ 23704770 states, matched
+ 31685222 transitions (= visited+matched)
+        0 atomic steps
+hash conflicts:   1187373 (resolved)
+
+Stats on memory usage (in Megabytes):
+  553.679	equivalent memory usage for states (stored*(State-vector + overhead))
+  484.920	actual memory usage for states (compression: 87.58%)
+         	state-vector as stored = 84 byte + 28 byte overhead
+  128.000	memory used for hash table (-w24)
+    0.004	memory used for DFS stack (-m80)
+  612.766	total actual memory usage
+
+
+
+pan: elapsed time 8.4 seconds
+pan: rate 950053.81 states/second
+run_capped: finished wall=8.6s peak_rss=0.65GB cap=6GB limit=600s
+# exit status: 0
+# trail: out/r53_b4_fair_trej.trail (replay: tools/replay.sh)

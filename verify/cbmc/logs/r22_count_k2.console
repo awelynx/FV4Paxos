@@ -1,0 +1,2 @@
+r22_count_k2                 PASS               81.94s    3876 MB  ** 0 of 1457 failed (1 iterations)
+summary: verify/cbmc/logs/summary.tsv

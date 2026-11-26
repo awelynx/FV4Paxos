@@ -1,0 +1,1 @@
+cbmc -I c1 verify/cbmc/r23a_accept.c verify/cbmc/mutants/m23a_reply_after.c --bounds-check --pointer-check --pointer-primitive-check --pointer-overflow-check --signed-overflow-check --div-by-zero-check --undefined-shift-check --memory-leak-check --memory-cleanup-check --unwinding-assertions --malloc-may-fail --malloc-fail-null --drop-unused-functions --verbosity 8 --unwind 4 

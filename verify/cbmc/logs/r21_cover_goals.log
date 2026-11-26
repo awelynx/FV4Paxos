@@ -1,0 +1,47 @@
+--cover is incompatible with --unwinding-assertions, so unwinding-assertions will be defaulted to false
+CBMC version 6.11.0 (cbmc-6.11.0) 64-bit arm64 macos
+Type-checking paxos
+Type-checking r21_prepare
+Generating GOTO Program
+Adding CPROVER library (arm64)
+Removal of function pointers and virtual functions
+Removing unused functions
+Generic Property Instrumentation
+Rewriting existing assertions as assumptions
+Ignoring block 9 location 1860 paxos_server_copy (missing source location)
+Ignoring block 10 location 1873 paxos_server_copy (missing source location)
+Ignoring block 9 location 1985 paxos_set_response (missing source location)
+Ignoring block 11 location 2004 paxos_set_response (missing source location)
+Starting Bounded Model Checking
+Passing problem to propositional reduction
+converting SSA
+Running propositional reduction
+SAT checker: instance is SATISFIABLE
+Running propositional reduction
+SAT checker: instance is SATISFIABLE
+Running propositional reduction
+SAT checker: instance is SATISFIABLE
+Running propositional reduction
+SAT checker: instance is SATISFIABLE
+Running propositional reduction
+SAT checker: instance is SATISFIABLE
+Running propositional reduction
+SAT checker: instance is SATISFIABLE
+Running propositional reduction
+SAT checker: instance is SATISFIABLE
+Running propositional reduction
+SAT checker: instance is SATISFIABLE
+
+** coverage results:
+[main.coverage.1] file verify/cbmc/r21_prepare.c line 248 function main condition '(signed int)status == 0 && grant != FALSE': SATISFIED
+[main.coverage.2] file verify/cbmc/r21_prepare.c line 249 function main condition '(signed int)status == 0 && !(grant != FALSE)': SATISFIED
+[main.coverage.3] file verify/cbmc/r21_prepare.c line 250 function main condition '(signed int)status == 1': SATISFIED
+[main.coverage.4] file verify/cbmc/r21_prepare.c line 251 function main condition '(signed int)status == 0 && byte_extract_little_endian(pre_msg.data, 0l, const struct).n == pre.n_p': SATISFIED
+[main.coverage.5] file verify/cbmc/r21_prepare.c line 252 function main condition '(signed int)status == 0 && grant != FALSE && (signed int)pre.v_a.kind == 1': SATISFIED
+[main.coverage.6] file verify/cbmc/r21_prepare.c line 253 function main condition '(signed int)status == 0 && !(grant != FALSE) && (signed int)pre.v_a.kind == 0': SATISFIED
+[main.coverage.7] file verify/cbmc/r21_prepare.c line 254 function main condition '(signed int)status == 0 && pre.n_a > pre.n_p': SATISFIED
+[main.coverage.8] file verify/cbmc/r21_prepare.c line 255 function main condition '(signed int)status == 0 && pre_bits[(signed long int)0] != FALSE && !(pre_bits[(signed long int)1] != FALSE) && pre_bits[(signed long int)2] != FALSE': SATISFIED
+[main.coverage.9] file verify/cbmc/r21_prepare.c line 256 function main condition 'tmp_if_expr$3': SATISFIED
+[main.coverage.10] file verify/cbmc/r21_prepare.c line 257 function main condition '1 != 0': SATISFIED
+
+** 10 of 10 covered (100.0%)

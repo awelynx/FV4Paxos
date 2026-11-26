@@ -1,0 +1,48 @@
+# run: r52_r3_DTW_exh
+# generate: spin -o2 -a -DLIVE -DDUMP -DRETRIES=3 -DPREM_A2 -DPREM_A3 -DGOAL_EXH paxos.pml
+# compile:  cc -O2 -w -DMEMLIM=4096 -DNOREDUCE  -o pan pan.c
+# execute:  python3 verify/tools/run_capped.py --mem-gb 6 --time-s 600 -- ./pan -a -f -m100000
+# binary reused from run r52_r3_DTW_exh_m24 (identical generate/compile commands)
+Depth=      75 States=    1e+06 Transitions= 7.28e+06 Memory=   161.773	t=     2.42 R=   4e+05
+Depth=      75 States=    2e+06 Transitions= 1.52e+07 Memory=   189.215	t=     5.03 R=   4e+05
+Depth=      75 States=    3e+06 Transitions= 2.26e+07 Memory=   216.656	t=     7.51 R=   4e+05
+Depth=      75 States=    4e+06 Transitions= 3.04e+07 Memory=   244.488	t=       10 R=   4e+05
+
+(Spin Version 6.5.2 -- 6 December 2019)
+
+Full statespace search for:
+	never claim         	+ (live)
+	assertion violations	+ (if within scope of claim)
+	acceptance   cycles 	+ (fairness enabled)
+	invalid end states	- (disabled by never claim)
+
+State-vector 164 byte, depth reached 75, errors: 0
+   788313 states, stored (4.79492e+06 visited)
+ 31948395 states, matched
+ 36743320 transitions (= visited+matched)
+        0 atomic steps
+hash conflicts:    500063 (resolved)
+
+Stats on memory usage (in Megabytes):
+  144.344	equivalent memory usage for states (stored*(State-vector + overhead))
+  133.282	actual memory usage for states (compression: 92.34%)
+         	state-vector as stored = 149 byte + 28 byte overhead
+  128.000	memory used for hash table (-w24)
+    5.341	memory used for DFS stack (-m100000)
+  266.265	total actual memory usage
+
+
+unreached in proctype Env
+	paxos.pml:619, state 275, "-end-"
+	(1 of 275 states)
+unreached in proctype Net
+	paxos.pml:627, state 14692, "-end-"
+	(1 of 14692 states)
+unreached in claim live
+	_spin_nvr.tmp:22, state 31, "-end-"
+	(1 of 31 states)
+
+pan: elapsed time 12.1 seconds
+pan: rate 395294.72 states/second
+run_capped: finished wall=12.3s peak_rss=0.28GB cap=6GB limit=600s
+# exit status: 0

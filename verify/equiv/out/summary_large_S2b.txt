@@ -1,0 +1,81 @@
+== environment (large run)
+date: 2026-11-26T04:27:57Z
+host: Darwin 27.2.0 arm64, 16 cpus, 64 GB
+go: go version go1.25.1 darwin/arm64
+clang: Apple clang version 21.0.0 (clang-2100.4.1.1)
+commit: 06596fb9cdf0b0f6ec3e90125321fb6956b7719b (yuxuan/part-c-verify)
+frozen directories: clean against the commit
+sha256 93ff4b5aa0c992d9d1480e1c929b7becc8e06ac01d57feee526d3c8331d17e8c  go_original/pkg/paxos/server.go
+sha256 5aa2ed03c276511a94ea5ba6be4296d0fe1b712ad8cb635195f7a7dbfc952348  go_original/pkg/paxos/message.go
+sha256 959b53725257cf68bac9920e5f118a272323949862cff812758122d893afc2b2  go_original/pkg/base/state.go
+sha256 52a3754dd98d1127a6df75a9008e1c59de77c15a4f1472fcbaae203f96a9bcd1  c1/paxos.c
+sha256 cdb8a8e8bd85ebe58379f80d3b18cf28a91807b00a1daf0c8eb128d3ef42a445  c1/paxos.h
+sha256 8e8b9d35d53ecedd607a7f064bcaae39cb992553aaa4edf378682b0541ce741d  c1/hash.c
+
+== R02 scenario S2b (lean mode, through verify/tools/run_capped.py --mem-gb 8 --time-s 900)
+EQUIV_SCN name=S2b mode=lean finished=true states=1625357 edges=10412010 expanded=1625357 frontier=0 max_depth=n/a max_pending=10 terminal=3 deliveries=9907689 duplicates=0 drops=0 timer_events=799 two_successor_handler_events=503522 distinct_local=3440 local_two_successors=254 local_TIMER=7 local_PRQ=411 local_PRS=1998 local_ARQ=280 local_ARS=544 local_DRQ=200 node_states=310 messages=82 seconds=25.2 maxrss_mb=87
+EQUIV_EQ_GO nodes=310 node_pairs=96100 node_pairs_equal=488 messages=82 message_pairs=6724 message_pairs_equal=100
+run_capped: finished wall=25.4s peak_rss=0.08GB cap=8GB limit=900s
+S2b pilot numbers (1625356 states, 10412009 edges): measured 1625357 and 10412010 = pilot + 1, the 1 forced timer step(s) before the first delivery
+EQUIV_C records=3440 timer_events=7 delivery_events=3433 status_ok=3440 status_other=0 two_successor_records=254 roundtrip_ok=3440 roundtrip_fail=0
+S2b: C evaluator ASan/UBSan clean (exit 0, empty stderr)
+COMPARE label=S2b records=3440 input_lines_equal=3440 c_status_ok=3440 set_equal=3440 ordered_equal=3440 multiset_equal=3440 nil_flag_equal=3440 mismatching_records=0
+COMPARE_DIRECTIONS label=S2b go_successors_missing_in_c=0 (in 0 records) c_successors_missing_in_go=0 (in 0 records)
+COMPARE_TOTALS label=S2b go_successors=3694 c_successors=3694 go_two_successor_records=254 c_two_successor_records=254
+COMPARE_MISMATCH_KINDS label=S2b status_not_ok=0 successor_count_differs=0 same_count_node_state_differs=0 same_count_same_node_states_outbox_differs=0 first_ids=
+S2b verdict (complete export): successor sets equal on every exported record
+R11 S2b: EQUIV_EQ_NODES nodes=310 ordered_pairs=96100 go_equal=488 c_equal=488 agree=96100 disagree=0 c_status_not_ok=0 diagonal_equal_both=310 equal_both_but_canonical_differs=178
+R11 S2b: EQUIV_EQ_NODES_BLIND_FIELDS agreed=178
+R11 S2b: EQUIV_EQ_MESSAGES messages=82 ordered_pairs=6724 go_equal=100 c_equal=100 agree=6724 disagree=0 diagonal_equal_both=82 equal_both_but_canonical_differs=18
+R11 S2b: EQUIV_EQ_MESSAGES_BLIND_FIELDS n_p=18
+R11 S2b: EQUIV_EQ_ROUNDTRIP bad=0
+
+== table (new = local transitions not in any scenario above it)
+| Scenario | States | Edges | Distinct local transitions | New | Set-equal | Ordered-equal | Mismatches | Search time (s) | Peak RSS (MB) | Finished |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| S0 | 883 | 2842 | 211 | 211 | 211 | 211 | 0 | 0.1 | 13 | yes |
+| S1a | 24676 | 121270 | 385 | 174 | 385 | 385 | 0 | 1.5 | 86 | yes |
+| S1c | 847 | 2746 | 176 | 176 | 176 | 176 | 0 | 0.0 | 14 | yes |
+| S2a | 152462 | 796736 | 1484 | 1224 | 1484 | 1484 | 0 | 12.6 | 523 | yes |
+| S3 | 23 | 33 | 19 | 0 | 19 | 19 | 0 | 0.0 | 6 | yes |
+| S3d | 37 | 56 | 19 | 0 | 19 | 19 | 0 | 0.0 | 6 | yes |
+| S3r | 1114 | 2989 | 399 | 358 | 399 | 399 | 0 | 0.0 | 14 | yes |
+| S2b | 1625357 | 10412010 | 3440 | 2970 | 3440 | 3440 | 0 | 25.2 | 87 | yes |
+| S1b | 2305022 | 14283573 | 5593 | 4822 | 5593 | 5593 | 0 | 33.5 | 159 | yes |
+| S2c | 5149125 | 31935104 | 13384 | 8927 | 13384 | 13384 | 0 | 76.4 | 312 | yes |
+UNION_TOTAL distinct=18862 conflicts=0
+
+== Go statement coverage of server.go, union of: S0 S1a S1c S2a S3 S3d S3r S2b S1b S2c
+  coms4113/hw5/pkg/paxos/server.go:16:		DPrintf			66.7%
+  coms4113/hw5/pkg/paxos/server.go:63:		NewServer		100.0%
+  coms4113/hw5/pkg/paxos/server.go:79:		MessageHandler		100.0%
+  coms4113/hw5/pkg/paxos/server.go:285:		serverIndex		75.0%
+  coms4113/hw5/pkg/paxos/server.go:295:		StartPropose		94.4%
+  coms4113/hw5/pkg/paxos/server.go:328:		copy			100.0%
+  coms4113/hw5/pkg/paxos/server.go:360:		NextTimer		100.0%
+  coms4113/hw5/pkg/paxos/server.go:368:		TriggerTimer		80.0%
+  coms4113/hw5/pkg/paxos/server.go:379:		Attribute		0.0%
+  coms4113/hw5/pkg/paxos/server.go:383:		Copy			0.0%
+  coms4113/hw5/pkg/paxos/server.go:387:		Hash			100.0%
+  coms4113/hw5/pkg/paxos/server.go:391:		Equals			100.0%
+  coms4113/hw5/pkg/paxos/server.go:417:		Address			0.0%
+server.go blocks never executed (file:start,end statements count):
+  coms4113/hw5/pkg/paxos/server.go:17.15,19.3 1 0
+  coms4113/hw5/pkg/paxos/server.go:291.2,291.11 1 0
+  coms4113/hw5/pkg/paxos/server.go:296.41,298.3 1 0
+  coms4113/hw5/pkg/paxos/server.go:369.27,371.3 1 0
+  coms4113/hw5/pkg/paxos/server.go:379.47,381.2 1 0
+  coms4113/hw5/pkg/paxos/server.go:383.40,385.2 1 0
+  coms4113/hw5/pkg/paxos/server.go:417.46,419.2 1 0
+handler branches that S0 alone never reached, and the scenarios that execute them:
+  server.go:129.9,131.4 AcceptRequest-rejected: S3r S2b S1b S2c
+  server.go:166.46,169.6 adopt-accepted-value: S1c S3r S2b S1b S2c
+  server.go:205.9,208.4 duplicate-ProposeResponse: S1a
+  server.go:214.61,217.3 stale-session-ProposeResponse: S3r S1b
+  server.go:268.9,271.4 duplicate-AcceptResponse: S1a
+  server.go:277.60,280.3 stale-session-AcceptResponse: S3r S1b
+  server.go:296.41,298.3 StartPropose-nil-initial-value: NEVER
+  server.go:369.27,371.3 TriggerTimer-nil-timer: NEVER
+  server.go:291.2,291.11 serverIndex-miss: NEVER
+
+ALL CHECKS PASSED

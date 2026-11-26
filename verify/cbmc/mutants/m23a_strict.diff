@@ -1,0 +1,12 @@
+--- c1/paxos.c
++++ verify/cbmc/mutants/m23a_strict.c
+@@ -354,7 +354,8 @@
+     case PAXOS_ACCEPT_REQUEST:
+         reply.kind = PAXOS_ACCEPT_RESPONSE;
+         reply.data.accept_response.n_p = attr->n_p;
+-        if (message->data.accept_request.n >= attr->n_p) {
++        /* MUTANT m23a_strict: an accept with n == n_p is rejected. */
++        if (message->data.accept_request.n > attr->n_p) {
+             attr->n_p = message->data.accept_request.n;
+             attr->n_a = message->data.accept_request.n;
+             attr->v_a = message->data.accept_request.value;

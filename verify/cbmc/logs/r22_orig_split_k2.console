@@ -1,0 +1,2 @@
+r22_orig_split_k2            DID-NOT-FINISH    638.45s    2389 MB  killed at the 600s limit; last phase: converting SSA
+summary: verify/cbmc/logs/summary.tsv

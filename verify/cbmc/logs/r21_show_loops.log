@@ -1,0 +1,20 @@
+CBMC version 6.11.0 (cbmc-6.11.0) 64-bit arm64 macos
+Type-checking paxos
+Type-checking r21_prepare
+Generating GOTO Program
+Adding CPROVER library (arm64)
+Removal of function pointers and virtual functions
+Removing unused functions
+Generic Property Instrumentation
+Loop paxos_successors_free.0:
+  file c1/paxos.c line 156 function paxos_successors_free
+
+Loop memcmp.0:
+  file <builtin-library-memcmp> line 25 function memcmp
+
+Loop broadcast.0:
+  file c1/paxos.c line 229 function broadcast
+
+Loop server_index.0:
+  file c1/paxos.c line 384 function server_index
+

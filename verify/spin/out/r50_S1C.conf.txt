@@ -1,0 +1,16 @@
+distinct global states (printed keys): 847 (reference 847) MATCH
+edges (printed transitions): 2746 (reference 2746) MATCH
+max BFS depth from the root: 16 (reference 16) MATCH
+root states (never a target): 1
+terminal states (no outgoing edge): 1 (reference 1) MATCH
+(global state, delivery) pairs: 2601 = 2457 with one successor + 144 with two + 0 other
+deliveries with two successors: 144
+distinct (node state, event) local transitions: 176
+local transitions by event: ARQ=14 ARS=42 DRQ=9 PRQ=21 PRS=89 TIMER=1
+local transitions with two successors: 26; successors in total: 202
+terminal: 0,2,2,1,1,2,3,1,1,0,0,0,2;1,2,2,1,1,0,0,0,0,0,0,0,0;2,2,2,1,1,0,0,0,0,0,0,0,0#0,0,0,0,0,0,0,0,#
+root state equals the unique terminal state of verify/spin/build/r50_S0_dump/dump.txt: True
+Go export: 176 records; model: 176 local transitions
+records only in Go: 0; only in the model: 0; same (state,event) but different successor set: 0
+local transition relation identical to the Go export (states, events, successor sets, ordered outboxes): True
+RESULT: ALL CHECKS PASSED

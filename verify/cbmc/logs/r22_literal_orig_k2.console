@@ -1,0 +1,2 @@
+r22_literal_orig_k2          DID-NOT-FINISH    639.22s    8124 MB  killed at the 600s limit; last phase: Running propositional reduction
+summary: verify/cbmc/logs/summary.tsv

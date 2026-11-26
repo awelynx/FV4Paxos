@@ -1,0 +1,80 @@
+init lassoB v1 v2 -
+timer 0 0 0
+deliver 1 0 2 0
+deliver 2 0 1 0
+deliver 3 0 0 0
+deliver 4 1 0 0
+deliver 5 2 0 0
+deliver 6 5 2 0
+deliver 7 6 0 0
+deliver 8 5 0 0
+deliver 9 3 0 0
+timer 10 1 0
+deliver 11 10 1 0
+deliver 12 5 1 0
+deliver 13 12 0 0
+deliver 14 11 0 0
+timer 15 0 0
+deliver 16 8 0 0
+deliver 17 15 2 0
+deliver 18 10 2 0
+deliver 19 15 1 0
+deliver 20 15 0 0
+deliver 21 10 0 0
+deliver 22 18 0 0
+deliver 23 17 0 0
+deliver 24 19 0 0
+deliver 25 21 0 0
+deliver 26 20 0 0
+deliver 27 26 2 0
+deliver 28 27 0 0
+timer 29 1 0
+deliver 30 29 1 0
+deliver 31 26 1 0
+deliver 32 31 0 0
+deliver 33 30 0 0
+timer 34 0 0
+deliver 35 26 0 0
+deliver 36 34 2 0
+deliver 37 29 2 0
+deliver 38 35 0 0
+deliver 39 34 1 0
+deliver 40 34 0 0
+deliver 41 29 0 0
+deliver 42 37 0 0
+deliver 43 36 0 0
+deliver 44 39 0 0
+deliver 45 41 0 0
+deliver 46 40 0 0
+deliver 47 46 2 0
+deliver 48 47 0 0
+timer 49 1 0
+deliver 50 49 1 0
+deliver 51 46 1 0
+deliver 52 51 0 0
+deliver 53 50 0 0
+timer 54 0 0
+deliver 55 46 0 0
+deliver 56 54 2 0
+deliver 57 49 2 0
+deliver 58 55 0 0
+deliver 59 54 1 0
+deliver 60 54 0 0
+deliver 61 49 0 0
+deliver 62 57 0 0
+deliver 63 56 0 0
+deliver 64 59 0 0
+deliver 65 61 0 0
+deliver 66 60 0 0
+deliver 67 66 2 0
+deliver 68 67 0 0
+timer 69 1 0
+deliver 70 69 1 0
+deliver 71 66 1 0
+deliver 72 71 0 0
+deliver 73 70 0 0
+timer 74 0 0
+deliver 75 66 0 0
+deliver 76 74 2 0
+deliver 77 69 2 0
+deliver 78 75 0 0

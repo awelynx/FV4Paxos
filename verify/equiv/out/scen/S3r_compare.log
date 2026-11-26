@@ -1,0 +1,4 @@
+COMPARE label=S3r records=399 input_lines_equal=399 c_status_ok=399 set_equal=399 ordered_equal=399 multiset_equal=399 nil_flag_equal=399 mismatching_records=0
+COMPARE_DIRECTIONS label=S3r go_successors_missing_in_c=0 (in 0 records) c_successors_missing_in_go=0 (in 0 records)
+COMPARE_TOTALS label=S3r go_successors=424 c_successors=424 go_two_successor_records=25 c_two_successor_records=25
+COMPARE_MISMATCH_KINDS label=S3r status_not_ok=0 successor_count_differs=0 same_count_node_state_differs=0 same_count_same_node_states_outbox_differs=0 first_ids=

@@ -1,0 +1,42 @@
+# run: r53_b4_quiet
+# generate: spin -o2 -a -DLOCK -DBCAP=4 -DSCAP=4 -DPOOLSZ=8 -DONLYQUIET paxos.pml
+# compile:  cc -O2 -w -DMEMLIM=4096 -DNOREDUCE -DNOSTUTTER -o pan pan.c
+# execute:  python3 verify/tools/run_capped.py --mem-gb 6 --time-s 600 -- ./pan -a -m100000
+ltl nolock: ! ((([] (<> ((ev==1)))) && ([] (<> ((ev==2))))) && ([] (! ((((agreed[0]!=0)) || ((agreed[1]!=0))) || ((agreed[2]!=0))))))
+
+(Spin Version 6.5.2 -- 6 December 2019)
+
+Full statespace search for:
+	never claim         	+ (nolock)
+	assertion violations	+ (if within scope of claim)
+	acceptance   cycles 	+ (fairness disabled)
+	invalid end states	- (disabled by never claim)
+
+State-vector 100 byte, depth reached 28, errors: 0
+     1698 states, stored
+     2130 states, matched
+     3828 transitions (= stored+matched)
+        0 atomic steps
+hash conflicts:         0 (resolved)
+
+Stats on memory usage (in Megabytes):
+    0.207	equivalent memory usage for states (stored*(State-vector + overhead))
+    0.438	actual memory usage for states
+  128.000	memory used for hash table (-w24)
+    5.341	memory used for DFS stack (-m100000)
+  133.731	total actual memory usage
+
+
+unreached in proctype Env
+	paxos.pml:699, state 785, "-end-"
+	(1 of 785 states)
+unreached in proctype Net
+	paxos.pml:711, state 8980, "-end-"
+	(1 of 8980 states)
+unreached in claim nolock
+	_spin_nvr.tmp:16, state 22, "-end-"
+	(1 of 22 states)
+
+pan: elapsed time 0 seconds
+run_capped: finished wall=0.2s peak_rss=0.00GB cap=6GB limit=600s
+# exit status: 0

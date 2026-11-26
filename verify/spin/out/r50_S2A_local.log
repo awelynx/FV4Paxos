@@ -1,0 +1,37 @@
+# run: r50_S2A_local
+# generate: spin -o2 -a -DS2A paxos.pml
+# compile:  cc -O2 -w -DMEMLIM=4096 -DNOREDUCE -DSAFETY -DPRINTF -o pan pan.c
+# execute:  python3 verify/tools/run_capped.py --mem-gb 6 --time-s 600 -- ./pan -m10000
+run_capped: finished wall=2.4s peak_rss=0.15GB cap=6GB limit=600s
+
+(Spin Version 6.5.2 -- 6 December 2019)
+
+Full statespace search for:
+	never claim         	- (none specified)
+	assertion violations	+
+	cycle checks       	- (disabled by -DSAFETY)
+	invalid end states	+
+
+State-vector 100 byte, depth reached 23, errors: 0
+   152462 states, stored
+   644275 states, matched
+   796737 transitions (= stored+matched)
+        0 atomic steps
+hash conflicts:      1836 (resolved)
+
+Stats on memory usage (in Megabytes):
+   17.448	equivalent memory usage for states (stored*(State-vector + overhead))
+   16.411	actual memory usage for states (compression: 94.06%)
+         	state-vector as stored = 93 byte + 20 byte overhead
+  128.000	memory used for hash table (-w24)
+    0.458	memory used for DFS stack (-m10000)
+  144.864	total actual memory usage
+
+
+unreached in proctype Sched
+	paxos.pml:590, state 6314, "-end-"
+	(1 of 6314 states)
+
+pan: elapsed time 2.15 seconds
+pan: rate 70912.558 states/second
+# exit status: see wrapper line

@@ -1,0 +1,5 @@
+EQUIV_SCN_ROOT S1c starts from the S0 terminal state (S0: states=883 edges=2842)
+EQUIV_SCN name=S1c mode=full finished=true states=847 edges=2746 expanded=847 frontier=0 max_depth=16 max_pending=5 terminal=1 deliveries=2601 duplicates=0 drops=0 timer_events=1 two_successor_handler_events=144 distinct_local=176 local_two_successors=26 local_TIMER=1 local_PRQ=21 local_PRS=89 local_ARQ=14 local_ARS=42 local_DRQ=9 node_states=36 messages=21 seconds=0.0 maxrss_mb=14
+EQUIV_EQ_GO nodes=36 node_pairs=1296 node_pairs_equal=36 messages=21 message_pairs=441 message_pairs_equal=21
+PASS
+coverage: 51.0% of statements in ./pkg/paxos

@@ -1,0 +1,28 @@
+EQUIV_REPLAY paths=37 steps=217 longest_path=11 handler_calls=241 status_not_ok=0 states_checked=37 state_equal=37 state_differ=0 enabled_events=38 successors_equal=38 successors_differ=0 missing_in_evaluator=0 live_node_mutated=0 shape_checks=873 shape_bad=0 evaluator_records=19
+Process 69210 is not debuggable. Due to security restrictions, leaks can only show or save contents of readonly memory of restricted processes.
+
+Process:         equiv_replay_plain [69210]
+Path:            /Users/USER/Downloads/*/equiv_replay_plain
+Load Address:    0x1048c4000
+Identifier:      equiv_replay_plain
+Version:         0
+Code Type:       ARM64
+Platform:        macOS
+Parent Process:  leaks [69209]
+Target Type:     live task
+
+Date/Time:       2026-11-25 23:27:55.063 -0500
+Launch Time:     2026-11-25 23:27:55.057 -0500
+OS Version:      macOS 27.2.1 (26B131)
+Report Version:  7
+Analysis Tool:   /usr/bin/leaks
+
+Physical footprint:         3088K
+Physical footprint (peak):  3088K
+Idle exit:                  untracked
+----
+
+leaks Report Version: 4.0, multi-line stacks
+Process 69210: 183 nodes malloced for 15 KB
+Process 69210: 0 leaks for 0 total leaked bytes.
+

@@ -1,0 +1,5 @@
+#!/bin/sh
+# The only permitted way to start CBMC in this project: one run at a time,
+# killed above 4 GB or 300 s. Override with CBMC_MEM_GB / CBMC_TIME_S.
+here=$(cd "$(dirname "$0")" && pwd)
+exec python3 "$here/run_capped.py" --mem-gb "${CBMC_MEM_GB:-4}" --time-s "${CBMC_TIME_S:-300}" -- cbmc "$@"

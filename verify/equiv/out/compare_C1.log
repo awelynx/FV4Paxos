@@ -1,0 +1,4 @@
+COMPARE label=C1 records=211 input_lines_equal=211 c_status_ok=211 set_equal=211 ordered_equal=211 multiset_equal=211 nil_flag_equal=211 mismatching_records=0
+COMPARE_DIRECTIONS label=C1 go_successors_missing_in_c=0 (in 0 records) c_successors_missing_in_go=0 (in 0 records)
+COMPARE_TOTALS label=C1 go_successors=237 c_successors=237 go_two_successor_records=26 c_two_successor_records=26
+COMPARE_MISMATCH_KINDS label=C1 status_not_ok=0 successor_count_differs=0 same_count_node_state_differs=0 same_count_same_node_states_outbox_differs=0 first_ids=

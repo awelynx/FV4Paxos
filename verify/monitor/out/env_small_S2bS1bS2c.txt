@@ -1,0 +1,9 @@
+date: 2026-11-26T04:39:17Z  mode: small  large scenarios: S2b S1b S2c
+go: go version go1.25.1 darwin/arm64
+commit: 06596fb9cdf0b0f6ec3e90125321fb6956b7719b (yuxuan/part-c-verify)
+frozen dirs dirty (expect empty): 
+sha256 server.go:           93ff4b5aa0c992d9d1480e1c929b7becc8e06ac01d57feee526d3c8331d17e8c
+sha256 server_k1.go:        4e82789949ebb5478540b8b7501cb5ee562c3b4a107f41452d88722711ab7de7
+sha256 monitor.go:          e7f99d34c03331c8edc5f4965c04012a1146178314f9f9aa0880cc6c67cbf142
+sha256 search_driver.go:    36ab2734be0d68c450adc32b0a7f4af3a0fac20c4d0c445dbb9f33f14bed083c
+sha256 monitor_selftest.go: cb36b6cc8f22140d119948e106bcf0e08aa7f76f81311a0e2910a2c09924b83e

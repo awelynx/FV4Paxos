@@ -1,0 +1,2 @@
+r22_split_k6                 DID-NOT-FINISH    600.11s    1130 MB  killed at the 600s limit; last phase: Starting Bounded Model Checking
+summary: verify/cbmc/logs/summary.tsv

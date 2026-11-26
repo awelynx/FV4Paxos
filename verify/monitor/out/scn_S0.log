@@ -1,0 +1,93 @@
+=== RUN   TestMonitorSearch
+MON mode=clean monitor_quorum=2
+MON S0 scenario: init=[v1 <nil> <nil>] prefix_timers=[0] any_time_timers=[0 0 0] s2_guard=false dup=0 drop=0 isolate_s3=false from_S0_terminal=false lean=false
+MON S0/protocol-only FINISHED states=883 edges=2842 max_depth=16 max_frontier=180 max_pending=5 zero_successor_deliveries=0 time=0.01s peak_rss=11MB mode=lean (hashed visited set only)
+MON S0/protocol-only pilot check: states MATCHES pilot 883, edges MATCHES pilot 2842
+MON S0/protocol-only events: timer=1 deliver=2841 duplicate=0 drop=0
+MON S0/protocol-only terminal states: total=1 by_number_of_learned_nodes: 0=0 1=0 2=0 3=1
+MON S0/protocol-only   terminal class x1 (first at depth 16): learned=3 s1:phase=decide,sid=1,N=1,ok=0/0 any_time_timers_used=[0 0 0] dup=0 drop=0 undeliverable_pending=0
+MON S0/with-history FINISHED states=883 edges=2842 max_depth=16 max_frontier=180 max_pending=5 zero_successor_deliveries=0 time=0.02s peak_rss=13MB mode=full (parent indices and edge list kept)
+MON S0/with-history projection: protocol_states=883 (MATCHES pilot 883) protocol_edges=2842 (MATCHES pilot 2842) distinct_monitor_histories=38
+MON S0/with-history events: timer=1 deliver=2841 duplicate=0 drop=0
+MON S0/with-history terminal states: total=1 by_number_of_learned_nodes: 0=0 1=0 2=0 3=1
+MON S0/with-history   terminal class x1 (first at depth 16): learned=3 s1:phase=decide,sid=1,N=1,ok=0/0 any_time_timers_used=[0 0 0] dup=0 drop=0 undeliverable_pending=0
+MON S0 projection cross-check against the separate protocol-only search: states 883 vs 883, edges 2842 vs 2842: true
+MON S0/with-history alarm_edges=0
+MON S0/with-history ALARMS: none (Q2a Q2b Q3 Q4 Q5a Q5b accept-evidence-mismatch H1 H2 H3)
+MON S0/with-history antecedents (edges): Q5a learn_transitions=876 | Q5b decide_emissions=165 | Q4 handler_already_learned=524 (decide_redelivered=0 timer=0) | votes: accept_requests_handled=471 answered_ok=471 new_votes=471 answered_not_ok=0 | H1: n_p_increased=129 accept_request_below_promise=0 | H2: accept_emissions=15 of_which_ballot_already_used_by_other_sender_or_session=0 | H3: accept_emissions=15 of_which_promise_log_had_accepted_value=0 ok_promises_with_accepted_ballot_logged=0 ok_promises_with_va_but_na_zero_delivered=36
+MON S0/with-history antecedents (states): Q2a some_value_chosen=798 two_values_activated=0 | Q2b at_least_two_nodes_learned=307 | W9 s1_and_s2_learned=155
+MON S0/with-history witness counts: W1 chosen_states=798 W2 learned_states=526 W3 two_successor_deliveries=144 W5 already_counted_edges=0 W6 old_session_reply_edges=0 (of_which_noop_verified=0) W7 adoption_edges=0 W8a edges=0 states=0 W10 states=120 prepare_rejected_edges=195
+MON S0/with-history W1 (some value is chosen): states=798
+MON S0/with-history W1 shortest example (7 events): timer s1; prepare s1->s1; promise s1->s1; prepare s1->s3; promise s3->s1 #0/2; accept-request s1->s3; accept-request s1->s1
+MON S0/with-history W1   event 1: timer s1 [successor 0 of 1; emits prepare s1->s1 (sid=1 N=1), prepare s1->s2 (sid=1 N=1), prepare s1->s3 (sid=1 N=1)]
+MON S0/with-history W1   event 2: deliver prepare s1->s1 (sid=1 N=1) [successor 0 of 1; emits promise s1->s1 (sid=1 ok=true Np=0 Na=0 Va=<nil>)]
+MON S0/with-history W1   event 3: deliver promise s1->s1 (sid=1 ok=true Np=0 Na=0 Va=<nil>) [successor 0 of 1; emits nothing]
+MON S0/with-history W1   event 4: deliver prepare s1->s3 (sid=1 N=1) [successor 0 of 1; emits promise s3->s1 (sid=1 ok=true Np=0 Na=0 Va=<nil>)]
+MON S0/with-history W1   event 5: deliver promise s3->s1 (sid=1 ok=true Np=0 Na=0 Va=<nil>) [successor 0 of 2; emits accept-request s1->s1 (sid=1 N=1 V=v1), accept-request s1->s2 (sid=1 N=1 V=v1), accept-request s1->s3 (sid=1 N=1 V=v1)]
+MON S0/with-history W1   event 6: deliver accept-request s1->s3 (sid=1 N=1 V=v1) [successor 0 of 1; emits accept-response s3->s1 (sid=1 ok=true Np=1)]
+MON S0/with-history W1   event 7: deliver accept-request s1->s1 (sid=1 N=1 V=v1) [successor 0 of 1; emits accept-response s1->s1 (sid=1 ok=true Np=1)]
+MON S0/with-history W1   end state: learned: s1=<nil> s2=<nil> s3=<nil>; votes={(s1,1,"v1") (s3,1,"v1")}
+MON S0/with-history W2 (some node has learned): states=526
+MON S0/with-history W2 shortest example (10 events): timer s1; prepare s1->s1; promise s1->s1; prepare s1->s3; promise s3->s1 #0/2; accept-request s1->s3; accept-response s3->s1; accept-request s1->s2; accept-response s2->s1 #0/2; decide s1->s3
+MON S0/with-history W2   event 1: timer s1 [successor 0 of 1; emits prepare s1->s1 (sid=1 N=1), prepare s1->s2 (sid=1 N=1), prepare s1->s3 (sid=1 N=1)]
+MON S0/with-history W2   event 2: deliver prepare s1->s1 (sid=1 N=1) [successor 0 of 1; emits promise s1->s1 (sid=1 ok=true Np=0 Na=0 Va=<nil>)]
+MON S0/with-history W2   event 3: deliver promise s1->s1 (sid=1 ok=true Np=0 Na=0 Va=<nil>) [successor 0 of 1; emits nothing]
+MON S0/with-history W2   event 4: deliver prepare s1->s3 (sid=1 N=1) [successor 0 of 1; emits promise s3->s1 (sid=1 ok=true Np=0 Na=0 Va=<nil>)]
+MON S0/with-history W2   event 5: deliver promise s3->s1 (sid=1 ok=true Np=0 Na=0 Va=<nil>) [successor 0 of 2; emits accept-request s1->s1 (sid=1 N=1 V=v1), accept-request s1->s2 (sid=1 N=1 V=v1), accept-request s1->s3 (sid=1 N=1 V=v1)]
+MON S0/with-history W2   event 6: deliver accept-request s1->s3 (sid=1 N=1 V=v1) [successor 0 of 1; emits accept-response s3->s1 (sid=1 ok=true Np=1)]
+MON S0/with-history W2   event 7: deliver accept-response s3->s1 (sid=1 ok=true Np=1) [successor 0 of 1; emits nothing]
+MON S0/with-history W2   event 8: deliver accept-request s1->s2 (sid=1 N=1 V=v1) [successor 0 of 1; emits accept-response s2->s1 (sid=1 ok=true Np=0)]
+MON S0/with-history W2   event 9: deliver accept-response s2->s1 (sid=1 ok=true Np=0) [successor 0 of 2; emits decide s1->s1 (sid=1 V=v1), decide s1->s2 (sid=1 V=v1), decide s1->s3 (sid=1 V=v1)]
+MON S0/with-history W2   event 10: deliver decide s1->s3 (sid=1 V=v1) [successor 0 of 1; emits nothing]
+MON S0/with-history W2   end state: learned: s1=<nil> s2=<nil> s3="v1"; votes={(s2,1,"v1") (s3,1,"v1")}
+MON S0/with-history W3 (a delivery returns two successors): deliveries=144 with_two_distinct_successor_states_both_expanded=144
+MON S0/with-history W3 shortest example: after 4 events the next delivery has two successors: timer s1; prepare s1->s1; promise s1->s1; prepare s1->s3
+MON S0/with-history W3   branch 0: deliver promise s3->s1 (sid=1 ok=true Np=0 Na=0 Va=<nil>) [successor 0 of 2; emits accept-request s1->s1 (sid=1 N=1 V=v1), accept-request s1->s2 (sid=1 N=1 V=v1), accept-request s1->s3 (sid=1 N=1 V=v1)]
+MON S0/with-history W3   branch 1: deliver promise s3->s1 (sid=1 ok=true Np=0 Na=0 Va=<nil>) [successor 1 of 2; emits nothing]
+MON S0/with-history W4 (prepare rejected before anything is chosen, value chosen later on the path): edges=6 (all prepare_rejected_edges=195)
+MON S0/with-history W4 example (8 events, shortest prefix to a rejection plus shortest continuation): timer s1; prepare s1->s1; promise s1->s1; prepare s1->s3; promise s3->s1 #0/2; accept-request s1->s2; prepare s1->s2; accept-request s1->s3
+MON S0/with-history W4   event 1: timer s1 [successor 0 of 1; emits prepare s1->s1 (sid=1 N=1), prepare s1->s2 (sid=1 N=1), prepare s1->s3 (sid=1 N=1)]
+MON S0/with-history W4   event 2: deliver prepare s1->s1 (sid=1 N=1) [successor 0 of 1; emits promise s1->s1 (sid=1 ok=true Np=0 Na=0 Va=<nil>)]
+MON S0/with-history W4   event 3: deliver promise s1->s1 (sid=1 ok=true Np=0 Na=0 Va=<nil>) [successor 0 of 1; emits nothing]
+MON S0/with-history W4   event 4: deliver prepare s1->s3 (sid=1 N=1) [successor 0 of 1; emits promise s3->s1 (sid=1 ok=true Np=0 Na=0 Va=<nil>)]
+MON S0/with-history W4   event 5: deliver promise s3->s1 (sid=1 ok=true Np=0 Na=0 Va=<nil>) [successor 0 of 2; emits accept-request s1->s1 (sid=1 N=1 V=v1), accept-request s1->s2 (sid=1 N=1 V=v1), accept-request s1->s3 (sid=1 N=1 V=v1)]
+MON S0/with-history W4   event 6: deliver accept-request s1->s2 (sid=1 N=1 V=v1) [successor 0 of 1; emits accept-response s2->s1 (sid=1 ok=true Np=0)]
+MON S0/with-history W4   event 7: deliver prepare s1->s2 (sid=1 N=1) [successor 0 of 1; emits promise s2->s1 (sid=1 ok=false Np=1 Na=1 Va=v1)]   <== prepare rejected (Ok=false)
+MON S0/with-history W4   event 8: deliver accept-request s1->s3 (sid=1 N=1 V=v1) [successor 0 of 1; emits accept-response s3->s1 (sid=1 ok=true Np=1)]   <== a value is chosen now
+MON S0/with-history W4   end state: learned: s1=<nil> s2=<nil> s3=<nil>; votes={(s2,1,"v1") (s3,1,"v1")}
+MON S0/with-history W5 (a reply from a peer already counted in this session and phase): edges=0
+MON S0/with-history W6 (a reply from an old session): edges=0
+MON S0/with-history W7 (AcceptRequest value differs from the proposer's initial value): edges=0
+MON S0/with-history W8a (Ok promises with two different non-zero n_a in one session): edges=0
+MON S0/with-history W9 (both s1 and s2 have learned): states=155
+MON S0/with-history W9 shortest example (11 events): timer s1; prepare s1->s1; promise s1->s1; prepare s1->s3; promise s3->s1 #0/2; accept-request s1->s3; accept-response s3->s1; accept-request s1->s2; accept-response s2->s1 #0/2; decide s1->s1; decide s1->s2
+MON S0/with-history W9   event 1: timer s1 [successor 0 of 1; emits prepare s1->s1 (sid=1 N=1), prepare s1->s2 (sid=1 N=1), prepare s1->s3 (sid=1 N=1)]
+MON S0/with-history W9   event 2: deliver prepare s1->s1 (sid=1 N=1) [successor 0 of 1; emits promise s1->s1 (sid=1 ok=true Np=0 Na=0 Va=<nil>)]
+MON S0/with-history W9   event 3: deliver promise s1->s1 (sid=1 ok=true Np=0 Na=0 Va=<nil>) [successor 0 of 1; emits nothing]
+MON S0/with-history W9   event 4: deliver prepare s1->s3 (sid=1 N=1) [successor 0 of 1; emits promise s3->s1 (sid=1 ok=true Np=0 Na=0 Va=<nil>)]
+MON S0/with-history W9   event 5: deliver promise s3->s1 (sid=1 ok=true Np=0 Na=0 Va=<nil>) [successor 0 of 2; emits accept-request s1->s1 (sid=1 N=1 V=v1), accept-request s1->s2 (sid=1 N=1 V=v1), accept-request s1->s3 (sid=1 N=1 V=v1)]
+MON S0/with-history W9   event 6: deliver accept-request s1->s3 (sid=1 N=1 V=v1) [successor 0 of 1; emits accept-response s3->s1 (sid=1 ok=true Np=1)]
+MON S0/with-history W9   event 7: deliver accept-response s3->s1 (sid=1 ok=true Np=1) [successor 0 of 1; emits nothing]
+MON S0/with-history W9   event 8: deliver accept-request s1->s2 (sid=1 N=1 V=v1) [successor 0 of 1; emits accept-response s2->s1 (sid=1 ok=true Np=0)]
+MON S0/with-history W9   event 9: deliver accept-response s2->s1 (sid=1 ok=true Np=0) [successor 0 of 2; emits decide s1->s1 (sid=1 V=v1), decide s1->s2 (sid=1 V=v1), decide s1->s3 (sid=1 V=v1)]
+MON S0/with-history W9   event 10: deliver decide s1->s1 (sid=1 V=v1) [successor 0 of 1; emits nothing]
+MON S0/with-history W9   event 11: deliver decide s1->s2 (sid=1 V=v1) [successor 0 of 1; emits nothing]
+MON S0/with-history W9   end state: learned: s1="v1" s2="v1" s3=<nil>; votes={(s2,1,"v1") (s3,1,"v1")}
+MON S0/with-history W10 (a node has learned but never voted): states=120
+MON S0/with-history W10 shortest example (10 events): timer s1; prepare s1->s1; promise s1->s1; prepare s1->s3; promise s3->s1 #0/2; accept-request s1->s3; accept-response s3->s1; accept-request s1->s2; accept-response s2->s1 #0/2; decide s1->s1
+MON S0/with-history W10   event 1: timer s1 [successor 0 of 1; emits prepare s1->s1 (sid=1 N=1), prepare s1->s2 (sid=1 N=1), prepare s1->s3 (sid=1 N=1)]
+MON S0/with-history W10   event 2: deliver prepare s1->s1 (sid=1 N=1) [successor 0 of 1; emits promise s1->s1 (sid=1 ok=true Np=0 Na=0 Va=<nil>)]
+MON S0/with-history W10   event 3: deliver promise s1->s1 (sid=1 ok=true Np=0 Na=0 Va=<nil>) [successor 0 of 1; emits nothing]
+MON S0/with-history W10   event 4: deliver prepare s1->s3 (sid=1 N=1) [successor 0 of 1; emits promise s3->s1 (sid=1 ok=true Np=0 Na=0 Va=<nil>)]
+MON S0/with-history W10   event 5: deliver promise s3->s1 (sid=1 ok=true Np=0 Na=0 Va=<nil>) [successor 0 of 2; emits accept-request s1->s1 (sid=1 N=1 V=v1), accept-request s1->s2 (sid=1 N=1 V=v1), accept-request s1->s3 (sid=1 N=1 V=v1)]
+MON S0/with-history W10   event 6: deliver accept-request s1->s3 (sid=1 N=1 V=v1) [successor 0 of 1; emits accept-response s3->s1 (sid=1 ok=true Np=1)]
+MON S0/with-history W10   event 7: deliver accept-response s3->s1 (sid=1 ok=true Np=1) [successor 0 of 1; emits nothing]
+MON S0/with-history W10   event 8: deliver accept-request s1->s2 (sid=1 N=1 V=v1) [successor 0 of 1; emits accept-response s2->s1 (sid=1 ok=true Np=0)]
+MON S0/with-history W10   event 9: deliver accept-response s2->s1 (sid=1 ok=true Np=0) [successor 0 of 2; emits decide s1->s1 (sid=1 V=v1), decide s1->s2 (sid=1 V=v1), decide s1->s3 (sid=1 V=v1)]
+MON S0/with-history W10   event 10: deliver decide s1->s1 (sid=1 V=v1) [successor 0 of 1; emits nothing]
+MON S0/with-history W10   end state: learned: s1="v1" s2=<nil> s3=<nil>; votes={(s2,1,"v1") (s3,1,"v1")}
+MON S0 process peak_rss=13MB
+--- PASS: TestMonitorSearch (0.03s)
+PASS
+ok  	coms4113/hw5/pkg/paxos	0.082s
+exit=0

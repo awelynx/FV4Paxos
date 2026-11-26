@@ -1,0 +1,4 @@
+COMPARE label=S2a records=1484 input_lines_equal=1484 c_status_ok=1484 set_equal=1484 ordered_equal=1484 multiset_equal=1484 nil_flag_equal=1484 mismatching_records=0
+COMPARE_DIRECTIONS label=S2a go_successors_missing_in_c=0 (in 0 records) c_successors_missing_in_go=0 (in 0 records)
+COMPARE_TOTALS label=S2a go_successors=1536 c_successors=1536 go_two_successor_records=52 c_two_successor_records=52
+COMPARE_MISMATCH_KINDS label=S2a status_not_ok=0 successor_count_differs=0 same_count_node_state_differs=0 same_count_same_node_states_outbox_differs=0 first_ids=

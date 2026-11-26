@@ -1,0 +1,1 @@
+EQUIV_REPLAY paths=37 steps=217 longest_path=11 handler_calls=241 status_not_ok=0 states_checked=37 state_equal=37 state_differ=0 enabled_events=38 successors_equal=38 successors_differ=0 missing_in_evaluator=0 live_node_mutated=0 shape_checks=873 shape_bad=0 evaluator_records=19

@@ -1,0 +1,63 @@
+=== RUN   TestMonitorSearch
+MON mode=clean monitor_quorum=2
+MON S2c scenario: init=[v1 v2 <nil>] prefix_timers=[] any_time_timers=[1 1 0] s2_guard=false dup=0 drop=0 isolate_s3=false from_S0_terminal=false lean=true
+MON S2c/with-history progress: depth=1 states=3 edges=2 next_frontier=2 elapsed=0s peak_rss=6MB
+MON S2c/with-history progress: depth=2 states=10 edges=10 next_frontier=7 elapsed=0s peak_rss=6MB
+MON S2c/with-history progress: depth=3 states=30 edges=40 next_frontier=20 elapsed=0s peak_rss=6MB
+MON S2c/with-history progress: depth=4 states=80 edges=130 next_frontier=50 elapsed=0s peak_rss=6MB
+MON S2c/with-history progress: depth=5 states=210 edges=394 next_frontier=130 elapsed=0s peak_rss=8MB
+MON S2c/with-history progress: depth=6 states=514 edges=1102 next_frontier=304 elapsed=0s peak_rss=10MB
+MON S2c/with-history progress: depth=7 states=1144 edges=2760 next_frontier=630 elapsed=0s peak_rss=11MB
+MON S2c/with-history progress: depth=8 states=2368 edges=6206 next_frontier=1224 elapsed=0s peak_rss=12MB
+MON S2c/with-history progress: depth=9 states=4770 edges=13038 next_frontier=2402 elapsed=0s peak_rss=15MB
+MON S2c/with-history progress: depth=10 states=9661 edges=27090 next_frontier=4891 elapsed=0s peak_rss=21MB
+MON S2c/with-history progress: depth=11 states=19399 edges=56914 next_frontier=9738 elapsed=0s peak_rss=34MB
+MON S2c/with-history progress: depth=12 states=37465 edges=117636 next_frontier=18066 elapsed=1s peak_rss=56MB
+MON S2c/with-history progress: depth=13 states=68935 edges=231572 next_frontier=31470 elapsed=1s peak_rss=95MB
+MON S2c/with-history progress: depth=14 states=121795 edges=431654 next_frontier=52860 elapsed=2s peak_rss=160MB
+MON S2c/with-history progress: depth=15 states=207983 edges=770348 next_frontier=86188 elapsed=4s peak_rss=259MB
+MON S2c/with-history progress: depth=16 states=342013 edges=1325862 next_frontier=134030 elapsed=8s peak_rss=410MB
+MON S2c/with-history progress: depth=17 states=539195 edges=2194190 next_frontier=197182 elapsed=13s peak_rss=631MB
+MON S2c/with-history progress: depth=18 states=819045 edges=3485622 next_frontier=279850 elapsed=21s peak_rss=870MB
+MON S2c/with-history progress: depth=19 states=1210211 edges=5352238 next_frontier=391166 elapsed=32s peak_rss=1251MB
+MON S2c/with-history progress: depth=20 states=1741399 edges=7998394 next_frontier=531188 elapsed=49s peak_rss=1718MB
+MON S2c/with-history progress: depth=21 states=2415327 edges=11578302 next_frontier=673928 elapsed=73s peak_rss=2304MB
+MON S2c/with-history progress: depth=22 states=3189217 edges=16014090 next_frontier=773890 elapsed=103s peak_rss=2682MB
+MON S2c/with-history progress: depth=23 states=3985551 edges=20932926 next_frontier=796334 elapsed=145s peak_rss=3024MB
+MON S2c/with-history progress: depth=24 states=4719705 edges=25803698 next_frontier=734154 elapsed=180s peak_rss=3108MB
+MON S2c/with-history progress: depth=25 states=5319799 edges=30109608 next_frontier=600094 elapsed=208s peak_rss=3109MB
+MON S2c/with-history progress: depth=26 states=5740929 edges=33439970 next_frontier=421130 elapsed=249s peak_rss=3109MB
+MON S2c/with-history progress: depth=27 states=5982019 edges=35590388 next_frontier=241090 elapsed=269s peak_rss=3109MB
+MON S2c/with-history progress: depth=28 states=6087689 edges=36675850 next_frontier=105670 elapsed=275s peak_rss=3109MB
+MON S2c/with-history progress: depth=29 states=6120575 edges=37072400 next_frontier=32886 elapsed=277s peak_rss=3109MB
+MON S2c/with-history progress: depth=30 states=6127141 edges=37167680 next_frontier=6566 elapsed=277s peak_rss=3109MB
+MON S2c/with-history progress: depth=31 states=6127847 edges=37180638 next_frontier=706 elapsed=277s peak_rss=3109MB
+MON S2c/with-history progress: depth=32 states=6127873 edges=37181344 next_frontier=26 elapsed=277s peak_rss=3109MB
+MON S2c/with-history progress: depth=33 states=6127873 edges=37181344 next_frontier=0 elapsed=277s peak_rss=3109MB
+MON S2c/with-history FINISHED states=6127873 edges=37181344 max_depth=32 max_frontier=796334 max_pending=10 zero_successor_deliveries=0 time=277.10s peak_rss=3109MB mode=lean (hashed visited set only)
+MON S2c/with-history projection: protocol_states=5149125 (MATCHES pilot 5149125) protocol_edges=31935104 (MATCHES pilot 31935104) distinct_monitor_histories=2898
+MON S2c/with-history events: timer=1766 deliver=37179578 duplicate=0 drop=0
+MON S2c/with-history terminal states: total=58 by_number_of_learned_nodes: 0=0 1=0 2=0 3=58
+MON S2c/with-history   terminal class x1 (first at depth 29): learned=3 s1:phase=accept,sid=1,N=1,ok=0/3 s2:phase=decide,sid=1,N=2,ok=0/0 any_time_timers_used=[1 1 0] dup=0 drop=0 undeliverable_pending=0
+MON S2c/with-history   terminal class x12 (first at depth 29): learned=3 s1:phase=accept,sid=1,N=1,ok=1/3 s2:phase=decide,sid=1,N=2,ok=0/0 any_time_timers_used=[1 1 0] dup=0 drop=0 undeliverable_pending=0
+MON S2c/with-history   terminal class x13 (first at depth 32): learned=3 s1:phase=decide,sid=1,N=1,ok=0/0 s2:phase=decide,sid=1,N=2,ok=0/0 any_time_timers_used=[1 1 0] dup=0 drop=0 undeliverable_pending=0
+MON S2c/with-history   terminal class x1 (first at depth 23): learned=3 s1:phase=decide,sid=1,N=1,ok=0/0 s2:phase=propose,sid=1,N=1,ok=0/3 any_time_timers_used=[1 1 0] dup=0 drop=0 undeliverable_pending=0
+MON S2c/with-history   terminal class x1 (first at depth 23): learned=3 s1:phase=decide,sid=1,N=1,ok=0/0 s2:phase=propose,sid=1,N=1,ok=1/3 any_time_timers_used=[1 1 0] dup=0 drop=0 undeliverable_pending=0
+MON S2c/with-history   terminal class x1 (first at depth 29): learned=3 s1:phase=decide,sid=1,N=2,ok=0/0 s2:phase=accept,sid=1,N=1,ok=0/3 any_time_timers_used=[1 1 0] dup=0 drop=0 undeliverable_pending=0
+MON S2c/with-history   terminal class x12 (first at depth 29): learned=3 s1:phase=decide,sid=1,N=2,ok=0/0 s2:phase=accept,sid=1,N=1,ok=1/3 any_time_timers_used=[1 1 0] dup=0 drop=0 undeliverable_pending=0
+MON S2c/with-history   terminal class x13 (first at depth 32): learned=3 s1:phase=decide,sid=1,N=2,ok=0/0 s2:phase=decide,sid=1,N=1,ok=0/0 any_time_timers_used=[1 1 0] dup=0 drop=0 undeliverable_pending=0
+MON S2c/with-history   terminal class x1 (first at depth 23): learned=3 s1:phase=decide,sid=1,N=2,ok=0/0 s2:phase=propose,sid=1,N=1,ok=1/3 any_time_timers_used=[1 1 0] dup=0 drop=0 undeliverable_pending=0
+MON S2c/with-history   terminal class x1 (first at depth 23): learned=3 s1:phase=propose,sid=1,N=1,ok=0/3 s2:phase=decide,sid=1,N=1,ok=0/0 any_time_timers_used=[1 1 0] dup=0 drop=0 undeliverable_pending=0
+MON S2c/with-history   terminal class x1 (first at depth 23): learned=3 s1:phase=propose,sid=1,N=1,ok=1/3 s2:phase=decide,sid=1,N=1,ok=0/0 any_time_timers_used=[1 1 0] dup=0 drop=0 undeliverable_pending=0
+MON S2c/with-history   terminal class x1 (first at depth 23): learned=3 s1:phase=propose,sid=1,N=1,ok=1/3 s2:phase=decide,sid=1,N=2,ok=0/0 any_time_timers_used=[1 1 0] dup=0 drop=0 undeliverable_pending=0
+MON S2c/with-history alarm_edges=0
+MON S2c/with-history ALARMS: none (Q2a Q2b Q3 Q4 Q5a Q5b accept-evidence-mismatch H1 H2 H3)
+MON S2c/with-history antecedents (edges): Q5a learn_transitions=7596048 | Q5b decide_emissions=1986670 | Q4 handler_already_learned=15572712 (decide_redelivered=3133632 timer=608) | votes: accept_requests_handled=5388660 answered_ok=3109996 new_votes=3109996 answered_not_ok=2278664 | H1: n_p_increased=534422 accept_request_below_promise=2278664 | H2: accept_emissions=128194 of_which_ballot_already_used_by_other_sender_or_session=0 | H3: accept_emissions=128194 of_which_promise_log_had_accepted_value=67332 ok_promises_with_accepted_ballot_logged=1068978 ok_promises_with_va_but_na_zero_delivered=355152
+MON S2c/with-history antecedents (states): Q2a some_value_chosen=5998666 two_values_activated=6126108 | Q2b at_least_two_nodes_learned=3419840 | W9 s1_and_s2_learned=2024830
+MON S2c/with-history witness counts: W1 chosen_states=5998666 W2 learned_states=4840166 W3 two_successor_deliveries=1509808 W5 already_counted_edges=0 W6 old_session_reply_edges=0 (of_which_noop_verified=0) W7 adoption_edges=67332 W8a edges=0 states=0 W10 states=517392 prepare_rejected_edges=2470328
+MON S2c process peak_rss=3109MB
+--- PASS: TestMonitorSearch (277.10s)
+PASS
+ok  	coms4113/hw5/pkg/paxos	277.238s
+run_capped: finished wall=277.8s peak_rss=3.06GB cap=8GB limit=900s
+exit=0

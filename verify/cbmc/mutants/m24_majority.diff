@@ -1,0 +1,12 @@
+--- c1/paxos.c
++++ verify/cbmc/mutants/m24_majority.c
+@@ -456,7 +456,8 @@
+         proposer->success_count = next_int(proposer->success_count);
+     }
+ 
+-    if (proposer->success_count >= (PaxosInt)(total / 2) + 1) {
++    /* MUTANT m24_majority: one success is treated as a majority of three. */
++    if (proposer->success_count >= (PaxosInt)(total / 2)) {
+         status = advance_proposer(&current, preparing, &out->nodes[0]);
+         if (status != PAXOS_OK) {
+             paxos_server_free(&current);

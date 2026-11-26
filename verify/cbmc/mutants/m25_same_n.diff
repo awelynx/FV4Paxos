@@ -1,0 +1,12 @@
+--- c1/paxos.c
++++ verify/cbmc/mutants/m25_same_n.c
+@@ -240,7 +240,8 @@
+     if (proposer->initial_value.kind == PAXOS_VALUE_NIL) {
+         return PAXOS_OK;
+     }
+-    PaxosInt new_n = next_int(server->attribute.n_p);
++    /* MUTANT m25_same_n: the proposal number is n_p, not n_p + 1. */
++    PaxosInt new_n = server->attribute.n_p;
+     PaxosInt new_session = next_int(proposer->session_id);
+     bool *responses = new_responses(server->attribute.peer_count);
+     if (responses == NULL) {

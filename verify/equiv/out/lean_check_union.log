@@ -1,0 +1,4 @@
+UNION label=full records=1484 new=1484 union_after=1484 new_TIMER=2 new_PRQ=302 new_PRS=896 new_ARQ=108 new_ARS=96 new_DRQ=80
+UNION label=lean records=1484 new=0 union_after=1484 new_TIMER=0 new_PRQ=0 new_PRS=0 new_ARQ=0 new_ARS=0 new_DRQ=0
+UNION_TOTAL distinct=1484 conflicts=0
+UNION_SAMESET true

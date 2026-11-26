@@ -1,0 +1,44 @@
+=== RUN   TestMonitorSearch
+MON mode=clean monitor_quorum=2
+MON S1c scenario: init=[v1 <nil> <nil>] prefix_timers=[0] any_time_timers=[0 0 0] s2_guard=false dup=0 drop=0 isolate_s3=false from_S0_terminal=true lean=false
+MON S1c/protocol-only FINISHED states=847 edges=2746 max_depth=16 max_frontier=171 max_pending=5 zero_successor_deliveries=0 time=0.01s peak_rss=12MB mode=lean (hashed visited set only)
+MON S1c/protocol-only pilot check: states MATCHES pilot 847, edges MATCHES pilot 2746
+MON S1c/protocol-only events: timer=1 deliver=2745 duplicate=0 drop=0
+MON S1c/protocol-only terminal states: total=1 by_number_of_learned_nodes: 0=0 1=0 2=0 3=1
+MON S1c/protocol-only   terminal class x1 (first at depth 16): learned=3 s1:phase=decide,sid=2,N=2,ok=0/0 any_time_timers_used=[0 0 0] dup=0 drop=0 undeliverable_pending=0
+MON S1c/with-history starts from 1 root(s): the S0 terminal state with each distinct history
+MON S1c/with-history FINISHED states=991 edges=3070 max_depth=16 max_frontier=201 max_pending=5 zero_successor_deliveries=0 time=0.02s peak_rss=13MB mode=full (parent indices and edge list kept)
+MON S1c/with-history projection: protocol_states=847 (MATCHES pilot 847) protocol_edges=2746 (MATCHES pilot 2746) distinct_monitor_histories=40
+MON S1c/with-history events: timer=1 deliver=3069 duplicate=0 drop=0
+MON S1c/with-history terminal states: total=4 by_number_of_learned_nodes: 0=0 1=0 2=0 3=4
+MON S1c/with-history   terminal class x4 (first at depth 16): learned=3 s1:phase=decide,sid=2,N=2,ok=0/0 any_time_timers_used=[0 0 0] dup=0 drop=0 undeliverable_pending=0
+MON S1c projection cross-check against the separate protocol-only search: states 847 vs 847, edges 2746 vs 2746: true
+MON S1c/with-history alarm_edges=0
+MON S1c/with-history ALARMS: none (Q2a Q2b Q3 Q4 Q5a Q5b accept-evidence-mismatch H1 H2 H3)
+MON S1c/with-history antecedents (edges): Q5a learn_transitions=0 | Q5b decide_emissions=183 | Q4 handler_already_learned=3070 (decide_redelivered=1020 timer=1) | votes: accept_requests_handled=525 answered_ok=525 new_votes=525 answered_not_ok=0 | H1: n_p_increased=129 accept_request_below_promise=0 | H2: accept_emissions=15 of_which_ballot_already_used_by_other_sender_or_session=0 | H3: accept_emissions=15 of_which_promise_log_had_accepted_value=15 ok_promises_with_accepted_ballot_logged=285 ok_promises_with_va_but_na_zero_delivered=0
+MON S1c/with-history antecedents (states): Q2a some_value_chosen=991 two_values_activated=0 | Q2b at_least_two_nodes_learned=991 | W9 s1_and_s2_learned=991
+MON S1c/with-history witness counts: W1 chosen_states=991 W2 learned_states=991 W3 two_successor_deliveries=156 W5 already_counted_edges=0 W6 old_session_reply_edges=0 (of_which_noop_verified=0) W7 adoption_edges=0 W8a edges=0 states=0 W10 states=0 prepare_rejected_edges=195
+MON S1c/with-history W1 (some value is chosen): states=991
+MON S1c/with-history W1 shortest example (0 events): 
+MON S1c/with-history W1   (the scenario's initial state, empty path)
+MON S1c/with-history W2 (some node has learned): states=991
+MON S1c/with-history W2 shortest example (0 events): 
+MON S1c/with-history W2   (the scenario's initial state, empty path)
+MON S1c/with-history W3 (a delivery returns two successors): deliveries=156 with_two_distinct_successor_states_both_expanded=156
+MON S1c/with-history W3 shortest example: after 4 events the next delivery has two successors: timer s1; prepare s1->s1; promise s1->s1; prepare s1->s3
+MON S1c/with-history W3   branch 0: deliver promise s3->s1 (sid=2 ok=true Np=1 Na=1 Va=v1) [successor 0 of 2; emits accept-request s1->s1 (sid=2 N=2 V=v1), accept-request s1->s2 (sid=2 N=2 V=v1), accept-request s1->s3 (sid=2 N=2 V=v1)]
+MON S1c/with-history W3   branch 1: deliver promise s3->s1 (sid=2 ok=true Np=1 Na=1 Va=v1) [successor 1 of 2; emits nothing]
+MON S1c/with-history W4 (prepare rejected before anything is chosen, value chosen later on the path): edges=0 (all prepare_rejected_edges=195)
+MON S1c/with-history W5 (a reply from a peer already counted in this session and phase): edges=0
+MON S1c/with-history W6 (a reply from an old session): edges=0
+MON S1c/with-history W7 (AcceptRequest value differs from the proposer's initial value): edges=0
+MON S1c/with-history W8a (Ok promises with two different non-zero n_a in one session): edges=0
+MON S1c/with-history W9 (both s1 and s2 have learned): states=991
+MON S1c/with-history W9 shortest example (0 events): 
+MON S1c/with-history W9   (the scenario's initial state, empty path)
+MON S1c/with-history W10 (a node has learned but never voted): states=0
+MON S1c process peak_rss=13MB
+--- PASS: TestMonitorSearch (0.05s)
+PASS
+ok  	coms4113/hw5/pkg/paxos	0.106s
+exit=0

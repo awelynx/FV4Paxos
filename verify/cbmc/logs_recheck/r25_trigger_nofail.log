@@ -1,0 +1,1285 @@
+CBMC version 6.11.0 (cbmc-6.11.0) 64-bit arm64 macos
+Type-checking paxos
+Type-checking r25_propose
+Generating GOTO Program
+Adding CPROVER library (arm64)
+Removal of function pointers and virtual functions
+Removing unused functions
+Dropping 37 of 74 functions (37 used)
+Generic Property Instrumentation
+Running with 8 object bits, 56 offset bits (default)
+Starting Bounded Model Checking
+Unwinding loop broadcast.0 iteration 1 file c1/paxos.c line 229 function broadcast thread 0
+Unwinding loop broadcast.0 iteration 2 file c1/paxos.c line 229 function broadcast thread 0
+Unwinding loop broadcast.0 iteration 3 file c1/paxos.c line 229 function broadcast thread 0
+Unwinding loop paxos_successors_free.0 iteration 1 file c1/paxos.c line 156 function paxos_successors_free thread 0
+Unwinding loop paxos_successors_free.0 iteration 2 file c1/paxos.c line 156 function paxos_successors_free thread 0
+Unwinding loop paxos_successors_free.0 iteration 3 file c1/paxos.c line 156 function paxos_successors_free thread 0
+Runtime Symex: 0.473015s
+size of program expression: 7463 steps
+simple slicing removed 1 assignments
+Generated 2184 VCC(s), 224 remaining after simplification
+Runtime Postprocess Equation: 0.000567959s
+Passing problem to propositional reduction
+converting SSA
+Runtime Convert SSA: 0.0256236s
+Running propositional reduction
+Runtime Post-process: 0.00181938s
+76119 variables, 82549 clauses
+SAT checker: instance is UNSATISFIABLE
+Runtime Solver: 0.104653s
+Runtime decision procedure: 0.130606s
+
+** Results:
+function __CPROVER__start
+[__CPROVER__start.memory-leak.1] dynamically allocated memory never freed in __CPROVER_memory_leak == NULL: SUCCESS
+
+<builtin-library-__builtin___memcpy_chk> function __builtin___memcpy_chk
+[__builtin___memcpy_chk.pointer.1] line 27 same object violation in (const unsigned char *)(const void *)copy.proposer.responses >= (const unsigned char *)(void *)responses + (signed long int)(original_count * sizeof(_Bool) /*1ul*/ ): SUCCESS
+[__builtin___memcpy_chk.pointer_arithmetic.1] line 27 pointer arithmetic: pointer NULL in (const unsigned char *)(void *)responses + (signed long int)(original_count * sizeof(_Bool) /*1ul*/ ): SUCCESS
+[__builtin___memcpy_chk.pointer_arithmetic.2] line 27 pointer arithmetic: pointer invalid in (const unsigned char *)(void *)responses + (signed long int)(original_count * sizeof(_Bool) /*1ul*/ ): SUCCESS
+[__builtin___memcpy_chk.pointer_arithmetic.3] line 27 pointer arithmetic: deallocated dynamic object in (const unsigned char *)(void *)responses + (signed long int)(original_count * sizeof(_Bool) /*1ul*/ ): SUCCESS
+[__builtin___memcpy_chk.pointer_arithmetic.4] line 27 pointer arithmetic: dead object in (const unsigned char *)(void *)responses + (signed long int)(original_count * sizeof(_Bool) /*1ul*/ ): SUCCESS
+[__builtin___memcpy_chk.pointer_arithmetic.5] line 27 pointer arithmetic: pointer outside object bounds in (const unsigned char *)(void *)responses + (signed long int)(original_count * sizeof(_Bool) /*1ul*/ ): SUCCESS
+[__builtin___memcpy_chk.pointer_arithmetic.6] line 27 pointer arithmetic: invalid integer address in (const unsigned char *)(void *)responses + (signed long int)(original_count * sizeof(_Bool) /*1ul*/ ): SUCCESS
+[__builtin___memcpy_chk.pointer_arithmetic.7] line 27 pointer relation: pointer NULL in (const unsigned char *)(const void *)copy.proposer.responses: SUCCESS
+[__builtin___memcpy_chk.pointer_arithmetic.8] line 27 pointer relation: pointer invalid in (const unsigned char *)(const void *)copy.proposer.responses: SUCCESS
+[__builtin___memcpy_chk.pointer_arithmetic.9] line 27 pointer relation: deallocated dynamic object in (const unsigned char *)(const void *)copy.proposer.responses: SUCCESS
+[__builtin___memcpy_chk.pointer_arithmetic.10] line 27 pointer relation: dead object in (const unsigned char *)(const void *)copy.proposer.responses: SUCCESS
+[__builtin___memcpy_chk.pointer_arithmetic.11] line 27 pointer relation: pointer outside object bounds in (const unsigned char *)(const void *)copy.proposer.responses: SUCCESS
+[__builtin___memcpy_chk.pointer_arithmetic.12] line 27 pointer relation: invalid integer address in (const unsigned char *)(const void *)copy.proposer.responses: SUCCESS
+[__builtin___memcpy_chk.pointer.2] line 28 same object violation in (const unsigned char *)(void *)responses >= (const unsigned char *)(const void *)copy.proposer.responses + (signed long int)(original_count * sizeof(_Bool) /*1ul*/ ): SUCCESS
+[__builtin___memcpy_chk.pointer_arithmetic.13] line 28 pointer arithmetic: pointer NULL in (const unsigned char *)(const void *)copy.proposer.responses + (signed long int)(original_count * sizeof(_Bool) /*1ul*/ ): SUCCESS
+[__builtin___memcpy_chk.pointer_arithmetic.14] line 28 pointer arithmetic: pointer invalid in (const unsigned char *)(const void *)copy.proposer.responses + (signed long int)(original_count * sizeof(_Bool) /*1ul*/ ): SUCCESS
+[__builtin___memcpy_chk.pointer_arithmetic.15] line 28 pointer arithmetic: deallocated dynamic object in (const unsigned char *)(const void *)copy.proposer.responses + (signed long int)(original_count * sizeof(_Bool) /*1ul*/ ): SUCCESS
+[__builtin___memcpy_chk.pointer_arithmetic.16] line 28 pointer arithmetic: dead object in (const unsigned char *)(const void *)copy.proposer.responses + (signed long int)(original_count * sizeof(_Bool) /*1ul*/ ): SUCCESS
+[__builtin___memcpy_chk.pointer_arithmetic.17] line 28 pointer arithmetic: pointer outside object bounds in (const unsigned char *)(const void *)copy.proposer.responses + (signed long int)(original_count * sizeof(_Bool) /*1ul*/ ): SUCCESS
+[__builtin___memcpy_chk.pointer_arithmetic.18] line 28 pointer arithmetic: invalid integer address in (const unsigned char *)(const void *)copy.proposer.responses + (signed long int)(original_count * sizeof(_Bool) /*1ul*/ ): SUCCESS
+[__builtin___memcpy_chk.pointer_arithmetic.19] line 28 pointer relation: pointer NULL in (const unsigned char *)(void *)responses: SUCCESS
+[__builtin___memcpy_chk.pointer_arithmetic.20] line 28 pointer relation: pointer invalid in (const unsigned char *)(void *)responses: SUCCESS
+[__builtin___memcpy_chk.pointer_arithmetic.21] line 28 pointer relation: deallocated dynamic object in (const unsigned char *)(void *)responses: SUCCESS
+[__builtin___memcpy_chk.pointer_arithmetic.22] line 28 pointer relation: dead object in (const unsigned char *)(void *)responses: SUCCESS
+[__builtin___memcpy_chk.pointer_arithmetic.23] line 28 pointer relation: pointer outside object bounds in (const unsigned char *)(void *)responses: SUCCESS
+[__builtin___memcpy_chk.pointer_arithmetic.24] line 28 pointer relation: invalid integer address in (const unsigned char *)(void *)responses: SUCCESS
+
+<builtin-library-calloc> function calloc
+[calloc.pointer_dereference.1] line 14 dereference failure: dead object in *(&alloc_size): SUCCESS
+[calloc.assertion.1] line 31 max allocation size exceeded: SUCCESS
+[calloc.assertion.2] line 36 max allocation may fail: SUCCESS
+
+<builtin-library-malloc> function malloc
+[malloc.assertion.1] line 31 max allocation size exceeded: SUCCESS
+[malloc.assertion.2] line 36 max allocation may fail: SUCCESS
+
+<builtin-library-realloc> function realloc
+[realloc.precondition_instance.1] line 20 free argument must be NULL or valid pointer: SUCCESS
+[realloc.precondition_instance.2] line 20 free argument must be dynamic object: SUCCESS
+[realloc.precondition_instance.3] line 20 free argument has offset zero: SUCCESS
+[realloc.precondition_instance.4] line 20 double free: SUCCESS
+[realloc.precondition_instance.5] line 20 free called for new[] object: SUCCESS
+[realloc.precondition_instance.6] line 20 free called for stack-allocated object: SUCCESS
+[realloc.precondition_instance.7] line 30 free argument must be NULL or valid pointer: SUCCESS
+[realloc.precondition_instance.8] line 30 free argument must be dynamic object: SUCCESS
+[realloc.precondition_instance.9] line 30 free argument has offset zero: SUCCESS
+[realloc.precondition_instance.10] line 30 double free: SUCCESS
+[realloc.precondition_instance.11] line 30 free called for new[] object: SUCCESS
+[realloc.precondition_instance.12] line 30 free called for stack-allocated object: SUCCESS
+
+c1/paxos.c function broadcast
+[broadcast.pointer_dereference.1] line 218 dereference failure: pointer NULL in server->response: SUCCESS
+[broadcast.pointer_dereference.2] line 218 dereference failure: pointer invalid in server->response: SUCCESS
+[broadcast.pointer_dereference.3] line 218 dereference failure: deallocated dynamic object in server->response: SUCCESS
+[broadcast.pointer_dereference.4] line 218 dereference failure: dead object in server->response: SUCCESS
+[broadcast.pointer_dereference.5] line 218 dereference failure: pointer outside object bounds in server->response: SUCCESS
+[broadcast.pointer_dereference.6] line 218 dereference failure: invalid integer address in server->response: SUCCESS
+[broadcast.pointer_dereference.7] line 219 dereference failure: pointer NULL in server->attribute: SUCCESS
+[broadcast.pointer_dereference.8] line 219 dereference failure: pointer invalid in server->attribute: SUCCESS
+[broadcast.pointer_dereference.9] line 219 dereference failure: deallocated dynamic object in server->attribute: SUCCESS
+[broadcast.pointer_dereference.10] line 219 dereference failure: dead object in server->attribute: SUCCESS
+[broadcast.pointer_dereference.11] line 219 dereference failure: pointer outside object bounds in server->attribute: SUCCESS
+[broadcast.pointer_dereference.12] line 219 dereference failure: invalid integer address in server->attribute: SUCCESS
+[broadcast.pointer_dereference.13] line 225 dereference failure: pointer NULL in server->response: SUCCESS
+[broadcast.pointer_dereference.14] line 225 dereference failure: pointer invalid in server->response: SUCCESS
+[broadcast.pointer_dereference.15] line 225 dereference failure: deallocated dynamic object in server->response: SUCCESS
+[broadcast.pointer_dereference.16] line 225 dereference failure: dead object in server->response: SUCCESS
+[broadcast.pointer_dereference.17] line 225 dereference failure: pointer outside object bounds in server->response: SUCCESS
+[broadcast.pointer_dereference.18] line 225 dereference failure: invalid integer address in server->response: SUCCESS
+[broadcast.pointer_dereference.19] line 225 dereference failure: pointer NULL in server->response: SUCCESS
+[broadcast.pointer_dereference.20] line 225 dereference failure: pointer invalid in server->response: SUCCESS
+[broadcast.pointer_dereference.21] line 225 dereference failure: deallocated dynamic object in server->response: SUCCESS
+[broadcast.pointer_dereference.22] line 225 dereference failure: dead object in server->response: SUCCESS
+[broadcast.pointer_dereference.23] line 225 dereference failure: pointer outside object bounds in server->response: SUCCESS
+[broadcast.pointer_dereference.24] line 225 dereference failure: invalid integer address in server->response: SUCCESS
+[broadcast.pointer_dereference.25] line 225 dereference failure: pointer NULL in server->response: SUCCESS
+[broadcast.pointer_dereference.26] line 225 dereference failure: pointer invalid in server->response: SUCCESS
+[broadcast.pointer_dereference.27] line 225 dereference failure: deallocated dynamic object in server->response: SUCCESS
+[broadcast.pointer_dereference.28] line 225 dereference failure: dead object in server->response: SUCCESS
+[broadcast.pointer_dereference.29] line 225 dereference failure: pointer outside object bounds in server->response: SUCCESS
+[broadcast.pointer_dereference.30] line 225 dereference failure: invalid integer address in server->response: SUCCESS
+[broadcast.precondition_instance.1] line 225 realloc argument is dynamic object: SUCCESS
+[broadcast.overflow.1] line 230 arithmetic overflow on signed * in (signed long int)i * (signed long int)16ul: SUCCESS
+[broadcast.pointer_arithmetic.1] line 230 pointer arithmetic: pointer NULL in server->attribute.peers + (signed long int)i: SUCCESS
+[broadcast.pointer_arithmetic.2] line 230 pointer arithmetic: pointer invalid in server->attribute.peers + (signed long int)i: SUCCESS
+[broadcast.pointer_arithmetic.3] line 230 pointer arithmetic: deallocated dynamic object in server->attribute.peers + (signed long int)i: SUCCESS
+[broadcast.pointer_arithmetic.4] line 230 pointer arithmetic: dead object in server->attribute.peers + (signed long int)i: SUCCESS
+[broadcast.pointer_arithmetic.5] line 230 pointer arithmetic: pointer outside object bounds in server->attribute.peers + (signed long int)i: SUCCESS
+[broadcast.pointer_arithmetic.6] line 230 pointer arithmetic: invalid integer address in server->attribute.peers + (signed long int)i: SUCCESS
+[broadcast.pointer_dereference.31] line 230 dereference failure: pointer NULL in server->attribute: SUCCESS
+[broadcast.pointer_dereference.32] line 230 dereference failure: pointer invalid in server->attribute: SUCCESS
+[broadcast.pointer_dereference.33] line 230 dereference failure: deallocated dynamic object in server->attribute: SUCCESS
+[broadcast.pointer_dereference.34] line 230 dereference failure: dead object in server->attribute: SUCCESS
+[broadcast.pointer_dereference.35] line 230 dereference failure: pointer outside object bounds in server->attribute: SUCCESS
+[broadcast.pointer_dereference.36] line 230 dereference failure: invalid integer address in server->attribute: SUCCESS
+[broadcast.pointer_dereference.37] line 230 dereference failure: pointer NULL in server->attribute.peers[(signed long int)i]: SUCCESS
+[broadcast.pointer_dereference.38] line 230 dereference failure: pointer invalid in server->attribute.peers[(signed long int)i]: SUCCESS
+[broadcast.pointer_dereference.39] line 230 dereference failure: deallocated dynamic object in server->attribute.peers[(signed long int)i]: SUCCESS
+[broadcast.pointer_dereference.40] line 230 dereference failure: dead object in server->attribute.peers[(signed long int)i]: SUCCESS
+[broadcast.pointer_dereference.41] line 230 dereference failure: pointer outside object bounds in server->attribute.peers[(signed long int)i]: SUCCESS
+[broadcast.pointer_dereference.42] line 230 dereference failure: invalid integer address in server->attribute.peers[(signed long int)i]: SUCCESS
+[broadcast.overflow.2] line 231 arithmetic overflow on signed * in (signed long int)(old_count + i) * (signed long int)96ul: SUCCESS
+[broadcast.pointer_arithmetic.7] line 231 pointer arithmetic: pointer NULL in items + (signed long int)(old_count + i): SUCCESS
+[broadcast.pointer_arithmetic.8] line 231 pointer arithmetic: pointer invalid in items + (signed long int)(old_count + i): SUCCESS
+[broadcast.pointer_arithmetic.9] line 231 pointer arithmetic: deallocated dynamic object in items + (signed long int)(old_count + i): SUCCESS
+[broadcast.pointer_arithmetic.10] line 231 pointer arithmetic: dead object in items + (signed long int)(old_count + i): SUCCESS
+[broadcast.pointer_arithmetic.11] line 231 pointer arithmetic: pointer outside object bounds in items + (signed long int)(old_count + i): SUCCESS
+[broadcast.pointer_arithmetic.12] line 231 pointer arithmetic: invalid integer address in items + (signed long int)(old_count + i): SUCCESS
+[broadcast.pointer_dereference.43] line 231 dereference failure: pointer NULL in items[(signed long int)(old_count + i)]: SUCCESS
+[broadcast.pointer_dereference.44] line 231 dereference failure: pointer invalid in items[(signed long int)(old_count + i)]: SUCCESS
+[broadcast.pointer_dereference.45] line 231 dereference failure: deallocated dynamic object in items[(signed long int)(old_count + i)]: SUCCESS
+[broadcast.pointer_dereference.46] line 231 dereference failure: dead object in items[(signed long int)(old_count + i)]: SUCCESS
+[broadcast.pointer_dereference.47] line 231 dereference failure: pointer outside object bounds in items[(signed long int)(old_count + i)]: SUCCESS
+[broadcast.pointer_dereference.48] line 231 dereference failure: invalid integer address in items[(signed long int)(old_count + i)]: SUCCESS
+[broadcast.pointer_dereference.49] line 233 dereference failure: pointer NULL in server->response: SUCCESS
+[broadcast.pointer_dereference.50] line 233 dereference failure: pointer invalid in server->response: SUCCESS
+[broadcast.pointer_dereference.51] line 233 dereference failure: deallocated dynamic object in server->response: SUCCESS
+[broadcast.pointer_dereference.52] line 233 dereference failure: dead object in server->response: SUCCESS
+[broadcast.pointer_dereference.53] line 233 dereference failure: pointer outside object bounds in server->response: SUCCESS
+[broadcast.pointer_dereference.54] line 233 dereference failure: invalid integer address in server->response: SUCCESS
+
+c1/paxos.c function next_int
+[next_int.overflow.1] line 209 arithmetic overflow on signed + in number + (signed long int)1: SUCCESS
+
+c1/paxos.c function paxos_address
+[paxos_address.pointer_dereference.1] line 164 dereference failure: pointer NULL in server->attribute: SUCCESS
+[paxos_address.pointer_dereference.2] line 164 dereference failure: pointer invalid in server->attribute: SUCCESS
+[paxos_address.pointer_dereference.3] line 164 dereference failure: deallocated dynamic object in server->attribute: SUCCESS
+[paxos_address.pointer_dereference.4] line 164 dereference failure: dead object in server->attribute: SUCCESS
+[paxos_address.pointer_dereference.5] line 164 dereference failure: pointer outside object bounds in server->attribute: SUCCESS
+[paxos_address.pointer_dereference.6] line 164 dereference failure: invalid integer address in server->attribute: SUCCESS
+[paxos_address.pointer_dereference.7] line 165 dereference failure: pointer NULL in server->attribute: SUCCESS
+[paxos_address.pointer_dereference.8] line 165 dereference failure: pointer invalid in server->attribute: SUCCESS
+[paxos_address.pointer_dereference.9] line 165 dereference failure: deallocated dynamic object in server->attribute: SUCCESS
+[paxos_address.pointer_dereference.10] line 165 dereference failure: dead object in server->attribute: SUCCESS
+[paxos_address.pointer_dereference.11] line 165 dereference failure: pointer outside object bounds in server->attribute: SUCCESS
+[paxos_address.pointer_dereference.12] line 165 dereference failure: invalid integer address in server->attribute: SUCCESS
+[paxos_address.overflow.1] line 168 arithmetic overflow on signed * in me * (PaxosInt)16ul: SUCCESS
+[paxos_address.pointer_arithmetic.1] line 168 pointer arithmetic: pointer NULL in server->attribute.peers + me: SUCCESS
+[paxos_address.pointer_arithmetic.2] line 168 pointer arithmetic: pointer invalid in server->attribute.peers + me: SUCCESS
+[paxos_address.pointer_arithmetic.3] line 168 pointer arithmetic: deallocated dynamic object in server->attribute.peers + me: SUCCESS
+[paxos_address.pointer_arithmetic.4] line 168 pointer arithmetic: dead object in server->attribute.peers + me: SUCCESS
+[paxos_address.pointer_arithmetic.5] line 168 pointer arithmetic: pointer outside object bounds in server->attribute.peers + me: SUCCESS
+[paxos_address.pointer_arithmetic.6] line 168 pointer arithmetic: invalid integer address in server->attribute.peers + me: SUCCESS
+[paxos_address.pointer_dereference.13] line 168 dereference failure: pointer NULL in *address: SUCCESS
+[paxos_address.pointer_dereference.14] line 168 dereference failure: pointer invalid in *address: SUCCESS
+[paxos_address.pointer_dereference.15] line 168 dereference failure: deallocated dynamic object in *address: SUCCESS
+[paxos_address.pointer_dereference.16] line 168 dereference failure: dead object in *address: SUCCESS
+[paxos_address.pointer_dereference.17] line 168 dereference failure: pointer outside object bounds in *address: SUCCESS
+[paxos_address.pointer_dereference.18] line 168 dereference failure: invalid integer address in *address: SUCCESS
+[paxos_address.pointer_dereference.19] line 168 dereference failure: pointer NULL in server->attribute: SUCCESS
+[paxos_address.pointer_dereference.20] line 168 dereference failure: pointer invalid in server->attribute: SUCCESS
+[paxos_address.pointer_dereference.21] line 168 dereference failure: deallocated dynamic object in server->attribute: SUCCESS
+[paxos_address.pointer_dereference.22] line 168 dereference failure: dead object in server->attribute: SUCCESS
+[paxos_address.pointer_dereference.23] line 168 dereference failure: pointer outside object bounds in server->attribute: SUCCESS
+[paxos_address.pointer_dereference.24] line 168 dereference failure: invalid integer address in server->attribute: SUCCESS
+[paxos_address.pointer_dereference.25] line 168 dereference failure: pointer NULL in server->attribute.peers[me]: SUCCESS
+[paxos_address.pointer_dereference.26] line 168 dereference failure: pointer invalid in server->attribute.peers[me]: SUCCESS
+[paxos_address.pointer_dereference.27] line 168 dereference failure: deallocated dynamic object in server->attribute.peers[me]: SUCCESS
+[paxos_address.pointer_dereference.28] line 168 dereference failure: dead object in server->attribute.peers[me]: SUCCESS
+[paxos_address.pointer_dereference.29] line 168 dereference failure: pointer outside object bounds in server->attribute.peers[me]: SUCCESS
+[paxos_address.pointer_dereference.30] line 168 dereference failure: invalid integer address in server->attribute.peers[me]: SUCCESS
+
+c1/paxos.c function paxos_message_list_free
+[paxos_message_list_free.pointer_dereference.1] line 143 dereference failure: pointer NULL in list->items: SUCCESS
+[paxos_message_list_free.pointer_dereference.2] line 143 dereference failure: pointer invalid in list->items: SUCCESS
+[paxos_message_list_free.pointer_dereference.3] line 143 dereference failure: deallocated dynamic object in list->items: SUCCESS
+[paxos_message_list_free.pointer_dereference.4] line 143 dereference failure: dead object in list->items: SUCCESS
+[paxos_message_list_free.pointer_dereference.5] line 143 dereference failure: pointer outside object bounds in list->items: SUCCESS
+[paxos_message_list_free.pointer_dereference.6] line 143 dereference failure: invalid integer address in list->items: SUCCESS
+[paxos_message_list_free.pointer_dereference.7] line 143 dereference failure: pointer NULL in list->items: SUCCESS
+[paxos_message_list_free.pointer_dereference.8] line 143 dereference failure: pointer invalid in list->items: SUCCESS
+[paxos_message_list_free.pointer_dereference.9] line 143 dereference failure: deallocated dynamic object in list->items: SUCCESS
+[paxos_message_list_free.pointer_dereference.10] line 143 dereference failure: dead object in list->items: SUCCESS
+[paxos_message_list_free.pointer_dereference.11] line 143 dereference failure: pointer outside object bounds in list->items: SUCCESS
+[paxos_message_list_free.pointer_dereference.12] line 143 dereference failure: invalid integer address in list->items: SUCCESS
+[paxos_message_list_free.pointer_dereference.13] line 143 dereference failure: pointer NULL in list->items: SUCCESS
+[paxos_message_list_free.pointer_dereference.14] line 143 dereference failure: pointer invalid in list->items: SUCCESS
+[paxos_message_list_free.pointer_dereference.15] line 143 dereference failure: deallocated dynamic object in list->items: SUCCESS
+[paxos_message_list_free.pointer_dereference.16] line 143 dereference failure: dead object in list->items: SUCCESS
+[paxos_message_list_free.pointer_dereference.17] line 143 dereference failure: pointer outside object bounds in list->items: SUCCESS
+[paxos_message_list_free.pointer_dereference.18] line 143 dereference failure: invalid integer address in list->items: SUCCESS
+[paxos_message_list_free.pointer_dereference.19] line 143 dereference failure: pointer NULL in list->items: SUCCESS
+[paxos_message_list_free.pointer_dereference.20] line 143 dereference failure: pointer invalid in list->items: SUCCESS
+[paxos_message_list_free.pointer_dereference.21] line 143 dereference failure: deallocated dynamic object in list->items: SUCCESS
+[paxos_message_list_free.pointer_dereference.22] line 143 dereference failure: dead object in list->items: SUCCESS
+[paxos_message_list_free.pointer_dereference.23] line 143 dereference failure: pointer outside object bounds in list->items: SUCCESS
+[paxos_message_list_free.pointer_dereference.24] line 143 dereference failure: invalid integer address in list->items: SUCCESS
+[paxos_message_list_free.pointer_dereference.25] line 143 dereference failure: pointer NULL in list->items: SUCCESS
+[paxos_message_list_free.pointer_dereference.26] line 143 dereference failure: pointer invalid in list->items: SUCCESS
+[paxos_message_list_free.pointer_dereference.27] line 143 dereference failure: deallocated dynamic object in list->items: SUCCESS
+[paxos_message_list_free.pointer_dereference.28] line 143 dereference failure: dead object in list->items: SUCCESS
+[paxos_message_list_free.pointer_dereference.29] line 143 dereference failure: pointer outside object bounds in list->items: SUCCESS
+[paxos_message_list_free.pointer_dereference.30] line 143 dereference failure: invalid integer address in list->items: SUCCESS
+[paxos_message_list_free.precondition_instance.1] line 143 free argument must be NULL or valid pointer: SUCCESS
+[paxos_message_list_free.precondition_instance.2] line 143 free argument must be dynamic object: SUCCESS
+[paxos_message_list_free.precondition_instance.3] line 143 free argument has offset zero: SUCCESS
+[paxos_message_list_free.precondition_instance.4] line 143 double free: SUCCESS
+[paxos_message_list_free.precondition_instance.5] line 143 free called for new[] object: SUCCESS
+[paxos_message_list_free.precondition_instance.6] line 143 free called for stack-allocated object: SUCCESS
+[paxos_message_list_free.pointer_dereference.31] line 144 dereference failure: pointer NULL in *list: SUCCESS
+[paxos_message_list_free.pointer_dereference.32] line 144 dereference failure: pointer invalid in *list: SUCCESS
+[paxos_message_list_free.pointer_dereference.33] line 144 dereference failure: deallocated dynamic object in *list: SUCCESS
+[paxos_message_list_free.pointer_dereference.34] line 144 dereference failure: dead object in *list: SUCCESS
+[paxos_message_list_free.pointer_dereference.35] line 144 dereference failure: pointer outside object bounds in *list: SUCCESS
+[paxos_message_list_free.pointer_dereference.36] line 144 dereference failure: invalid integer address in *list: SUCCESS
+
+c1/paxos.c function paxos_new_server
+[paxos_new_server.pointer_dereference.1] line 77 dereference failure: pointer NULL in *out: SUCCESS
+[paxos_new_server.pointer_dereference.2] line 77 dereference failure: pointer invalid in *out: SUCCESS
+[paxos_new_server.pointer_dereference.3] line 77 dereference failure: deallocated dynamic object in *out: SUCCESS
+[paxos_new_server.pointer_dereference.4] line 77 dereference failure: dead object in *out: SUCCESS
+[paxos_new_server.pointer_dereference.5] line 77 dereference failure: pointer outside object bounds in *out: SUCCESS
+[paxos_new_server.pointer_dereference.6] line 77 dereference failure: invalid integer address in *out: SUCCESS
+[paxos_new_server.pointer_dereference.7] line 85 dereference failure: pointer NULL in out->attribute: SUCCESS
+[paxos_new_server.pointer_dereference.8] line 85 dereference failure: pointer invalid in out->attribute: SUCCESS
+[paxos_new_server.pointer_dereference.9] line 85 dereference failure: deallocated dynamic object in out->attribute: SUCCESS
+[paxos_new_server.pointer_dereference.10] line 85 dereference failure: dead object in out->attribute: SUCCESS
+[paxos_new_server.pointer_dereference.11] line 85 dereference failure: pointer outside object bounds in out->attribute: SUCCESS
+[paxos_new_server.pointer_dereference.12] line 85 dereference failure: invalid integer address in out->attribute: SUCCESS
+[paxos_new_server.pointer_dereference.13] line 86 dereference failure: pointer NULL in out->attribute: SUCCESS
+[paxos_new_server.pointer_dereference.14] line 86 dereference failure: pointer invalid in out->attribute: SUCCESS
+[paxos_new_server.pointer_dereference.15] line 86 dereference failure: deallocated dynamic object in out->attribute: SUCCESS
+[paxos_new_server.pointer_dereference.16] line 86 dereference failure: dead object in out->attribute: SUCCESS
+[paxos_new_server.pointer_dereference.17] line 86 dereference failure: pointer outside object bounds in out->attribute: SUCCESS
+[paxos_new_server.pointer_dereference.18] line 86 dereference failure: invalid integer address in out->attribute: SUCCESS
+[paxos_new_server.pointer_dereference.19] line 87 dereference failure: pointer NULL in out->attribute: SUCCESS
+[paxos_new_server.pointer_dereference.20] line 87 dereference failure: pointer invalid in out->attribute: SUCCESS
+[paxos_new_server.pointer_dereference.21] line 87 dereference failure: deallocated dynamic object in out->attribute: SUCCESS
+[paxos_new_server.pointer_dereference.22] line 87 dereference failure: dead object in out->attribute: SUCCESS
+[paxos_new_server.pointer_dereference.23] line 87 dereference failure: pointer outside object bounds in out->attribute: SUCCESS
+[paxos_new_server.pointer_dereference.24] line 87 dereference failure: invalid integer address in out->attribute: SUCCESS
+[paxos_new_server.pointer_dereference.25] line 88 dereference failure: pointer NULL in out->attribute: SUCCESS
+[paxos_new_server.pointer_dereference.26] line 88 dereference failure: pointer invalid in out->attribute: SUCCESS
+[paxos_new_server.pointer_dereference.27] line 88 dereference failure: deallocated dynamic object in out->attribute: SUCCESS
+[paxos_new_server.pointer_dereference.28] line 88 dereference failure: dead object in out->attribute: SUCCESS
+[paxos_new_server.pointer_dereference.29] line 88 dereference failure: pointer outside object bounds in out->attribute: SUCCESS
+[paxos_new_server.pointer_dereference.30] line 88 dereference failure: invalid integer address in out->attribute: SUCCESS
+[paxos_new_server.pointer_dereference.31] line 89 dereference failure: pointer NULL in out->attribute: SUCCESS
+[paxos_new_server.pointer_dereference.32] line 89 dereference failure: pointer invalid in out->attribute: SUCCESS
+[paxos_new_server.pointer_dereference.33] line 89 dereference failure: deallocated dynamic object in out->attribute: SUCCESS
+[paxos_new_server.pointer_dereference.34] line 89 dereference failure: dead object in out->attribute: SUCCESS
+[paxos_new_server.pointer_dereference.35] line 89 dereference failure: pointer outside object bounds in out->attribute: SUCCESS
+[paxos_new_server.pointer_dereference.36] line 89 dereference failure: invalid integer address in out->attribute: SUCCESS
+[paxos_new_server.pointer_dereference.37] line 90 dereference failure: pointer NULL in out->attribute: SUCCESS
+[paxos_new_server.pointer_dereference.38] line 90 dereference failure: pointer invalid in out->attribute: SUCCESS
+[paxos_new_server.pointer_dereference.39] line 90 dereference failure: deallocated dynamic object in out->attribute: SUCCESS
+[paxos_new_server.pointer_dereference.40] line 90 dereference failure: dead object in out->attribute: SUCCESS
+[paxos_new_server.pointer_dereference.41] line 90 dereference failure: pointer outside object bounds in out->attribute: SUCCESS
+[paxos_new_server.pointer_dereference.42] line 90 dereference failure: invalid integer address in out->attribute: SUCCESS
+[paxos_new_server.pointer_dereference.43] line 91 dereference failure: pointer NULL in out->attribute: SUCCESS
+[paxos_new_server.pointer_dereference.44] line 91 dereference failure: pointer invalid in out->attribute: SUCCESS
+[paxos_new_server.pointer_dereference.45] line 91 dereference failure: deallocated dynamic object in out->attribute: SUCCESS
+[paxos_new_server.pointer_dereference.46] line 91 dereference failure: dead object in out->attribute: SUCCESS
+[paxos_new_server.pointer_dereference.47] line 91 dereference failure: pointer outside object bounds in out->attribute: SUCCESS
+[paxos_new_server.pointer_dereference.48] line 91 dereference failure: invalid integer address in out->attribute: SUCCESS
+
+c1/paxos.c function paxos_server_copy
+[paxos_server_copy.pointer_dereference.1] line 97 dereference failure: pointer NULL in *out: SUCCESS
+[paxos_server_copy.pointer_dereference.2] line 97 dereference failure: pointer invalid in *out: SUCCESS
+[paxos_server_copy.pointer_dereference.3] line 97 dereference failure: deallocated dynamic object in *out: SUCCESS
+[paxos_server_copy.pointer_dereference.4] line 97 dereference failure: dead object in *out: SUCCESS
+[paxos_server_copy.pointer_dereference.5] line 97 dereference failure: pointer outside object bounds in *out: SUCCESS
+[paxos_server_copy.pointer_dereference.6] line 97 dereference failure: invalid integer address in *out: SUCCESS
+[paxos_server_copy.pointer_dereference.7] line 98 dereference failure: pointer NULL in server->attribute: SUCCESS
+[paxos_server_copy.pointer_dereference.8] line 98 dereference failure: pointer invalid in server->attribute: SUCCESS
+[paxos_server_copy.pointer_dereference.9] line 98 dereference failure: deallocated dynamic object in server->attribute: SUCCESS
+[paxos_server_copy.pointer_dereference.10] line 98 dereference failure: dead object in server->attribute: SUCCESS
+[paxos_server_copy.pointer_dereference.11] line 98 dereference failure: pointer outside object bounds in server->attribute: SUCCESS
+[paxos_server_copy.pointer_dereference.12] line 98 dereference failure: invalid integer address in server->attribute: SUCCESS
+[paxos_server_copy.precondition_instance.1] line 108 memcpy src/dst overlap: SUCCESS
+[paxos_server_copy.precondition_instance.2] line 108 memcpy source region readable: SUCCESS
+[paxos_server_copy.precondition_instance.3] line 108 memcpy destination region writeable: SUCCESS
+[paxos_server_copy.pointer_dereference.13] line 112 dereference failure: pointer NULL in out->attribute: SUCCESS
+[paxos_server_copy.pointer_dereference.14] line 112 dereference failure: pointer invalid in out->attribute: SUCCESS
+[paxos_server_copy.pointer_dereference.15] line 112 dereference failure: deallocated dynamic object in out->attribute: SUCCESS
+[paxos_server_copy.pointer_dereference.16] line 112 dereference failure: dead object in out->attribute: SUCCESS
+[paxos_server_copy.pointer_dereference.17] line 112 dereference failure: pointer outside object bounds in out->attribute: SUCCESS
+[paxos_server_copy.pointer_dereference.18] line 112 dereference failure: invalid integer address in out->attribute: SUCCESS
+
+c1/paxos.c function paxos_server_free
+[paxos_server_free.pointer_dereference.1] line 150 dereference failure: pointer NULL in server->attribute: SUCCESS
+[paxos_server_free.pointer_dereference.2] line 150 dereference failure: pointer invalid in server->attribute: SUCCESS
+[paxos_server_free.pointer_dereference.3] line 150 dereference failure: deallocated dynamic object in server->attribute: SUCCESS
+[paxos_server_free.pointer_dereference.4] line 150 dereference failure: dead object in server->attribute: SUCCESS
+[paxos_server_free.pointer_dereference.5] line 150 dereference failure: pointer outside object bounds in server->attribute: SUCCESS
+[paxos_server_free.pointer_dereference.6] line 150 dereference failure: invalid integer address in server->attribute: SUCCESS
+[paxos_server_free.pointer_dereference.7] line 150 dereference failure: pointer NULL in server->attribute: SUCCESS
+[paxos_server_free.pointer_dereference.8] line 150 dereference failure: pointer invalid in server->attribute: SUCCESS
+[paxos_server_free.pointer_dereference.9] line 150 dereference failure: deallocated dynamic object in server->attribute: SUCCESS
+[paxos_server_free.pointer_dereference.10] line 150 dereference failure: dead object in server->attribute: SUCCESS
+[paxos_server_free.pointer_dereference.11] line 150 dereference failure: pointer outside object bounds in server->attribute: SUCCESS
+[paxos_server_free.pointer_dereference.12] line 150 dereference failure: invalid integer address in server->attribute: SUCCESS
+[paxos_server_free.pointer_dereference.13] line 150 dereference failure: pointer NULL in server->attribute: SUCCESS
+[paxos_server_free.pointer_dereference.14] line 150 dereference failure: pointer invalid in server->attribute: SUCCESS
+[paxos_server_free.pointer_dereference.15] line 150 dereference failure: deallocated dynamic object in server->attribute: SUCCESS
+[paxos_server_free.pointer_dereference.16] line 150 dereference failure: dead object in server->attribute: SUCCESS
+[paxos_server_free.pointer_dereference.17] line 150 dereference failure: pointer outside object bounds in server->attribute: SUCCESS
+[paxos_server_free.pointer_dereference.18] line 150 dereference failure: invalid integer address in server->attribute: SUCCESS
+[paxos_server_free.pointer_dereference.19] line 150 dereference failure: pointer NULL in server->attribute: SUCCESS
+[paxos_server_free.pointer_dereference.20] line 150 dereference failure: pointer invalid in server->attribute: SUCCESS
+[paxos_server_free.pointer_dereference.21] line 150 dereference failure: deallocated dynamic object in server->attribute: SUCCESS
+[paxos_server_free.pointer_dereference.22] line 150 dereference failure: dead object in server->attribute: SUCCESS
+[paxos_server_free.pointer_dereference.23] line 150 dereference failure: pointer outside object bounds in server->attribute: SUCCESS
+[paxos_server_free.pointer_dereference.24] line 150 dereference failure: invalid integer address in server->attribute: SUCCESS
+[paxos_server_free.pointer_dereference.25] line 150 dereference failure: pointer NULL in server->attribute: SUCCESS
+[paxos_server_free.pointer_dereference.26] line 150 dereference failure: pointer invalid in server->attribute: SUCCESS
+[paxos_server_free.pointer_dereference.27] line 150 dereference failure: deallocated dynamic object in server->attribute: SUCCESS
+[paxos_server_free.pointer_dereference.28] line 150 dereference failure: dead object in server->attribute: SUCCESS
+[paxos_server_free.pointer_dereference.29] line 150 dereference failure: pointer outside object bounds in server->attribute: SUCCESS
+[paxos_server_free.pointer_dereference.30] line 150 dereference failure: invalid integer address in server->attribute: SUCCESS
+[paxos_server_free.precondition_instance.1] line 150 free argument must be NULL or valid pointer: SUCCESS
+[paxos_server_free.precondition_instance.2] line 150 free argument must be dynamic object: SUCCESS
+[paxos_server_free.precondition_instance.3] line 150 free argument has offset zero: SUCCESS
+[paxos_server_free.precondition_instance.4] line 150 double free: SUCCESS
+[paxos_server_free.precondition_instance.5] line 150 free called for new[] object: SUCCESS
+[paxos_server_free.precondition_instance.6] line 150 free called for stack-allocated object: SUCCESS
+[paxos_server_free.pointer_dereference.31] line 151 dereference failure: pointer NULL in *server: SUCCESS
+[paxos_server_free.pointer_dereference.32] line 151 dereference failure: pointer invalid in *server: SUCCESS
+[paxos_server_free.pointer_dereference.33] line 151 dereference failure: deallocated dynamic object in *server: SUCCESS
+[paxos_server_free.pointer_dereference.34] line 151 dereference failure: dead object in *server: SUCCESS
+[paxos_server_free.pointer_dereference.35] line 151 dereference failure: pointer outside object bounds in *server: SUCCESS
+[paxos_server_free.pointer_dereference.36] line 151 dereference failure: invalid integer address in *server: SUCCESS
+
+c1/paxos.c function paxos_start_propose
+[paxos_start_propose.pointer_dereference.1] line 240 dereference failure: pointer NULL in proposer->initial_value: SUCCESS
+[paxos_start_propose.pointer_dereference.2] line 240 dereference failure: pointer invalid in proposer->initial_value: SUCCESS
+[paxos_start_propose.pointer_dereference.3] line 240 dereference failure: deallocated dynamic object in proposer->initial_value: SUCCESS
+[paxos_start_propose.pointer_dereference.4] line 240 dereference failure: dead object in proposer->initial_value: SUCCESS
+[paxos_start_propose.pointer_dereference.5] line 240 dereference failure: pointer outside object bounds in proposer->initial_value: SUCCESS
+[paxos_start_propose.pointer_dereference.6] line 240 dereference failure: invalid integer address in proposer->initial_value: SUCCESS
+[paxos_start_propose.pointer_dereference.7] line 243 dereference failure: pointer NULL in server->attribute: SUCCESS
+[paxos_start_propose.pointer_dereference.8] line 243 dereference failure: pointer invalid in server->attribute: SUCCESS
+[paxos_start_propose.pointer_dereference.9] line 243 dereference failure: deallocated dynamic object in server->attribute: SUCCESS
+[paxos_start_propose.pointer_dereference.10] line 243 dereference failure: dead object in server->attribute: SUCCESS
+[paxos_start_propose.pointer_dereference.11] line 243 dereference failure: pointer outside object bounds in server->attribute: SUCCESS
+[paxos_start_propose.pointer_dereference.12] line 243 dereference failure: invalid integer address in server->attribute: SUCCESS
+[paxos_start_propose.pointer_dereference.13] line 244 dereference failure: pointer NULL in proposer->session_id: SUCCESS
+[paxos_start_propose.pointer_dereference.14] line 244 dereference failure: pointer invalid in proposer->session_id: SUCCESS
+[paxos_start_propose.pointer_dereference.15] line 244 dereference failure: deallocated dynamic object in proposer->session_id: SUCCESS
+[paxos_start_propose.pointer_dereference.16] line 244 dereference failure: dead object in proposer->session_id: SUCCESS
+[paxos_start_propose.pointer_dereference.17] line 244 dereference failure: pointer outside object bounds in proposer->session_id: SUCCESS
+[paxos_start_propose.pointer_dereference.18] line 244 dereference failure: invalid integer address in proposer->session_id: SUCCESS
+[paxos_start_propose.pointer_dereference.19] line 245 dereference failure: pointer NULL in server->attribute: SUCCESS
+[paxos_start_propose.pointer_dereference.20] line 245 dereference failure: pointer invalid in server->attribute: SUCCESS
+[paxos_start_propose.pointer_dereference.21] line 245 dereference failure: deallocated dynamic object in server->attribute: SUCCESS
+[paxos_start_propose.pointer_dereference.22] line 245 dereference failure: dead object in server->attribute: SUCCESS
+[paxos_start_propose.pointer_dereference.23] line 245 dereference failure: pointer outside object bounds in server->attribute: SUCCESS
+[paxos_start_propose.pointer_dereference.24] line 245 dereference failure: invalid integer address in server->attribute: SUCCESS
+[paxos_start_propose.precondition_instance.1] line 256 free argument must be NULL or valid pointer: SUCCESS
+[paxos_start_propose.precondition_instance.2] line 256 free argument must be dynamic object: SUCCESS
+[paxos_start_propose.precondition_instance.3] line 256 free argument has offset zero: SUCCESS
+[paxos_start_propose.precondition_instance.4] line 256 double free: SUCCESS
+[paxos_start_propose.precondition_instance.5] line 256 free called for new[] object: SUCCESS
+[paxos_start_propose.precondition_instance.6] line 256 free called for stack-allocated object: SUCCESS
+[paxos_start_propose.pointer_dereference.25] line 260 dereference failure: pointer NULL in proposer->responses: SUCCESS
+[paxos_start_propose.pointer_dereference.26] line 260 dereference failure: pointer invalid in proposer->responses: SUCCESS
+[paxos_start_propose.pointer_dereference.27] line 260 dereference failure: deallocated dynamic object in proposer->responses: SUCCESS
+[paxos_start_propose.pointer_dereference.28] line 260 dereference failure: dead object in proposer->responses: SUCCESS
+[paxos_start_propose.pointer_dereference.29] line 260 dereference failure: pointer outside object bounds in proposer->responses: SUCCESS
+[paxos_start_propose.pointer_dereference.30] line 260 dereference failure: invalid integer address in proposer->responses: SUCCESS
+[paxos_start_propose.pointer_dereference.31] line 260 dereference failure: pointer NULL in proposer->responses: SUCCESS
+[paxos_start_propose.pointer_dereference.32] line 260 dereference failure: pointer invalid in proposer->responses: SUCCESS
+[paxos_start_propose.pointer_dereference.33] line 260 dereference failure: deallocated dynamic object in proposer->responses: SUCCESS
+[paxos_start_propose.pointer_dereference.34] line 260 dereference failure: dead object in proposer->responses: SUCCESS
+[paxos_start_propose.pointer_dereference.35] line 260 dereference failure: pointer outside object bounds in proposer->responses: SUCCESS
+[paxos_start_propose.pointer_dereference.36] line 260 dereference failure: invalid integer address in proposer->responses: SUCCESS
+[paxos_start_propose.pointer_dereference.37] line 260 dereference failure: pointer NULL in proposer->responses: SUCCESS
+[paxos_start_propose.pointer_dereference.38] line 260 dereference failure: pointer invalid in proposer->responses: SUCCESS
+[paxos_start_propose.pointer_dereference.39] line 260 dereference failure: deallocated dynamic object in proposer->responses: SUCCESS
+[paxos_start_propose.pointer_dereference.40] line 260 dereference failure: dead object in proposer->responses: SUCCESS
+[paxos_start_propose.pointer_dereference.41] line 260 dereference failure: pointer outside object bounds in proposer->responses: SUCCESS
+[paxos_start_propose.pointer_dereference.42] line 260 dereference failure: invalid integer address in proposer->responses: SUCCESS
+[paxos_start_propose.pointer_dereference.43] line 260 dereference failure: pointer NULL in proposer->responses: SUCCESS
+[paxos_start_propose.pointer_dereference.44] line 260 dereference failure: pointer invalid in proposer->responses: SUCCESS
+[paxos_start_propose.pointer_dereference.45] line 260 dereference failure: deallocated dynamic object in proposer->responses: SUCCESS
+[paxos_start_propose.pointer_dereference.46] line 260 dereference failure: dead object in proposer->responses: SUCCESS
+[paxos_start_propose.pointer_dereference.47] line 260 dereference failure: pointer outside object bounds in proposer->responses: SUCCESS
+[paxos_start_propose.pointer_dereference.48] line 260 dereference failure: invalid integer address in proposer->responses: SUCCESS
+[paxos_start_propose.pointer_dereference.49] line 260 dereference failure: pointer NULL in proposer->responses: SUCCESS
+[paxos_start_propose.pointer_dereference.50] line 260 dereference failure: pointer invalid in proposer->responses: SUCCESS
+[paxos_start_propose.pointer_dereference.51] line 260 dereference failure: deallocated dynamic object in proposer->responses: SUCCESS
+[paxos_start_propose.pointer_dereference.52] line 260 dereference failure: dead object in proposer->responses: SUCCESS
+[paxos_start_propose.pointer_dereference.53] line 260 dereference failure: pointer outside object bounds in proposer->responses: SUCCESS
+[paxos_start_propose.pointer_dereference.54] line 260 dereference failure: invalid integer address in proposer->responses: SUCCESS
+[paxos_start_propose.precondition_instance.7] line 260 free argument must be NULL or valid pointer: SUCCESS
+[paxos_start_propose.precondition_instance.8] line 260 free argument must be dynamic object: SUCCESS
+[paxos_start_propose.precondition_instance.9] line 260 free argument has offset zero: SUCCESS
+[paxos_start_propose.precondition_instance.10] line 260 double free: SUCCESS
+[paxos_start_propose.precondition_instance.11] line 260 free called for new[] object: SUCCESS
+[paxos_start_propose.precondition_instance.12] line 260 free called for stack-allocated object: SUCCESS
+[paxos_start_propose.pointer_dereference.55] line 261 dereference failure: pointer NULL in proposer->n: SUCCESS
+[paxos_start_propose.pointer_dereference.56] line 261 dereference failure: pointer invalid in proposer->n: SUCCESS
+[paxos_start_propose.pointer_dereference.57] line 261 dereference failure: deallocated dynamic object in proposer->n: SUCCESS
+[paxos_start_propose.pointer_dereference.58] line 261 dereference failure: dead object in proposer->n: SUCCESS
+[paxos_start_propose.pointer_dereference.59] line 261 dereference failure: pointer outside object bounds in proposer->n: SUCCESS
+[paxos_start_propose.pointer_dereference.60] line 261 dereference failure: invalid integer address in proposer->n: SUCCESS
+[paxos_start_propose.pointer_dereference.61] line 262 dereference failure: pointer NULL in proposer->phase: SUCCESS
+[paxos_start_propose.pointer_dereference.62] line 262 dereference failure: pointer invalid in proposer->phase: SUCCESS
+[paxos_start_propose.pointer_dereference.63] line 262 dereference failure: deallocated dynamic object in proposer->phase: SUCCESS
+[paxos_start_propose.pointer_dereference.64] line 262 dereference failure: dead object in proposer->phase: SUCCESS
+[paxos_start_propose.pointer_dereference.65] line 262 dereference failure: pointer outside object bounds in proposer->phase: SUCCESS
+[paxos_start_propose.pointer_dereference.66] line 262 dereference failure: invalid integer address in proposer->phase: SUCCESS
+[paxos_start_propose.pointer_dereference.67] line 263 dereference failure: pointer NULL in proposer->success_count: SUCCESS
+[paxos_start_propose.pointer_dereference.68] line 263 dereference failure: pointer invalid in proposer->success_count: SUCCESS
+[paxos_start_propose.pointer_dereference.69] line 263 dereference failure: deallocated dynamic object in proposer->success_count: SUCCESS
+[paxos_start_propose.pointer_dereference.70] line 263 dereference failure: dead object in proposer->success_count: SUCCESS
+[paxos_start_propose.pointer_dereference.71] line 263 dereference failure: pointer outside object bounds in proposer->success_count: SUCCESS
+[paxos_start_propose.pointer_dereference.72] line 263 dereference failure: invalid integer address in proposer->success_count: SUCCESS
+[paxos_start_propose.pointer_dereference.73] line 264 dereference failure: pointer NULL in proposer->response_count: SUCCESS
+[paxos_start_propose.pointer_dereference.74] line 264 dereference failure: pointer invalid in proposer->response_count: SUCCESS
+[paxos_start_propose.pointer_dereference.75] line 264 dereference failure: deallocated dynamic object in proposer->response_count: SUCCESS
+[paxos_start_propose.pointer_dereference.76] line 264 dereference failure: dead object in proposer->response_count: SUCCESS
+[paxos_start_propose.pointer_dereference.77] line 264 dereference failure: pointer outside object bounds in proposer->response_count: SUCCESS
+[paxos_start_propose.pointer_dereference.78] line 264 dereference failure: invalid integer address in proposer->response_count: SUCCESS
+[paxos_start_propose.pointer_dereference.79] line 265 dereference failure: pointer NULL in proposer->responses: SUCCESS
+[paxos_start_propose.pointer_dereference.80] line 265 dereference failure: pointer invalid in proposer->responses: SUCCESS
+[paxos_start_propose.pointer_dereference.81] line 265 dereference failure: deallocated dynamic object in proposer->responses: SUCCESS
+[paxos_start_propose.pointer_dereference.82] line 265 dereference failure: dead object in proposer->responses: SUCCESS
+[paxos_start_propose.pointer_dereference.83] line 265 dereference failure: pointer outside object bounds in proposer->responses: SUCCESS
+[paxos_start_propose.pointer_dereference.84] line 265 dereference failure: invalid integer address in proposer->responses: SUCCESS
+[paxos_start_propose.pointer_dereference.85] line 266 dereference failure: pointer NULL in proposer->responses_count: SUCCESS
+[paxos_start_propose.pointer_dereference.86] line 266 dereference failure: pointer invalid in proposer->responses_count: SUCCESS
+[paxos_start_propose.pointer_dereference.87] line 266 dereference failure: deallocated dynamic object in proposer->responses_count: SUCCESS
+[paxos_start_propose.pointer_dereference.88] line 266 dereference failure: dead object in proposer->responses_count: SUCCESS
+[paxos_start_propose.pointer_dereference.89] line 266 dereference failure: pointer outside object bounds in proposer->responses_count: SUCCESS
+[paxos_start_propose.pointer_dereference.90] line 266 dereference failure: invalid integer address in proposer->responses_count: SUCCESS
+[paxos_start_propose.pointer_dereference.91] line 266 dereference failure: pointer NULL in server->attribute: SUCCESS
+[paxos_start_propose.pointer_dereference.92] line 266 dereference failure: pointer invalid in server->attribute: SUCCESS
+[paxos_start_propose.pointer_dereference.93] line 266 dereference failure: deallocated dynamic object in server->attribute: SUCCESS
+[paxos_start_propose.pointer_dereference.94] line 266 dereference failure: dead object in server->attribute: SUCCESS
+[paxos_start_propose.pointer_dereference.95] line 266 dereference failure: pointer outside object bounds in server->attribute: SUCCESS
+[paxos_start_propose.pointer_dereference.96] line 266 dereference failure: invalid integer address in server->attribute: SUCCESS
+[paxos_start_propose.pointer_dereference.97] line 267 dereference failure: pointer NULL in proposer->session_id: SUCCESS
+[paxos_start_propose.pointer_dereference.98] line 267 dereference failure: pointer invalid in proposer->session_id: SUCCESS
+[paxos_start_propose.pointer_dereference.99] line 267 dereference failure: deallocated dynamic object in proposer->session_id: SUCCESS
+[paxos_start_propose.pointer_dereference.100] line 267 dereference failure: dead object in proposer->session_id: SUCCESS
+[paxos_start_propose.pointer_dereference.101] line 267 dereference failure: pointer outside object bounds in proposer->session_id: SUCCESS
+[paxos_start_propose.pointer_dereference.102] line 267 dereference failure: invalid integer address in proposer->session_id: SUCCESS
+[paxos_start_propose.pointer_dereference.103] line 268 dereference failure: pointer NULL in proposer->n_a_max: SUCCESS
+[paxos_start_propose.pointer_dereference.104] line 268 dereference failure: pointer invalid in proposer->n_a_max: SUCCESS
+[paxos_start_propose.pointer_dereference.105] line 268 dereference failure: deallocated dynamic object in proposer->n_a_max: SUCCESS
+[paxos_start_propose.pointer_dereference.106] line 268 dereference failure: dead object in proposer->n_a_max: SUCCESS
+[paxos_start_propose.pointer_dereference.107] line 268 dereference failure: pointer outside object bounds in proposer->n_a_max: SUCCESS
+[paxos_start_propose.pointer_dereference.108] line 268 dereference failure: invalid integer address in proposer->n_a_max: SUCCESS
+[paxos_start_propose.pointer_dereference.109] line 269 dereference failure: pointer NULL in proposer->value: SUCCESS
+[paxos_start_propose.pointer_dereference.110] line 269 dereference failure: pointer invalid in proposer->value: SUCCESS
+[paxos_start_propose.pointer_dereference.111] line 269 dereference failure: deallocated dynamic object in proposer->value: SUCCESS
+[paxos_start_propose.pointer_dereference.112] line 269 dereference failure: dead object in proposer->value: SUCCESS
+[paxos_start_propose.pointer_dereference.113] line 269 dereference failure: pointer outside object bounds in proposer->value: SUCCESS
+[paxos_start_propose.pointer_dereference.114] line 269 dereference failure: invalid integer address in proposer->value: SUCCESS
+[paxos_start_propose.pointer_dereference.115] line 269 dereference failure: pointer NULL in proposer->initial_value: SUCCESS
+[paxos_start_propose.pointer_dereference.116] line 269 dereference failure: pointer invalid in proposer->initial_value: SUCCESS
+[paxos_start_propose.pointer_dereference.117] line 269 dereference failure: deallocated dynamic object in proposer->initial_value: SUCCESS
+[paxos_start_propose.pointer_dereference.118] line 269 dereference failure: dead object in proposer->initial_value: SUCCESS
+[paxos_start_propose.pointer_dereference.119] line 269 dereference failure: pointer outside object bounds in proposer->initial_value: SUCCESS
+[paxos_start_propose.pointer_dereference.120] line 269 dereference failure: invalid integer address in proposer->initial_value: SUCCESS
+
+c1/paxos.c function paxos_successors_free
+[paxos_successors_free.pointer_dereference.1] line 156 dereference failure: pointer NULL in successors->count: SUCCESS
+[paxos_successors_free.pointer_dereference.2] line 156 dereference failure: pointer invalid in successors->count: SUCCESS
+[paxos_successors_free.pointer_dereference.3] line 156 dereference failure: deallocated dynamic object in successors->count: SUCCESS
+[paxos_successors_free.pointer_dereference.4] line 156 dereference failure: dead object in successors->count: SUCCESS
+[paxos_successors_free.pointer_dereference.5] line 156 dereference failure: pointer outside object bounds in successors->count: SUCCESS
+[paxos_successors_free.pointer_dereference.6] line 156 dereference failure: invalid integer address in successors->count: SUCCESS
+[paxos_successors_free.pointer_dereference.7] line 159 dereference failure: pointer NULL in *successors: SUCCESS
+[paxos_successors_free.pointer_dereference.8] line 159 dereference failure: pointer invalid in *successors: SUCCESS
+[paxos_successors_free.pointer_dereference.9] line 159 dereference failure: deallocated dynamic object in *successors: SUCCESS
+[paxos_successors_free.pointer_dereference.10] line 159 dereference failure: dead object in *successors: SUCCESS
+[paxos_successors_free.pointer_dereference.11] line 159 dereference failure: pointer outside object bounds in *successors: SUCCESS
+[paxos_successors_free.pointer_dereference.12] line 159 dereference failure: invalid integer address in *successors: SUCCESS
+
+c1/paxos.c function paxos_trigger_timer
+[paxos_trigger_timer.pointer_dereference.1] line 310 dereference failure: pointer NULL in *out: SUCCESS
+[paxos_trigger_timer.pointer_dereference.2] line 310 dereference failure: pointer invalid in *out: SUCCESS
+[paxos_trigger_timer.pointer_dereference.3] line 310 dereference failure: deallocated dynamic object in *out: SUCCESS
+[paxos_trigger_timer.pointer_dereference.4] line 310 dereference failure: dead object in *out: SUCCESS
+[paxos_trigger_timer.pointer_dereference.5] line 310 dereference failure: pointer outside object bounds in *out: SUCCESS
+[paxos_trigger_timer.pointer_dereference.6] line 310 dereference failure: invalid integer address in *out: SUCCESS
+[paxos_trigger_timer.pointer_dereference.7] line 311 dereference failure: pointer NULL in server->attribute: SUCCESS
+[paxos_trigger_timer.pointer_dereference.8] line 311 dereference failure: pointer invalid in server->attribute: SUCCESS
+[paxos_trigger_timer.pointer_dereference.9] line 311 dereference failure: deallocated dynamic object in server->attribute: SUCCESS
+[paxos_trigger_timer.pointer_dereference.10] line 311 dereference failure: dead object in server->attribute: SUCCESS
+[paxos_trigger_timer.pointer_dereference.11] line 311 dereference failure: pointer outside object bounds in server->attribute: SUCCESS
+[paxos_trigger_timer.pointer_dereference.12] line 311 dereference failure: invalid integer address in server->attribute: SUCCESS
+[paxos_trigger_timer.pointer_dereference.13] line 312 dereference failure: pointer NULL in out->is_nil: SUCCESS
+[paxos_trigger_timer.pointer_dereference.14] line 312 dereference failure: pointer invalid in out->is_nil: SUCCESS
+[paxos_trigger_timer.pointer_dereference.15] line 312 dereference failure: deallocated dynamic object in out->is_nil: SUCCESS
+[paxos_trigger_timer.pointer_dereference.16] line 312 dereference failure: dead object in out->is_nil: SUCCESS
+[paxos_trigger_timer.pointer_dereference.17] line 312 dereference failure: pointer outside object bounds in out->is_nil: SUCCESS
+[paxos_trigger_timer.pointer_dereference.18] line 312 dereference failure: invalid integer address in out->is_nil: SUCCESS
+[paxos_trigger_timer.pointer_dereference.19] line 325 dereference failure: pointer NULL in out->count: SUCCESS
+[paxos_trigger_timer.pointer_dereference.20] line 325 dereference failure: pointer invalid in out->count: SUCCESS
+[paxos_trigger_timer.pointer_dereference.21] line 325 dereference failure: deallocated dynamic object in out->count: SUCCESS
+[paxos_trigger_timer.pointer_dereference.22] line 325 dereference failure: dead object in out->count: SUCCESS
+[paxos_trigger_timer.pointer_dereference.23] line 325 dereference failure: pointer outside object bounds in out->count: SUCCESS
+[paxos_trigger_timer.pointer_dereference.24] line 325 dereference failure: invalid integer address in out->count: SUCCESS
+
+verify/cbmc/contract.h function acceptor_same
+[acceptor_same.pointer_dereference.1] line 157 dereference failure: pointer NULL in now->n_p: SUCCESS
+[acceptor_same.pointer_dereference.2] line 157 dereference failure: pointer invalid in now->n_p: SUCCESS
+[acceptor_same.pointer_dereference.3] line 157 dereference failure: deallocated dynamic object in now->n_p: SUCCESS
+[acceptor_same.pointer_dereference.4] line 157 dereference failure: dead object in now->n_p: SUCCESS
+[acceptor_same.pointer_dereference.5] line 157 dereference failure: pointer outside object bounds in now->n_p: SUCCESS
+[acceptor_same.pointer_dereference.6] line 157 dereference failure: invalid integer address in now->n_p: SUCCESS
+[acceptor_same.pointer_dereference.7] line 157 dereference failure: pointer NULL in pre->attr: SUCCESS
+[acceptor_same.pointer_dereference.8] line 157 dereference failure: pointer invalid in pre->attr: SUCCESS
+[acceptor_same.pointer_dereference.9] line 157 dereference failure: deallocated dynamic object in pre->attr: SUCCESS
+[acceptor_same.pointer_dereference.10] line 157 dereference failure: dead object in pre->attr: SUCCESS
+[acceptor_same.pointer_dereference.11] line 157 dereference failure: pointer outside object bounds in pre->attr: SUCCESS
+[acceptor_same.pointer_dereference.12] line 157 dereference failure: invalid integer address in pre->attr: SUCCESS
+[acceptor_same.pointer_dereference.13] line 157 dereference failure: pointer NULL in now->n_a: SUCCESS
+[acceptor_same.pointer_dereference.14] line 157 dereference failure: pointer invalid in now->n_a: SUCCESS
+[acceptor_same.pointer_dereference.15] line 157 dereference failure: deallocated dynamic object in now->n_a: SUCCESS
+[acceptor_same.pointer_dereference.16] line 157 dereference failure: dead object in now->n_a: SUCCESS
+[acceptor_same.pointer_dereference.17] line 157 dereference failure: pointer outside object bounds in now->n_a: SUCCESS
+[acceptor_same.pointer_dereference.18] line 157 dereference failure: invalid integer address in now->n_a: SUCCESS
+[acceptor_same.pointer_dereference.19] line 157 dereference failure: pointer NULL in pre->attr: SUCCESS
+[acceptor_same.pointer_dereference.20] line 157 dereference failure: pointer invalid in pre->attr: SUCCESS
+[acceptor_same.pointer_dereference.21] line 157 dereference failure: deallocated dynamic object in pre->attr: SUCCESS
+[acceptor_same.pointer_dereference.22] line 157 dereference failure: dead object in pre->attr: SUCCESS
+[acceptor_same.pointer_dereference.23] line 157 dereference failure: pointer outside object bounds in pre->attr: SUCCESS
+[acceptor_same.pointer_dereference.24] line 157 dereference failure: invalid integer address in pre->attr: SUCCESS
+[acceptor_same.pointer_dereference.25] line 158 dereference failure: pointer NULL in now->v_a: SUCCESS
+[acceptor_same.pointer_dereference.26] line 158 dereference failure: pointer invalid in now->v_a: SUCCESS
+[acceptor_same.pointer_dereference.27] line 158 dereference failure: deallocated dynamic object in now->v_a: SUCCESS
+[acceptor_same.pointer_dereference.28] line 158 dereference failure: dead object in now->v_a: SUCCESS
+[acceptor_same.pointer_dereference.29] line 158 dereference failure: pointer outside object bounds in now->v_a: SUCCESS
+[acceptor_same.pointer_dereference.30] line 158 dereference failure: invalid integer address in now->v_a: SUCCESS
+[acceptor_same.pointer_dereference.31] line 158 dereference failure: pointer NULL in pre->attr: SUCCESS
+[acceptor_same.pointer_dereference.32] line 158 dereference failure: pointer invalid in pre->attr: SUCCESS
+[acceptor_same.pointer_dereference.33] line 158 dereference failure: deallocated dynamic object in pre->attr: SUCCESS
+[acceptor_same.pointer_dereference.34] line 158 dereference failure: dead object in pre->attr: SUCCESS
+[acceptor_same.pointer_dereference.35] line 158 dereference failure: pointer outside object bounds in pre->attr: SUCCESS
+[acceptor_same.pointer_dereference.36] line 158 dereference failure: invalid integer address in pre->attr: SUCCESS
+[acceptor_same.pointer_dereference.37] line 159 dereference failure: pointer NULL in now->agreed_value: SUCCESS
+[acceptor_same.pointer_dereference.38] line 159 dereference failure: pointer invalid in now->agreed_value: SUCCESS
+[acceptor_same.pointer_dereference.39] line 159 dereference failure: deallocated dynamic object in now->agreed_value: SUCCESS
+[acceptor_same.pointer_dereference.40] line 159 dereference failure: dead object in now->agreed_value: SUCCESS
+[acceptor_same.pointer_dereference.41] line 159 dereference failure: pointer outside object bounds in now->agreed_value: SUCCESS
+[acceptor_same.pointer_dereference.42] line 159 dereference failure: invalid integer address in now->agreed_value: SUCCESS
+[acceptor_same.pointer_dereference.43] line 159 dereference failure: pointer NULL in pre->attr: SUCCESS
+[acceptor_same.pointer_dereference.44] line 159 dereference failure: pointer invalid in pre->attr: SUCCESS
+[acceptor_same.pointer_dereference.45] line 159 dereference failure: deallocated dynamic object in pre->attr: SUCCESS
+[acceptor_same.pointer_dereference.46] line 159 dereference failure: dead object in pre->attr: SUCCESS
+[acceptor_same.pointer_dereference.47] line 159 dereference failure: pointer outside object bounds in pre->attr: SUCCESS
+[acceptor_same.pointer_dereference.48] line 159 dereference failure: invalid integer address in pre->attr: SUCCESS
+
+verify/cbmc/contract.h function arbitrary_server
+[arbitrary_server.pointer_dereference.1] line 105 dereference failure: pointer NULL in attr->n_p: SUCCESS
+[arbitrary_server.pointer_dereference.2] line 105 dereference failure: pointer invalid in attr->n_p: SUCCESS
+[arbitrary_server.pointer_dereference.3] line 105 dereference failure: deallocated dynamic object in attr->n_p: SUCCESS
+[arbitrary_server.pointer_dereference.4] line 105 dereference failure: dead object in attr->n_p: SUCCESS
+[arbitrary_server.pointer_dereference.5] line 105 dereference failure: pointer outside object bounds in attr->n_p: SUCCESS
+[arbitrary_server.pointer_dereference.6] line 105 dereference failure: invalid integer address in attr->n_p: SUCCESS
+[arbitrary_server.pointer_dereference.7] line 106 dereference failure: pointer NULL in attr->n_a: SUCCESS
+[arbitrary_server.pointer_dereference.8] line 106 dereference failure: pointer invalid in attr->n_a: SUCCESS
+[arbitrary_server.pointer_dereference.9] line 106 dereference failure: deallocated dynamic object in attr->n_a: SUCCESS
+[arbitrary_server.pointer_dereference.10] line 106 dereference failure: dead object in attr->n_a: SUCCESS
+[arbitrary_server.pointer_dereference.11] line 106 dereference failure: pointer outside object bounds in attr->n_a: SUCCESS
+[arbitrary_server.pointer_dereference.12] line 106 dereference failure: invalid integer address in attr->n_a: SUCCESS
+[arbitrary_server.pointer_dereference.13] line 107 dereference failure: pointer NULL in attr->v_a: SUCCESS
+[arbitrary_server.pointer_dereference.14] line 107 dereference failure: pointer invalid in attr->v_a: SUCCESS
+[arbitrary_server.pointer_dereference.15] line 107 dereference failure: deallocated dynamic object in attr->v_a: SUCCESS
+[arbitrary_server.pointer_dereference.16] line 107 dereference failure: dead object in attr->v_a: SUCCESS
+[arbitrary_server.pointer_dereference.17] line 107 dereference failure: pointer outside object bounds in attr->v_a: SUCCESS
+[arbitrary_server.pointer_dereference.18] line 107 dereference failure: invalid integer address in attr->v_a: SUCCESS
+[arbitrary_server.pointer_dereference.19] line 108 dereference failure: pointer NULL in attr->agreed_value: SUCCESS
+[arbitrary_server.pointer_dereference.20] line 108 dereference failure: pointer invalid in attr->agreed_value: SUCCESS
+[arbitrary_server.pointer_dereference.21] line 108 dereference failure: deallocated dynamic object in attr->agreed_value: SUCCESS
+[arbitrary_server.pointer_dereference.22] line 108 dereference failure: dead object in attr->agreed_value: SUCCESS
+[arbitrary_server.pointer_dereference.23] line 108 dereference failure: pointer outside object bounds in attr->agreed_value: SUCCESS
+[arbitrary_server.pointer_dereference.24] line 108 dereference failure: invalid integer address in attr->agreed_value: SUCCESS
+[arbitrary_server.pointer_dereference.25] line 111 dereference failure: pointer NULL in proposer->n: SUCCESS
+[arbitrary_server.pointer_dereference.26] line 111 dereference failure: pointer invalid in proposer->n: SUCCESS
+[arbitrary_server.pointer_dereference.27] line 111 dereference failure: deallocated dynamic object in proposer->n: SUCCESS
+[arbitrary_server.pointer_dereference.28] line 111 dereference failure: dead object in proposer->n: SUCCESS
+[arbitrary_server.pointer_dereference.29] line 111 dereference failure: pointer outside object bounds in proposer->n: SUCCESS
+[arbitrary_server.pointer_dereference.30] line 111 dereference failure: invalid integer address in proposer->n: SUCCESS
+[arbitrary_server.pointer_dereference.31] line 114 dereference failure: pointer NULL in proposer->phase: SUCCESS
+[arbitrary_server.pointer_dereference.32] line 114 dereference failure: pointer invalid in proposer->phase: SUCCESS
+[arbitrary_server.pointer_dereference.33] line 114 dereference failure: deallocated dynamic object in proposer->phase: SUCCESS
+[arbitrary_server.pointer_dereference.34] line 114 dereference failure: dead object in proposer->phase: SUCCESS
+[arbitrary_server.pointer_dereference.35] line 114 dereference failure: pointer outside object bounds in proposer->phase: SUCCESS
+[arbitrary_server.pointer_dereference.36] line 114 dereference failure: invalid integer address in proposer->phase: SUCCESS
+[arbitrary_server.pointer_dereference.37] line 115 dereference failure: pointer NULL in proposer->n_a_max: SUCCESS
+[arbitrary_server.pointer_dereference.38] line 115 dereference failure: pointer invalid in proposer->n_a_max: SUCCESS
+[arbitrary_server.pointer_dereference.39] line 115 dereference failure: deallocated dynamic object in proposer->n_a_max: SUCCESS
+[arbitrary_server.pointer_dereference.40] line 115 dereference failure: dead object in proposer->n_a_max: SUCCESS
+[arbitrary_server.pointer_dereference.41] line 115 dereference failure: pointer outside object bounds in proposer->n_a_max: SUCCESS
+[arbitrary_server.pointer_dereference.42] line 115 dereference failure: invalid integer address in proposer->n_a_max: SUCCESS
+[arbitrary_server.pointer_dereference.43] line 116 dereference failure: pointer NULL in proposer->value: SUCCESS
+[arbitrary_server.pointer_dereference.44] line 116 dereference failure: pointer invalid in proposer->value: SUCCESS
+[arbitrary_server.pointer_dereference.45] line 116 dereference failure: deallocated dynamic object in proposer->value: SUCCESS
+[arbitrary_server.pointer_dereference.46] line 116 dereference failure: dead object in proposer->value: SUCCESS
+[arbitrary_server.pointer_dereference.47] line 116 dereference failure: pointer outside object bounds in proposer->value: SUCCESS
+[arbitrary_server.pointer_dereference.48] line 116 dereference failure: invalid integer address in proposer->value: SUCCESS
+[arbitrary_server.pointer_dereference.49] line 117 dereference failure: pointer NULL in proposer->success_count: SUCCESS
+[arbitrary_server.pointer_dereference.50] line 117 dereference failure: pointer invalid in proposer->success_count: SUCCESS
+[arbitrary_server.pointer_dereference.51] line 117 dereference failure: deallocated dynamic object in proposer->success_count: SUCCESS
+[arbitrary_server.pointer_dereference.52] line 117 dereference failure: dead object in proposer->success_count: SUCCESS
+[arbitrary_server.pointer_dereference.53] line 117 dereference failure: pointer outside object bounds in proposer->success_count: SUCCESS
+[arbitrary_server.pointer_dereference.54] line 117 dereference failure: invalid integer address in proposer->success_count: SUCCESS
+[arbitrary_server.pointer_dereference.55] line 118 dereference failure: pointer NULL in proposer->response_count: SUCCESS
+[arbitrary_server.pointer_dereference.56] line 118 dereference failure: pointer invalid in proposer->response_count: SUCCESS
+[arbitrary_server.pointer_dereference.57] line 118 dereference failure: deallocated dynamic object in proposer->response_count: SUCCESS
+[arbitrary_server.pointer_dereference.58] line 118 dereference failure: dead object in proposer->response_count: SUCCESS
+[arbitrary_server.pointer_dereference.59] line 118 dereference failure: pointer outside object bounds in proposer->response_count: SUCCESS
+[arbitrary_server.pointer_dereference.60] line 118 dereference failure: invalid integer address in proposer->response_count: SUCCESS
+[arbitrary_server.pointer_dereference.61] line 119 dereference failure: pointer NULL in proposer->session_id: SUCCESS
+[arbitrary_server.pointer_dereference.62] line 119 dereference failure: pointer invalid in proposer->session_id: SUCCESS
+[arbitrary_server.pointer_dereference.63] line 119 dereference failure: deallocated dynamic object in proposer->session_id: SUCCESS
+[arbitrary_server.pointer_dereference.64] line 119 dereference failure: dead object in proposer->session_id: SUCCESS
+[arbitrary_server.pointer_dereference.65] line 119 dereference failure: pointer outside object bounds in proposer->session_id: SUCCESS
+[arbitrary_server.pointer_dereference.66] line 119 dereference failure: invalid integer address in proposer->session_id: SUCCESS
+[arbitrary_server.pointer_arithmetic.1] line 121 pointer arithmetic: pointer NULL in proposer->responses + (signed long int)0: SUCCESS
+[arbitrary_server.pointer_arithmetic.2] line 121 pointer arithmetic: pointer invalid in proposer->responses + (signed long int)0: SUCCESS
+[arbitrary_server.pointer_arithmetic.3] line 121 pointer arithmetic: deallocated dynamic object in proposer->responses + (signed long int)0: SUCCESS
+[arbitrary_server.pointer_arithmetic.4] line 121 pointer arithmetic: dead object in proposer->responses + (signed long int)0: SUCCESS
+[arbitrary_server.pointer_arithmetic.5] line 121 pointer arithmetic: pointer outside object bounds in proposer->responses + (signed long int)0: SUCCESS
+[arbitrary_server.pointer_arithmetic.6] line 121 pointer arithmetic: invalid integer address in proposer->responses + (signed long int)0: SUCCESS
+[arbitrary_server.pointer_dereference.67] line 121 dereference failure: pointer NULL in proposer->responses: SUCCESS
+[arbitrary_server.pointer_dereference.68] line 121 dereference failure: pointer invalid in proposer->responses: SUCCESS
+[arbitrary_server.pointer_dereference.69] line 121 dereference failure: deallocated dynamic object in proposer->responses: SUCCESS
+[arbitrary_server.pointer_dereference.70] line 121 dereference failure: dead object in proposer->responses: SUCCESS
+[arbitrary_server.pointer_dereference.71] line 121 dereference failure: pointer outside object bounds in proposer->responses: SUCCESS
+[arbitrary_server.pointer_dereference.72] line 121 dereference failure: invalid integer address in proposer->responses: SUCCESS
+[arbitrary_server.pointer_dereference.73] line 121 dereference failure: pointer NULL in proposer->responses[(signed long int)0]: SUCCESS
+[arbitrary_server.pointer_dereference.74] line 121 dereference failure: pointer invalid in proposer->responses[(signed long int)0]: SUCCESS
+[arbitrary_server.pointer_dereference.75] line 121 dereference failure: deallocated dynamic object in proposer->responses[(signed long int)0]: SUCCESS
+[arbitrary_server.pointer_dereference.76] line 121 dereference failure: dead object in proposer->responses[(signed long int)0]: SUCCESS
+[arbitrary_server.pointer_dereference.77] line 121 dereference failure: pointer outside object bounds in proposer->responses[(signed long int)0]: SUCCESS
+[arbitrary_server.pointer_dereference.78] line 121 dereference failure: invalid integer address in proposer->responses[(signed long int)0]: SUCCESS
+[arbitrary_server.pointer_arithmetic.7] line 122 pointer arithmetic: pointer NULL in proposer->responses + (signed long int)1: SUCCESS
+[arbitrary_server.pointer_arithmetic.8] line 122 pointer arithmetic: pointer invalid in proposer->responses + (signed long int)1: SUCCESS
+[arbitrary_server.pointer_arithmetic.9] line 122 pointer arithmetic: deallocated dynamic object in proposer->responses + (signed long int)1: SUCCESS
+[arbitrary_server.pointer_arithmetic.10] line 122 pointer arithmetic: dead object in proposer->responses + (signed long int)1: SUCCESS
+[arbitrary_server.pointer_arithmetic.11] line 122 pointer arithmetic: pointer outside object bounds in proposer->responses + (signed long int)1: SUCCESS
+[arbitrary_server.pointer_arithmetic.12] line 122 pointer arithmetic: invalid integer address in proposer->responses + (signed long int)1: SUCCESS
+[arbitrary_server.pointer_dereference.79] line 122 dereference failure: pointer NULL in proposer->responses: SUCCESS
+[arbitrary_server.pointer_dereference.80] line 122 dereference failure: pointer invalid in proposer->responses: SUCCESS
+[arbitrary_server.pointer_dereference.81] line 122 dereference failure: deallocated dynamic object in proposer->responses: SUCCESS
+[arbitrary_server.pointer_dereference.82] line 122 dereference failure: dead object in proposer->responses: SUCCESS
+[arbitrary_server.pointer_dereference.83] line 122 dereference failure: pointer outside object bounds in proposer->responses: SUCCESS
+[arbitrary_server.pointer_dereference.84] line 122 dereference failure: invalid integer address in proposer->responses: SUCCESS
+[arbitrary_server.pointer_dereference.85] line 122 dereference failure: pointer NULL in proposer->responses[(signed long int)1]: SUCCESS
+[arbitrary_server.pointer_dereference.86] line 122 dereference failure: pointer invalid in proposer->responses[(signed long int)1]: SUCCESS
+[arbitrary_server.pointer_dereference.87] line 122 dereference failure: deallocated dynamic object in proposer->responses[(signed long int)1]: SUCCESS
+[arbitrary_server.pointer_dereference.88] line 122 dereference failure: dead object in proposer->responses[(signed long int)1]: SUCCESS
+[arbitrary_server.pointer_dereference.89] line 122 dereference failure: pointer outside object bounds in proposer->responses[(signed long int)1]: SUCCESS
+[arbitrary_server.pointer_dereference.90] line 122 dereference failure: invalid integer address in proposer->responses[(signed long int)1]: SUCCESS
+[arbitrary_server.pointer_arithmetic.13] line 123 pointer arithmetic: pointer NULL in proposer->responses + (signed long int)2: SUCCESS
+[arbitrary_server.pointer_arithmetic.14] line 123 pointer arithmetic: pointer invalid in proposer->responses + (signed long int)2: SUCCESS
+[arbitrary_server.pointer_arithmetic.15] line 123 pointer arithmetic: deallocated dynamic object in proposer->responses + (signed long int)2: SUCCESS
+[arbitrary_server.pointer_arithmetic.16] line 123 pointer arithmetic: dead object in proposer->responses + (signed long int)2: SUCCESS
+[arbitrary_server.pointer_arithmetic.17] line 123 pointer arithmetic: pointer outside object bounds in proposer->responses + (signed long int)2: SUCCESS
+[arbitrary_server.pointer_arithmetic.18] line 123 pointer arithmetic: invalid integer address in proposer->responses + (signed long int)2: SUCCESS
+[arbitrary_server.pointer_dereference.91] line 123 dereference failure: pointer NULL in proposer->responses: SUCCESS
+[arbitrary_server.pointer_dereference.92] line 123 dereference failure: pointer invalid in proposer->responses: SUCCESS
+[arbitrary_server.pointer_dereference.93] line 123 dereference failure: deallocated dynamic object in proposer->responses: SUCCESS
+[arbitrary_server.pointer_dereference.94] line 123 dereference failure: dead object in proposer->responses: SUCCESS
+[arbitrary_server.pointer_dereference.95] line 123 dereference failure: pointer outside object bounds in proposer->responses: SUCCESS
+[arbitrary_server.pointer_dereference.96] line 123 dereference failure: invalid integer address in proposer->responses: SUCCESS
+[arbitrary_server.pointer_dereference.97] line 123 dereference failure: pointer NULL in proposer->responses[(signed long int)2]: SUCCESS
+[arbitrary_server.pointer_dereference.98] line 123 dereference failure: pointer invalid in proposer->responses[(signed long int)2]: SUCCESS
+[arbitrary_server.pointer_dereference.99] line 123 dereference failure: deallocated dynamic object in proposer->responses[(signed long int)2]: SUCCESS
+[arbitrary_server.pointer_dereference.100] line 123 dereference failure: dead object in proposer->responses[(signed long int)2]: SUCCESS
+[arbitrary_server.pointer_dereference.101] line 123 dereference failure: pointer outside object bounds in proposer->responses[(signed long int)2]: SUCCESS
+[arbitrary_server.pointer_dereference.102] line 123 dereference failure: invalid integer address in proposer->responses[(signed long int)2]: SUCCESS
+[arbitrary_server.assertion.1] line 126 setup: three peers, three response bits, timer set, empty outbox: SUCCESS
+[arbitrary_server.pointer_dereference.103] line 126 dereference failure: pointer NULL in attr->peers: SUCCESS
+[arbitrary_server.pointer_dereference.104] line 126 dereference failure: pointer invalid in attr->peers: SUCCESS
+[arbitrary_server.pointer_dereference.105] line 126 dereference failure: deallocated dynamic object in attr->peers: SUCCESS
+[arbitrary_server.pointer_dereference.106] line 126 dereference failure: dead object in attr->peers: SUCCESS
+[arbitrary_server.pointer_dereference.107] line 126 dereference failure: pointer outside object bounds in attr->peers: SUCCESS
+[arbitrary_server.pointer_dereference.108] line 126 dereference failure: invalid integer address in attr->peers: SUCCESS
+[arbitrary_server.pointer_dereference.109] line 126 dereference failure: pointer NULL in attr->peer_count: SUCCESS
+[arbitrary_server.pointer_dereference.110] line 126 dereference failure: pointer invalid in attr->peer_count: SUCCESS
+[arbitrary_server.pointer_dereference.111] line 126 dereference failure: deallocated dynamic object in attr->peer_count: SUCCESS
+[arbitrary_server.pointer_dereference.112] line 126 dereference failure: dead object in attr->peer_count: SUCCESS
+[arbitrary_server.pointer_dereference.113] line 126 dereference failure: pointer outside object bounds in attr->peer_count: SUCCESS
+[arbitrary_server.pointer_dereference.114] line 126 dereference failure: invalid integer address in attr->peer_count: SUCCESS
+[arbitrary_server.pointer_dereference.115] line 126 dereference failure: pointer NULL in proposer->responses: SUCCESS
+[arbitrary_server.pointer_dereference.116] line 126 dereference failure: pointer invalid in proposer->responses: SUCCESS
+[arbitrary_server.pointer_dereference.117] line 126 dereference failure: deallocated dynamic object in proposer->responses: SUCCESS
+[arbitrary_server.pointer_dereference.118] line 126 dereference failure: dead object in proposer->responses: SUCCESS
+[arbitrary_server.pointer_dereference.119] line 126 dereference failure: pointer outside object bounds in proposer->responses: SUCCESS
+[arbitrary_server.pointer_dereference.120] line 126 dereference failure: invalid integer address in proposer->responses: SUCCESS
+[arbitrary_server.pointer_dereference.121] line 126 dereference failure: pointer NULL in proposer->responses_count: SUCCESS
+[arbitrary_server.pointer_dereference.122] line 126 dereference failure: pointer invalid in proposer->responses_count: SUCCESS
+[arbitrary_server.pointer_dereference.123] line 126 dereference failure: deallocated dynamic object in proposer->responses_count: SUCCESS
+[arbitrary_server.pointer_dereference.124] line 126 dereference failure: dead object in proposer->responses_count: SUCCESS
+[arbitrary_server.pointer_dereference.125] line 126 dereference failure: pointer outside object bounds in proposer->responses_count: SUCCESS
+[arbitrary_server.pointer_dereference.126] line 126 dereference failure: invalid integer address in proposer->responses_count: SUCCESS
+[arbitrary_server.pointer_dereference.127] line 126 dereference failure: pointer NULL in attr->timeout: SUCCESS
+[arbitrary_server.pointer_dereference.128] line 126 dereference failure: pointer invalid in attr->timeout: SUCCESS
+[arbitrary_server.pointer_dereference.129] line 126 dereference failure: deallocated dynamic object in attr->timeout: SUCCESS
+[arbitrary_server.pointer_dereference.130] line 126 dereference failure: dead object in attr->timeout: SUCCESS
+[arbitrary_server.pointer_dereference.131] line 126 dereference failure: pointer outside object bounds in attr->timeout: SUCCESS
+[arbitrary_server.pointer_dereference.132] line 126 dereference failure: invalid integer address in attr->timeout: SUCCESS
+[arbitrary_server.pointer_dereference.133] line 126 dereference failure: pointer NULL in server->response: SUCCESS
+[arbitrary_server.pointer_dereference.134] line 126 dereference failure: pointer invalid in server->response: SUCCESS
+[arbitrary_server.pointer_dereference.135] line 126 dereference failure: deallocated dynamic object in server->response: SUCCESS
+[arbitrary_server.pointer_dereference.136] line 126 dereference failure: dead object in server->response: SUCCESS
+[arbitrary_server.pointer_dereference.137] line 126 dereference failure: pointer outside object bounds in server->response: SUCCESS
+[arbitrary_server.pointer_dereference.138] line 126 dereference failure: invalid integer address in server->response: SUCCESS
+[arbitrary_server.pointer_dereference.139] line 126 dereference failure: pointer NULL in server->response: SUCCESS
+[arbitrary_server.pointer_dereference.140] line 126 dereference failure: pointer invalid in server->response: SUCCESS
+[arbitrary_server.pointer_dereference.141] line 126 dereference failure: deallocated dynamic object in server->response: SUCCESS
+[arbitrary_server.pointer_dereference.142] line 126 dereference failure: dead object in server->response: SUCCESS
+[arbitrary_server.pointer_dereference.143] line 126 dereference failure: pointer outside object bounds in server->response: SUCCESS
+[arbitrary_server.pointer_dereference.144] line 126 dereference failure: invalid integer address in server->response: SUCCESS
+
+verify/cbmc/contract.h function bits_are
+[bits_are.pointer_dereference.1] line 164 dereference failure: pointer NULL in proposer->responses: SUCCESS
+[bits_are.pointer_dereference.2] line 164 dereference failure: pointer invalid in proposer->responses: SUCCESS
+[bits_are.pointer_dereference.3] line 164 dereference failure: deallocated dynamic object in proposer->responses: SUCCESS
+[bits_are.pointer_dereference.4] line 164 dereference failure: dead object in proposer->responses: SUCCESS
+[bits_are.pointer_dereference.5] line 164 dereference failure: pointer outside object bounds in proposer->responses: SUCCESS
+[bits_are.pointer_dereference.6] line 164 dereference failure: invalid integer address in proposer->responses: SUCCESS
+[bits_are.pointer_dereference.7] line 164 dereference failure: pointer NULL in proposer->responses_count: SUCCESS
+[bits_are.pointer_dereference.8] line 164 dereference failure: pointer invalid in proposer->responses_count: SUCCESS
+[bits_are.pointer_dereference.9] line 164 dereference failure: deallocated dynamic object in proposer->responses_count: SUCCESS
+[bits_are.pointer_dereference.10] line 164 dereference failure: dead object in proposer->responses_count: SUCCESS
+[bits_are.pointer_dereference.11] line 164 dereference failure: pointer outside object bounds in proposer->responses_count: SUCCESS
+[bits_are.pointer_dereference.12] line 164 dereference failure: invalid integer address in proposer->responses_count: SUCCESS
+[bits_are.pointer_arithmetic.1] line 165 pointer arithmetic: pointer NULL in proposer->responses + (signed long int)0: SUCCESS
+[bits_are.pointer_arithmetic.2] line 165 pointer arithmetic: pointer invalid in proposer->responses + (signed long int)0: SUCCESS
+[bits_are.pointer_arithmetic.3] line 165 pointer arithmetic: deallocated dynamic object in proposer->responses + (signed long int)0: SUCCESS
+[bits_are.pointer_arithmetic.4] line 165 pointer arithmetic: dead object in proposer->responses + (signed long int)0: SUCCESS
+[bits_are.pointer_arithmetic.5] line 165 pointer arithmetic: pointer outside object bounds in proposer->responses + (signed long int)0: SUCCESS
+[bits_are.pointer_arithmetic.6] line 165 pointer arithmetic: invalid integer address in proposer->responses + (signed long int)0: SUCCESS
+[bits_are.pointer_arithmetic.7] line 165 pointer arithmetic: pointer NULL in proposer->responses + (signed long int)1: SUCCESS
+[bits_are.pointer_arithmetic.8] line 165 pointer arithmetic: pointer invalid in proposer->responses + (signed long int)1: SUCCESS
+[bits_are.pointer_arithmetic.9] line 165 pointer arithmetic: deallocated dynamic object in proposer->responses + (signed long int)1: SUCCESS
+[bits_are.pointer_arithmetic.10] line 165 pointer arithmetic: dead object in proposer->responses + (signed long int)1: SUCCESS
+[bits_are.pointer_arithmetic.11] line 165 pointer arithmetic: pointer outside object bounds in proposer->responses + (signed long int)1: SUCCESS
+[bits_are.pointer_arithmetic.12] line 165 pointer arithmetic: invalid integer address in proposer->responses + (signed long int)1: SUCCESS
+[bits_are.pointer_dereference.13] line 165 dereference failure: pointer NULL in proposer->responses: SUCCESS
+[bits_are.pointer_dereference.14] line 165 dereference failure: pointer invalid in proposer->responses: SUCCESS
+[bits_are.pointer_dereference.15] line 165 dereference failure: deallocated dynamic object in proposer->responses: SUCCESS
+[bits_are.pointer_dereference.16] line 165 dereference failure: dead object in proposer->responses: SUCCESS
+[bits_are.pointer_dereference.17] line 165 dereference failure: pointer outside object bounds in proposer->responses: SUCCESS
+[bits_are.pointer_dereference.18] line 165 dereference failure: invalid integer address in proposer->responses: SUCCESS
+[bits_are.pointer_dereference.19] line 165 dereference failure: pointer NULL in proposer->responses[(signed long int)0]: SUCCESS
+[bits_are.pointer_dereference.20] line 165 dereference failure: pointer invalid in proposer->responses[(signed long int)0]: SUCCESS
+[bits_are.pointer_dereference.21] line 165 dereference failure: deallocated dynamic object in proposer->responses[(signed long int)0]: SUCCESS
+[bits_are.pointer_dereference.22] line 165 dereference failure: dead object in proposer->responses[(signed long int)0]: SUCCESS
+[bits_are.pointer_dereference.23] line 165 dereference failure: pointer outside object bounds in proposer->responses[(signed long int)0]: SUCCESS
+[bits_are.pointer_dereference.24] line 165 dereference failure: invalid integer address in proposer->responses[(signed long int)0]: SUCCESS
+[bits_are.pointer_dereference.25] line 165 dereference failure: pointer NULL in proposer->responses: SUCCESS
+[bits_are.pointer_dereference.26] line 165 dereference failure: pointer invalid in proposer->responses: SUCCESS
+[bits_are.pointer_dereference.27] line 165 dereference failure: deallocated dynamic object in proposer->responses: SUCCESS
+[bits_are.pointer_dereference.28] line 165 dereference failure: dead object in proposer->responses: SUCCESS
+[bits_are.pointer_dereference.29] line 165 dereference failure: pointer outside object bounds in proposer->responses: SUCCESS
+[bits_are.pointer_dereference.30] line 165 dereference failure: invalid integer address in proposer->responses: SUCCESS
+[bits_are.pointer_dereference.31] line 165 dereference failure: pointer NULL in proposer->responses[(signed long int)1]: SUCCESS
+[bits_are.pointer_dereference.32] line 165 dereference failure: pointer invalid in proposer->responses[(signed long int)1]: SUCCESS
+[bits_are.pointer_dereference.33] line 165 dereference failure: deallocated dynamic object in proposer->responses[(signed long int)1]: SUCCESS
+[bits_are.pointer_dereference.34] line 165 dereference failure: dead object in proposer->responses[(signed long int)1]: SUCCESS
+[bits_are.pointer_dereference.35] line 165 dereference failure: pointer outside object bounds in proposer->responses[(signed long int)1]: SUCCESS
+[bits_are.pointer_dereference.36] line 165 dereference failure: invalid integer address in proposer->responses[(signed long int)1]: SUCCESS
+[bits_are.pointer_arithmetic.13] line 166 pointer arithmetic: pointer NULL in proposer->responses + (signed long int)2: SUCCESS
+[bits_are.pointer_arithmetic.14] line 166 pointer arithmetic: pointer invalid in proposer->responses + (signed long int)2: SUCCESS
+[bits_are.pointer_arithmetic.15] line 166 pointer arithmetic: deallocated dynamic object in proposer->responses + (signed long int)2: SUCCESS
+[bits_are.pointer_arithmetic.16] line 166 pointer arithmetic: dead object in proposer->responses + (signed long int)2: SUCCESS
+[bits_are.pointer_arithmetic.17] line 166 pointer arithmetic: pointer outside object bounds in proposer->responses + (signed long int)2: SUCCESS
+[bits_are.pointer_arithmetic.18] line 166 pointer arithmetic: invalid integer address in proposer->responses + (signed long int)2: SUCCESS
+[bits_are.pointer_dereference.37] line 166 dereference failure: pointer NULL in proposer->responses: SUCCESS
+[bits_are.pointer_dereference.38] line 166 dereference failure: pointer invalid in proposer->responses: SUCCESS
+[bits_are.pointer_dereference.39] line 166 dereference failure: deallocated dynamic object in proposer->responses: SUCCESS
+[bits_are.pointer_dereference.40] line 166 dereference failure: dead object in proposer->responses: SUCCESS
+[bits_are.pointer_dereference.41] line 166 dereference failure: pointer outside object bounds in proposer->responses: SUCCESS
+[bits_are.pointer_dereference.42] line 166 dereference failure: invalid integer address in proposer->responses: SUCCESS
+[bits_are.pointer_dereference.43] line 166 dereference failure: pointer NULL in proposer->responses[(signed long int)2]: SUCCESS
+[bits_are.pointer_dereference.44] line 166 dereference failure: pointer invalid in proposer->responses[(signed long int)2]: SUCCESS
+[bits_are.pointer_dereference.45] line 166 dereference failure: deallocated dynamic object in proposer->responses[(signed long int)2]: SUCCESS
+[bits_are.pointer_dereference.46] line 166 dereference failure: dead object in proposer->responses[(signed long int)2]: SUCCESS
+[bits_are.pointer_dereference.47] line 166 dereference failure: pointer outside object bounds in proposer->responses[(signed long int)2]: SUCCESS
+[bits_are.pointer_dereference.48] line 166 dereference failure: invalid integer address in proposer->responses[(signed long int)2]: SUCCESS
+
+verify/cbmc/contract.h function identity_same
+[identity_same.pointer_dereference.1] line 150 dereference failure: pointer NULL in now->me: SUCCESS
+[identity_same.pointer_dereference.2] line 150 dereference failure: pointer invalid in now->me: SUCCESS
+[identity_same.pointer_dereference.3] line 150 dereference failure: deallocated dynamic object in now->me: SUCCESS
+[identity_same.pointer_dereference.4] line 150 dereference failure: dead object in now->me: SUCCESS
+[identity_same.pointer_dereference.5] line 150 dereference failure: pointer outside object bounds in now->me: SUCCESS
+[identity_same.pointer_dereference.6] line 150 dereference failure: invalid integer address in now->me: SUCCESS
+[identity_same.pointer_dereference.7] line 150 dereference failure: pointer NULL in pre->attr: SUCCESS
+[identity_same.pointer_dereference.8] line 150 dereference failure: pointer invalid in pre->attr: SUCCESS
+[identity_same.pointer_dereference.9] line 150 dereference failure: deallocated dynamic object in pre->attr: SUCCESS
+[identity_same.pointer_dereference.10] line 150 dereference failure: dead object in pre->attr: SUCCESS
+[identity_same.pointer_dereference.11] line 150 dereference failure: pointer outside object bounds in pre->attr: SUCCESS
+[identity_same.pointer_dereference.12] line 150 dereference failure: invalid integer address in pre->attr: SUCCESS
+[identity_same.pointer_dereference.13] line 150 dereference failure: pointer NULL in now->peers: SUCCESS
+[identity_same.pointer_dereference.14] line 150 dereference failure: pointer invalid in now->peers: SUCCESS
+[identity_same.pointer_dereference.15] line 150 dereference failure: deallocated dynamic object in now->peers: SUCCESS
+[identity_same.pointer_dereference.16] line 150 dereference failure: dead object in now->peers: SUCCESS
+[identity_same.pointer_dereference.17] line 150 dereference failure: pointer outside object bounds in now->peers: SUCCESS
+[identity_same.pointer_dereference.18] line 150 dereference failure: invalid integer address in now->peers: SUCCESS
+[identity_same.pointer_dereference.19] line 150 dereference failure: pointer NULL in pre->attr: SUCCESS
+[identity_same.pointer_dereference.20] line 150 dereference failure: pointer invalid in pre->attr: SUCCESS
+[identity_same.pointer_dereference.21] line 150 dereference failure: deallocated dynamic object in pre->attr: SUCCESS
+[identity_same.pointer_dereference.22] line 150 dereference failure: dead object in pre->attr: SUCCESS
+[identity_same.pointer_dereference.23] line 150 dereference failure: pointer outside object bounds in pre->attr: SUCCESS
+[identity_same.pointer_dereference.24] line 150 dereference failure: invalid integer address in pre->attr: SUCCESS
+[identity_same.pointer_dereference.25] line 151 dereference failure: pointer NULL in now->peer_count: SUCCESS
+[identity_same.pointer_dereference.26] line 151 dereference failure: pointer invalid in now->peer_count: SUCCESS
+[identity_same.pointer_dereference.27] line 151 dereference failure: deallocated dynamic object in now->peer_count: SUCCESS
+[identity_same.pointer_dereference.28] line 151 dereference failure: dead object in now->peer_count: SUCCESS
+[identity_same.pointer_dereference.29] line 151 dereference failure: pointer outside object bounds in now->peer_count: SUCCESS
+[identity_same.pointer_dereference.30] line 151 dereference failure: invalid integer address in now->peer_count: SUCCESS
+[identity_same.pointer_dereference.31] line 151 dereference failure: pointer NULL in pre->attr: SUCCESS
+[identity_same.pointer_dereference.32] line 151 dereference failure: pointer invalid in pre->attr: SUCCESS
+[identity_same.pointer_dereference.33] line 151 dereference failure: deallocated dynamic object in pre->attr: SUCCESS
+[identity_same.pointer_dereference.34] line 151 dereference failure: dead object in pre->attr: SUCCESS
+[identity_same.pointer_dereference.35] line 151 dereference failure: pointer outside object bounds in pre->attr: SUCCESS
+[identity_same.pointer_dereference.36] line 151 dereference failure: invalid integer address in pre->attr: SUCCESS
+[identity_same.pointer_dereference.37] line 151 dereference failure: pointer NULL in now->timeout: SUCCESS
+[identity_same.pointer_dereference.38] line 151 dereference failure: pointer invalid in now->timeout: SUCCESS
+[identity_same.pointer_dereference.39] line 151 dereference failure: deallocated dynamic object in now->timeout: SUCCESS
+[identity_same.pointer_dereference.40] line 151 dereference failure: dead object in now->timeout: SUCCESS
+[identity_same.pointer_dereference.41] line 151 dereference failure: pointer outside object bounds in now->timeout: SUCCESS
+[identity_same.pointer_dereference.42] line 151 dereference failure: invalid integer address in now->timeout: SUCCESS
+[identity_same.pointer_dereference.43] line 151 dereference failure: pointer NULL in pre->attr: SUCCESS
+[identity_same.pointer_dereference.44] line 151 dereference failure: pointer invalid in pre->attr: SUCCESS
+[identity_same.pointer_dereference.45] line 151 dereference failure: deallocated dynamic object in pre->attr: SUCCESS
+[identity_same.pointer_dereference.46] line 151 dereference failure: dead object in pre->attr: SUCCESS
+[identity_same.pointer_dereference.47] line 151 dereference failure: pointer outside object bounds in pre->attr: SUCCESS
+[identity_same.pointer_dereference.48] line 151 dereference failure: invalid integer address in pre->attr: SUCCESS
+
+verify/cbmc/contract.h function input_untouched
+[input_untouched.pointer_dereference.1] line 187 dereference failure: pointer NULL in server->attribute: SUCCESS
+[input_untouched.pointer_dereference.2] line 187 dereference failure: pointer invalid in server->attribute: SUCCESS
+[input_untouched.pointer_dereference.3] line 187 dereference failure: deallocated dynamic object in server->attribute: SUCCESS
+[input_untouched.pointer_dereference.4] line 187 dereference failure: dead object in server->attribute: SUCCESS
+[input_untouched.pointer_dereference.5] line 187 dereference failure: pointer outside object bounds in server->attribute: SUCCESS
+[input_untouched.pointer_dereference.6] line 187 dereference failure: invalid integer address in server->attribute: SUCCESS
+[input_untouched.pointer_dereference.7] line 187 dereference failure: pointer NULL in pre->attr: SUCCESS
+[input_untouched.pointer_dereference.8] line 187 dereference failure: pointer invalid in pre->attr: SUCCESS
+[input_untouched.pointer_dereference.9] line 187 dereference failure: deallocated dynamic object in pre->attr: SUCCESS
+[input_untouched.pointer_dereference.10] line 187 dereference failure: dead object in pre->attr: SUCCESS
+[input_untouched.pointer_dereference.11] line 187 dereference failure: pointer outside object bounds in pre->attr: SUCCESS
+[input_untouched.pointer_dereference.12] line 187 dereference failure: invalid integer address in pre->attr: SUCCESS
+[input_untouched.pointer_dereference.13] line 188 dereference failure: pointer NULL in server->response: SUCCESS
+[input_untouched.pointer_dereference.14] line 188 dereference failure: pointer invalid in server->response: SUCCESS
+[input_untouched.pointer_dereference.15] line 188 dereference failure: deallocated dynamic object in server->response: SUCCESS
+[input_untouched.pointer_dereference.16] line 188 dereference failure: dead object in server->response: SUCCESS
+[input_untouched.pointer_dereference.17] line 188 dereference failure: pointer outside object bounds in server->response: SUCCESS
+[input_untouched.pointer_dereference.18] line 188 dereference failure: invalid integer address in server->response: SUCCESS
+[input_untouched.pointer_dereference.19] line 188 dereference failure: pointer NULL in server->response: SUCCESS
+[input_untouched.pointer_dereference.20] line 188 dereference failure: pointer invalid in server->response: SUCCESS
+[input_untouched.pointer_dereference.21] line 188 dereference failure: deallocated dynamic object in server->response: SUCCESS
+[input_untouched.pointer_dereference.22] line 188 dereference failure: dead object in server->response: SUCCESS
+[input_untouched.pointer_dereference.23] line 188 dereference failure: pointer outside object bounds in server->response: SUCCESS
+[input_untouched.pointer_dereference.24] line 188 dereference failure: invalid integer address in server->response: SUCCESS
+
+verify/cbmc/contract.h function owns_nothing
+[owns_nothing.pointer_dereference.1] line 203 dereference failure: pointer NULL in slot->response: SUCCESS
+[owns_nothing.pointer_dereference.2] line 203 dereference failure: pointer invalid in slot->response: SUCCESS
+[owns_nothing.pointer_dereference.3] line 203 dereference failure: deallocated dynamic object in slot->response: SUCCESS
+[owns_nothing.pointer_dereference.4] line 203 dereference failure: dead object in slot->response: SUCCESS
+[owns_nothing.pointer_dereference.5] line 203 dereference failure: pointer outside object bounds in slot->response: SUCCESS
+[owns_nothing.pointer_dereference.6] line 203 dereference failure: invalid integer address in slot->response: SUCCESS
+[owns_nothing.pointer_dereference.7] line 203 dereference failure: pointer NULL in slot->attribute: SUCCESS
+[owns_nothing.pointer_dereference.8] line 203 dereference failure: pointer invalid in slot->attribute: SUCCESS
+[owns_nothing.pointer_dereference.9] line 203 dereference failure: deallocated dynamic object in slot->attribute: SUCCESS
+[owns_nothing.pointer_dereference.10] line 203 dereference failure: dead object in slot->attribute: SUCCESS
+[owns_nothing.pointer_dereference.11] line 203 dereference failure: pointer outside object bounds in slot->attribute: SUCCESS
+[owns_nothing.pointer_dereference.12] line 203 dereference failure: invalid integer address in slot->attribute: SUCCESS
+
+verify/cbmc/contract.h function proposer_same
+[proposer_same.pointer_dereference.1] line 174 dereference failure: pointer NULL in p->n: SUCCESS
+[proposer_same.pointer_dereference.2] line 174 dereference failure: pointer invalid in p->n: SUCCESS
+[proposer_same.pointer_dereference.3] line 174 dereference failure: deallocated dynamic object in p->n: SUCCESS
+[proposer_same.pointer_dereference.4] line 174 dereference failure: dead object in p->n: SUCCESS
+[proposer_same.pointer_dereference.5] line 174 dereference failure: pointer outside object bounds in p->n: SUCCESS
+[proposer_same.pointer_dereference.6] line 174 dereference failure: invalid integer address in p->n: SUCCESS
+[proposer_same.pointer_dereference.7] line 174 dereference failure: pointer NULL in q->n: SUCCESS
+[proposer_same.pointer_dereference.8] line 174 dereference failure: pointer invalid in q->n: SUCCESS
+[proposer_same.pointer_dereference.9] line 174 dereference failure: deallocated dynamic object in q->n: SUCCESS
+[proposer_same.pointer_dereference.10] line 174 dereference failure: dead object in q->n: SUCCESS
+[proposer_same.pointer_dereference.11] line 174 dereference failure: pointer outside object bounds in q->n: SUCCESS
+[proposer_same.pointer_dereference.12] line 174 dereference failure: invalid integer address in q->n: SUCCESS
+[proposer_same.pointer_dereference.13] line 174 dereference failure: pointer NULL in p->phase: SUCCESS
+[proposer_same.pointer_dereference.14] line 174 dereference failure: pointer invalid in p->phase: SUCCESS
+[proposer_same.pointer_dereference.15] line 174 dereference failure: deallocated dynamic object in p->phase: SUCCESS
+[proposer_same.pointer_dereference.16] line 174 dereference failure: dead object in p->phase: SUCCESS
+[proposer_same.pointer_dereference.17] line 174 dereference failure: pointer outside object bounds in p->phase: SUCCESS
+[proposer_same.pointer_dereference.18] line 174 dereference failure: invalid integer address in p->phase: SUCCESS
+[proposer_same.pointer_dereference.19] line 174 dereference failure: pointer NULL in q->phase: SUCCESS
+[proposer_same.pointer_dereference.20] line 174 dereference failure: pointer invalid in q->phase: SUCCESS
+[proposer_same.pointer_dereference.21] line 174 dereference failure: deallocated dynamic object in q->phase: SUCCESS
+[proposer_same.pointer_dereference.22] line 174 dereference failure: dead object in q->phase: SUCCESS
+[proposer_same.pointer_dereference.23] line 174 dereference failure: pointer outside object bounds in q->phase: SUCCESS
+[proposer_same.pointer_dereference.24] line 174 dereference failure: invalid integer address in q->phase: SUCCESS
+[proposer_same.pointer_dereference.25] line 174 dereference failure: pointer NULL in p->n_a_max: SUCCESS
+[proposer_same.pointer_dereference.26] line 174 dereference failure: pointer invalid in p->n_a_max: SUCCESS
+[proposer_same.pointer_dereference.27] line 174 dereference failure: deallocated dynamic object in p->n_a_max: SUCCESS
+[proposer_same.pointer_dereference.28] line 174 dereference failure: dead object in p->n_a_max: SUCCESS
+[proposer_same.pointer_dereference.29] line 174 dereference failure: pointer outside object bounds in p->n_a_max: SUCCESS
+[proposer_same.pointer_dereference.30] line 174 dereference failure: invalid integer address in p->n_a_max: SUCCESS
+[proposer_same.pointer_dereference.31] line 174 dereference failure: pointer NULL in q->n_a_max: SUCCESS
+[proposer_same.pointer_dereference.32] line 174 dereference failure: pointer invalid in q->n_a_max: SUCCESS
+[proposer_same.pointer_dereference.33] line 174 dereference failure: deallocated dynamic object in q->n_a_max: SUCCESS
+[proposer_same.pointer_dereference.34] line 174 dereference failure: dead object in q->n_a_max: SUCCESS
+[proposer_same.pointer_dereference.35] line 174 dereference failure: pointer outside object bounds in q->n_a_max: SUCCESS
+[proposer_same.pointer_dereference.36] line 174 dereference failure: invalid integer address in q->n_a_max: SUCCESS
+[proposer_same.pointer_dereference.37] line 175 dereference failure: pointer NULL in p->value: SUCCESS
+[proposer_same.pointer_dereference.38] line 175 dereference failure: pointer invalid in p->value: SUCCESS
+[proposer_same.pointer_dereference.39] line 175 dereference failure: deallocated dynamic object in p->value: SUCCESS
+[proposer_same.pointer_dereference.40] line 175 dereference failure: dead object in p->value: SUCCESS
+[proposer_same.pointer_dereference.41] line 175 dereference failure: pointer outside object bounds in p->value: SUCCESS
+[proposer_same.pointer_dereference.42] line 175 dereference failure: invalid integer address in p->value: SUCCESS
+[proposer_same.pointer_dereference.43] line 175 dereference failure: pointer NULL in q->value: SUCCESS
+[proposer_same.pointer_dereference.44] line 175 dereference failure: pointer invalid in q->value: SUCCESS
+[proposer_same.pointer_dereference.45] line 175 dereference failure: deallocated dynamic object in q->value: SUCCESS
+[proposer_same.pointer_dereference.46] line 175 dereference failure: dead object in q->value: SUCCESS
+[proposer_same.pointer_dereference.47] line 175 dereference failure: pointer outside object bounds in q->value: SUCCESS
+[proposer_same.pointer_dereference.48] line 175 dereference failure: invalid integer address in q->value: SUCCESS
+[proposer_same.pointer_dereference.49] line 175 dereference failure: pointer NULL in p->success_count: SUCCESS
+[proposer_same.pointer_dereference.50] line 175 dereference failure: pointer invalid in p->success_count: SUCCESS
+[proposer_same.pointer_dereference.51] line 175 dereference failure: deallocated dynamic object in p->success_count: SUCCESS
+[proposer_same.pointer_dereference.52] line 175 dereference failure: dead object in p->success_count: SUCCESS
+[proposer_same.pointer_dereference.53] line 175 dereference failure: pointer outside object bounds in p->success_count: SUCCESS
+[proposer_same.pointer_dereference.54] line 175 dereference failure: invalid integer address in p->success_count: SUCCESS
+[proposer_same.pointer_dereference.55] line 175 dereference failure: pointer NULL in q->success_count: SUCCESS
+[proposer_same.pointer_dereference.56] line 175 dereference failure: pointer invalid in q->success_count: SUCCESS
+[proposer_same.pointer_dereference.57] line 175 dereference failure: deallocated dynamic object in q->success_count: SUCCESS
+[proposer_same.pointer_dereference.58] line 175 dereference failure: dead object in q->success_count: SUCCESS
+[proposer_same.pointer_dereference.59] line 175 dereference failure: pointer outside object bounds in q->success_count: SUCCESS
+[proposer_same.pointer_dereference.60] line 175 dereference failure: invalid integer address in q->success_count: SUCCESS
+[proposer_same.pointer_dereference.61] line 176 dereference failure: pointer NULL in p->response_count: SUCCESS
+[proposer_same.pointer_dereference.62] line 176 dereference failure: pointer invalid in p->response_count: SUCCESS
+[proposer_same.pointer_dereference.63] line 176 dereference failure: deallocated dynamic object in p->response_count: SUCCESS
+[proposer_same.pointer_dereference.64] line 176 dereference failure: dead object in p->response_count: SUCCESS
+[proposer_same.pointer_dereference.65] line 176 dereference failure: pointer outside object bounds in p->response_count: SUCCESS
+[proposer_same.pointer_dereference.66] line 176 dereference failure: invalid integer address in p->response_count: SUCCESS
+[proposer_same.pointer_dereference.67] line 176 dereference failure: pointer NULL in q->response_count: SUCCESS
+[proposer_same.pointer_dereference.68] line 176 dereference failure: pointer invalid in q->response_count: SUCCESS
+[proposer_same.pointer_dereference.69] line 176 dereference failure: deallocated dynamic object in q->response_count: SUCCESS
+[proposer_same.pointer_dereference.70] line 176 dereference failure: dead object in q->response_count: SUCCESS
+[proposer_same.pointer_dereference.71] line 176 dereference failure: pointer outside object bounds in q->response_count: SUCCESS
+[proposer_same.pointer_dereference.72] line 176 dereference failure: invalid integer address in q->response_count: SUCCESS
+[proposer_same.pointer_dereference.73] line 176 dereference failure: pointer NULL in p->session_id: SUCCESS
+[proposer_same.pointer_dereference.74] line 176 dereference failure: pointer invalid in p->session_id: SUCCESS
+[proposer_same.pointer_dereference.75] line 176 dereference failure: deallocated dynamic object in p->session_id: SUCCESS
+[proposer_same.pointer_dereference.76] line 176 dereference failure: dead object in p->session_id: SUCCESS
+[proposer_same.pointer_dereference.77] line 176 dereference failure: pointer outside object bounds in p->session_id: SUCCESS
+[proposer_same.pointer_dereference.78] line 176 dereference failure: invalid integer address in p->session_id: SUCCESS
+[proposer_same.pointer_dereference.79] line 176 dereference failure: pointer NULL in q->session_id: SUCCESS
+[proposer_same.pointer_dereference.80] line 176 dereference failure: pointer invalid in q->session_id: SUCCESS
+[proposer_same.pointer_dereference.81] line 176 dereference failure: deallocated dynamic object in q->session_id: SUCCESS
+[proposer_same.pointer_dereference.82] line 176 dereference failure: dead object in q->session_id: SUCCESS
+[proposer_same.pointer_dereference.83] line 176 dereference failure: pointer outside object bounds in q->session_id: SUCCESS
+[proposer_same.pointer_dereference.84] line 176 dereference failure: invalid integer address in q->session_id: SUCCESS
+[proposer_same.pointer_dereference.85] line 177 dereference failure: pointer NULL in p->initial_value: SUCCESS
+[proposer_same.pointer_dereference.86] line 177 dereference failure: pointer invalid in p->initial_value: SUCCESS
+[proposer_same.pointer_dereference.87] line 177 dereference failure: deallocated dynamic object in p->initial_value: SUCCESS
+[proposer_same.pointer_dereference.88] line 177 dereference failure: dead object in p->initial_value: SUCCESS
+[proposer_same.pointer_dereference.89] line 177 dereference failure: pointer outside object bounds in p->initial_value: SUCCESS
+[proposer_same.pointer_dereference.90] line 177 dereference failure: invalid integer address in p->initial_value: SUCCESS
+[proposer_same.pointer_dereference.91] line 177 dereference failure: pointer NULL in q->initial_value: SUCCESS
+[proposer_same.pointer_dereference.92] line 177 dereference failure: pointer invalid in q->initial_value: SUCCESS
+[proposer_same.pointer_dereference.93] line 177 dereference failure: deallocated dynamic object in q->initial_value: SUCCESS
+[proposer_same.pointer_dereference.94] line 177 dereference failure: dead object in q->initial_value: SUCCESS
+[proposer_same.pointer_dereference.95] line 177 dereference failure: pointer outside object bounds in q->initial_value: SUCCESS
+[proposer_same.pointer_dereference.96] line 177 dereference failure: invalid integer address in q->initial_value: SUCCESS
+[proposer_same.array_bounds.1] line 178 array.bits dynamic object upper bound in pre->bits[(signed long int)0]: SUCCESS
+[proposer_same.array_bounds.2] line 178 array.bits dynamic object upper bound in pre->bits[(signed long int)1]: SUCCESS
+[proposer_same.array_bounds.3] line 178 array.bits dynamic object upper bound in pre->bits[(signed long int)2]: SUCCESS
+[proposer_same.pointer_dereference.97] line 178 dereference failure: pointer NULL in pre->bits: SUCCESS
+[proposer_same.pointer_dereference.98] line 178 dereference failure: pointer invalid in pre->bits: SUCCESS
+[proposer_same.pointer_dereference.99] line 178 dereference failure: deallocated dynamic object in pre->bits: SUCCESS
+[proposer_same.pointer_dereference.100] line 178 dereference failure: dead object in pre->bits: SUCCESS
+[proposer_same.pointer_dereference.101] line 178 dereference failure: pointer outside object bounds in pre->bits: SUCCESS
+[proposer_same.pointer_dereference.102] line 178 dereference failure: invalid integer address in pre->bits: SUCCESS
+
+verify/cbmc/contract.h function snapshot_of
+[snapshot_of.pointer_dereference.1] line 140 dereference failure: pointer NULL in server->attribute: SUCCESS
+[snapshot_of.pointer_dereference.2] line 140 dereference failure: pointer invalid in server->attribute: SUCCESS
+[snapshot_of.pointer_dereference.3] line 140 dereference failure: deallocated dynamic object in server->attribute: SUCCESS
+[snapshot_of.pointer_dereference.4] line 140 dereference failure: dead object in server->attribute: SUCCESS
+[snapshot_of.pointer_dereference.5] line 140 dereference failure: pointer outside object bounds in server->attribute: SUCCESS
+[snapshot_of.pointer_dereference.6] line 140 dereference failure: invalid integer address in server->attribute: SUCCESS
+[snapshot_of.pointer_arithmetic.1] line 141 pointer arithmetic: pointer NULL in server->attribute.proposer.responses + (signed long int)0: SUCCESS
+[snapshot_of.pointer_arithmetic.2] line 141 pointer arithmetic: pointer invalid in server->attribute.proposer.responses + (signed long int)0: SUCCESS
+[snapshot_of.pointer_arithmetic.3] line 141 pointer arithmetic: deallocated dynamic object in server->attribute.proposer.responses + (signed long int)0: SUCCESS
+[snapshot_of.pointer_arithmetic.4] line 141 pointer arithmetic: dead object in server->attribute.proposer.responses + (signed long int)0: SUCCESS
+[snapshot_of.pointer_arithmetic.5] line 141 pointer arithmetic: pointer outside object bounds in server->attribute.proposer.responses + (signed long int)0: SUCCESS
+[snapshot_of.pointer_arithmetic.6] line 141 pointer arithmetic: invalid integer address in server->attribute.proposer.responses + (signed long int)0: SUCCESS
+[snapshot_of.pointer_dereference.7] line 141 dereference failure: pointer NULL in server->attribute.proposer.responses[(signed long int)0]: SUCCESS
+[snapshot_of.pointer_dereference.8] line 141 dereference failure: pointer invalid in server->attribute.proposer.responses[(signed long int)0]: SUCCESS
+[snapshot_of.pointer_dereference.9] line 141 dereference failure: deallocated dynamic object in server->attribute.proposer.responses[(signed long int)0]: SUCCESS
+[snapshot_of.pointer_dereference.10] line 141 dereference failure: dead object in server->attribute.proposer.responses[(signed long int)0]: SUCCESS
+[snapshot_of.pointer_dereference.11] line 141 dereference failure: pointer outside object bounds in server->attribute.proposer.responses[(signed long int)0]: SUCCESS
+[snapshot_of.pointer_dereference.12] line 141 dereference failure: invalid integer address in server->attribute.proposer.responses[(signed long int)0]: SUCCESS
+[snapshot_of.pointer_arithmetic.7] line 142 pointer arithmetic: pointer NULL in server->attribute.proposer.responses + (signed long int)1: SUCCESS
+[snapshot_of.pointer_arithmetic.8] line 142 pointer arithmetic: pointer invalid in server->attribute.proposer.responses + (signed long int)1: SUCCESS
+[snapshot_of.pointer_arithmetic.9] line 142 pointer arithmetic: deallocated dynamic object in server->attribute.proposer.responses + (signed long int)1: SUCCESS
+[snapshot_of.pointer_arithmetic.10] line 142 pointer arithmetic: dead object in server->attribute.proposer.responses + (signed long int)1: SUCCESS
+[snapshot_of.pointer_arithmetic.11] line 142 pointer arithmetic: pointer outside object bounds in server->attribute.proposer.responses + (signed long int)1: SUCCESS
+[snapshot_of.pointer_arithmetic.12] line 142 pointer arithmetic: invalid integer address in server->attribute.proposer.responses + (signed long int)1: SUCCESS
+[snapshot_of.pointer_dereference.13] line 142 dereference failure: pointer NULL in server->attribute.proposer.responses[(signed long int)1]: SUCCESS
+[snapshot_of.pointer_dereference.14] line 142 dereference failure: pointer invalid in server->attribute.proposer.responses[(signed long int)1]: SUCCESS
+[snapshot_of.pointer_dereference.15] line 142 dereference failure: deallocated dynamic object in server->attribute.proposer.responses[(signed long int)1]: SUCCESS
+[snapshot_of.pointer_dereference.16] line 142 dereference failure: dead object in server->attribute.proposer.responses[(signed long int)1]: SUCCESS
+[snapshot_of.pointer_dereference.17] line 142 dereference failure: pointer outside object bounds in server->attribute.proposer.responses[(signed long int)1]: SUCCESS
+[snapshot_of.pointer_dereference.18] line 142 dereference failure: invalid integer address in server->attribute.proposer.responses[(signed long int)1]: SUCCESS
+[snapshot_of.pointer_arithmetic.13] line 143 pointer arithmetic: pointer NULL in server->attribute.proposer.responses + (signed long int)2: SUCCESS
+[snapshot_of.pointer_arithmetic.14] line 143 pointer arithmetic: pointer invalid in server->attribute.proposer.responses + (signed long int)2: SUCCESS
+[snapshot_of.pointer_arithmetic.15] line 143 pointer arithmetic: deallocated dynamic object in server->attribute.proposer.responses + (signed long int)2: SUCCESS
+[snapshot_of.pointer_arithmetic.16] line 143 pointer arithmetic: dead object in server->attribute.proposer.responses + (signed long int)2: SUCCESS
+[snapshot_of.pointer_arithmetic.17] line 143 pointer arithmetic: pointer outside object bounds in server->attribute.proposer.responses + (signed long int)2: SUCCESS
+[snapshot_of.pointer_arithmetic.18] line 143 pointer arithmetic: invalid integer address in server->attribute.proposer.responses + (signed long int)2: SUCCESS
+[snapshot_of.pointer_dereference.19] line 143 dereference failure: pointer NULL in server->attribute.proposer.responses[(signed long int)2]: SUCCESS
+[snapshot_of.pointer_dereference.20] line 143 dereference failure: pointer invalid in server->attribute.proposer.responses[(signed long int)2]: SUCCESS
+[snapshot_of.pointer_dereference.21] line 143 dereference failure: deallocated dynamic object in server->attribute.proposer.responses[(signed long int)2]: SUCCESS
+[snapshot_of.pointer_dereference.22] line 143 dereference failure: dead object in server->attribute.proposer.responses[(signed long int)2]: SUCCESS
+[snapshot_of.pointer_dereference.23] line 143 dereference failure: pointer outside object bounds in server->attribute.proposer.responses[(signed long int)2]: SUCCESS
+[snapshot_of.pointer_dereference.24] line 143 dereference failure: invalid integer address in server->attribute.proposer.responses[(signed long int)2]: SUCCESS
+
+verify/cbmc/contract.h function unchanged_copy
+[unchanged_copy.pointer_dereference.1] line 197 dereference failure: pointer NULL in next->attribute: SUCCESS
+[unchanged_copy.pointer_dereference.2] line 197 dereference failure: pointer invalid in next->attribute: SUCCESS
+[unchanged_copy.pointer_dereference.3] line 197 dereference failure: deallocated dynamic object in next->attribute: SUCCESS
+[unchanged_copy.pointer_dereference.4] line 197 dereference failure: dead object in next->attribute: SUCCESS
+[unchanged_copy.pointer_dereference.5] line 197 dereference failure: pointer outside object bounds in next->attribute: SUCCESS
+[unchanged_copy.pointer_dereference.6] line 197 dereference failure: invalid integer address in next->attribute: SUCCESS
+[unchanged_copy.pointer_dereference.7] line 197 dereference failure: pointer NULL in pre->attr: SUCCESS
+[unchanged_copy.pointer_dereference.8] line 197 dereference failure: pointer invalid in pre->attr: SUCCESS
+[unchanged_copy.pointer_dereference.9] line 197 dereference failure: deallocated dynamic object in pre->attr: SUCCESS
+[unchanged_copy.pointer_dereference.10] line 197 dereference failure: dead object in pre->attr: SUCCESS
+[unchanged_copy.pointer_dereference.11] line 197 dereference failure: pointer outside object bounds in pre->attr: SUCCESS
+[unchanged_copy.pointer_dereference.12] line 197 dereference failure: invalid integer address in pre->attr: SUCCESS
+[unchanged_copy.pointer_dereference.13] line 198 dereference failure: pointer NULL in next->response: SUCCESS
+[unchanged_copy.pointer_dereference.14] line 198 dereference failure: pointer invalid in next->response: SUCCESS
+[unchanged_copy.pointer_dereference.15] line 198 dereference failure: deallocated dynamic object in next->response: SUCCESS
+[unchanged_copy.pointer_dereference.16] line 198 dereference failure: dead object in next->response: SUCCESS
+[unchanged_copy.pointer_dereference.17] line 198 dereference failure: pointer outside object bounds in next->response: SUCCESS
+[unchanged_copy.pointer_dereference.18] line 198 dereference failure: invalid integer address in next->response: SUCCESS
+[unchanged_copy.pointer_dereference.19] line 198 dereference failure: pointer NULL in next->response: SUCCESS
+[unchanged_copy.pointer_dereference.20] line 198 dereference failure: pointer invalid in next->response: SUCCESS
+[unchanged_copy.pointer_dereference.21] line 198 dereference failure: deallocated dynamic object in next->response: SUCCESS
+[unchanged_copy.pointer_dereference.22] line 198 dereference failure: dead object in next->response: SUCCESS
+[unchanged_copy.pointer_dereference.23] line 198 dereference failure: pointer outside object bounds in next->response: SUCCESS
+[unchanged_copy.pointer_dereference.24] line 198 dereference failure: invalid integer address in next->response: SUCCESS
+
+verify/cbmc/contract.h function wrapping_next
+[wrapping_next.overflow.1] line 88 arithmetic overflow on signed + in number + (signed long int)1: SUCCESS
+
+verify/cbmc/r25_propose.c function check_started
+[check_started.assertion.1] line 27 R25 started: proposer.n == next_int(old n_p): SUCCESS
+[check_started.pointer_dereference.1] line 27 dereference failure: pointer NULL in pre->attr: SUCCESS
+[check_started.pointer_dereference.2] line 27 dereference failure: pointer invalid in pre->attr: SUCCESS
+[check_started.pointer_dereference.3] line 27 dereference failure: deallocated dynamic object in pre->attr: SUCCESS
+[check_started.pointer_dereference.4] line 27 dereference failure: dead object in pre->attr: SUCCESS
+[check_started.pointer_dereference.5] line 27 dereference failure: pointer outside object bounds in pre->attr: SUCCESS
+[check_started.pointer_dereference.6] line 27 dereference failure: invalid integer address in pre->attr: SUCCESS
+[check_started.pointer_dereference.7] line 27 dereference failure: pointer NULL in p->n: SUCCESS
+[check_started.pointer_dereference.8] line 27 dereference failure: pointer invalid in p->n: SUCCESS
+[check_started.pointer_dereference.9] line 27 dereference failure: deallocated dynamic object in p->n: SUCCESS
+[check_started.pointer_dereference.10] line 27 dereference failure: dead object in p->n: SUCCESS
+[check_started.pointer_dereference.11] line 27 dereference failure: pointer outside object bounds in p->n: SUCCESS
+[check_started.pointer_dereference.12] line 27 dereference failure: invalid integer address in p->n: SUCCESS
+[check_started.assertion.2] line 28 R25 started: session id == next_int(old session id): SUCCESS
+[check_started.pointer_dereference.13] line 28 dereference failure: pointer NULL in old->session_id: SUCCESS
+[check_started.pointer_dereference.14] line 28 dereference failure: pointer invalid in old->session_id: SUCCESS
+[check_started.pointer_dereference.15] line 28 dereference failure: deallocated dynamic object in old->session_id: SUCCESS
+[check_started.pointer_dereference.16] line 28 dereference failure: dead object in old->session_id: SUCCESS
+[check_started.pointer_dereference.17] line 28 dereference failure: pointer outside object bounds in old->session_id: SUCCESS
+[check_started.pointer_dereference.18] line 28 dereference failure: invalid integer address in old->session_id: SUCCESS
+[check_started.pointer_dereference.19] line 28 dereference failure: pointer NULL in p->session_id: SUCCESS
+[check_started.pointer_dereference.20] line 28 dereference failure: pointer invalid in p->session_id: SUCCESS
+[check_started.pointer_dereference.21] line 28 dereference failure: deallocated dynamic object in p->session_id: SUCCESS
+[check_started.pointer_dereference.22] line 28 dereference failure: dead object in p->session_id: SUCCESS
+[check_started.pointer_dereference.23] line 28 dereference failure: pointer outside object bounds in p->session_id: SUCCESS
+[check_started.pointer_dereference.24] line 28 dereference failure: invalid integer address in p->session_id: SUCCESS
+[check_started.assertion.3] line 30 R25 started: phase is propose: SUCCESS
+[check_started.pointer_dereference.25] line 30 dereference failure: pointer NULL in p->phase: SUCCESS
+[check_started.pointer_dereference.26] line 30 dereference failure: pointer invalid in p->phase: SUCCESS
+[check_started.pointer_dereference.27] line 30 dereference failure: deallocated dynamic object in p->phase: SUCCESS
+[check_started.pointer_dereference.28] line 30 dereference failure: dead object in p->phase: SUCCESS
+[check_started.pointer_dereference.29] line 30 dereference failure: pointer outside object bounds in p->phase: SUCCESS
+[check_started.pointer_dereference.30] line 30 dereference failure: invalid integer address in p->phase: SUCCESS
+[check_started.assertion.4] line 31 R25 started: counters and bits cleared: SUCCESS
+[check_started.pointer_dereference.31] line 31 dereference failure: pointer NULL in p->success_count: SUCCESS
+[check_started.pointer_dereference.32] line 31 dereference failure: pointer invalid in p->success_count: SUCCESS
+[check_started.pointer_dereference.33] line 31 dereference failure: deallocated dynamic object in p->success_count: SUCCESS
+[check_started.pointer_dereference.34] line 31 dereference failure: dead object in p->success_count: SUCCESS
+[check_started.pointer_dereference.35] line 31 dereference failure: pointer outside object bounds in p->success_count: SUCCESS
+[check_started.pointer_dereference.36] line 31 dereference failure: invalid integer address in p->success_count: SUCCESS
+[check_started.pointer_dereference.37] line 31 dereference failure: pointer NULL in p->response_count: SUCCESS
+[check_started.pointer_dereference.38] line 31 dereference failure: pointer invalid in p->response_count: SUCCESS
+[check_started.pointer_dereference.39] line 31 dereference failure: deallocated dynamic object in p->response_count: SUCCESS
+[check_started.pointer_dereference.40] line 31 dereference failure: dead object in p->response_count: SUCCESS
+[check_started.pointer_dereference.41] line 31 dereference failure: pointer outside object bounds in p->response_count: SUCCESS
+[check_started.pointer_dereference.42] line 31 dereference failure: invalid integer address in p->response_count: SUCCESS
+[check_started.assertion.5] line 33 R25 started: n_a_max == 0: SUCCESS
+[check_started.pointer_dereference.43] line 33 dereference failure: pointer NULL in p->n_a_max: SUCCESS
+[check_started.pointer_dereference.44] line 33 dereference failure: pointer invalid in p->n_a_max: SUCCESS
+[check_started.pointer_dereference.45] line 33 dereference failure: deallocated dynamic object in p->n_a_max: SUCCESS
+[check_started.pointer_dereference.46] line 33 dereference failure: dead object in p->n_a_max: SUCCESS
+[check_started.pointer_dereference.47] line 33 dereference failure: pointer outside object bounds in p->n_a_max: SUCCESS
+[check_started.pointer_dereference.48] line 33 dereference failure: invalid integer address in p->n_a_max: SUCCESS
+[check_started.assertion.6] line 34 R25 started: value == initial value: SUCCESS
+[check_started.pointer_dereference.49] line 34 dereference failure: pointer NULL in p->value: SUCCESS
+[check_started.pointer_dereference.50] line 34 dereference failure: pointer invalid in p->value: SUCCESS
+[check_started.pointer_dereference.51] line 34 dereference failure: deallocated dynamic object in p->value: SUCCESS
+[check_started.pointer_dereference.52] line 34 dereference failure: dead object in p->value: SUCCESS
+[check_started.pointer_dereference.53] line 34 dereference failure: pointer outside object bounds in p->value: SUCCESS
+[check_started.pointer_dereference.54] line 34 dereference failure: invalid integer address in p->value: SUCCESS
+[check_started.pointer_dereference.55] line 34 dereference failure: pointer NULL in old->initial_value: SUCCESS
+[check_started.pointer_dereference.56] line 34 dereference failure: pointer invalid in old->initial_value: SUCCESS
+[check_started.pointer_dereference.57] line 34 dereference failure: deallocated dynamic object in old->initial_value: SUCCESS
+[check_started.pointer_dereference.58] line 34 dereference failure: dead object in old->initial_value: SUCCESS
+[check_started.pointer_dereference.59] line 34 dereference failure: pointer outside object bounds in old->initial_value: SUCCESS
+[check_started.pointer_dereference.60] line 34 dereference failure: invalid integer address in old->initial_value: SUCCESS
+[check_started.assertion.7] line 35 R25 started: initial value unchanged: SUCCESS
+[check_started.pointer_dereference.61] line 35 dereference failure: pointer NULL in p->initial_value: SUCCESS
+[check_started.pointer_dereference.62] line 35 dereference failure: pointer invalid in p->initial_value: SUCCESS
+[check_started.pointer_dereference.63] line 35 dereference failure: deallocated dynamic object in p->initial_value: SUCCESS
+[check_started.pointer_dereference.64] line 35 dereference failure: dead object in p->initial_value: SUCCESS
+[check_started.pointer_dereference.65] line 35 dereference failure: pointer outside object bounds in p->initial_value: SUCCESS
+[check_started.pointer_dereference.66] line 35 dereference failure: invalid integer address in p->initial_value: SUCCESS
+[check_started.pointer_dereference.67] line 35 dereference failure: pointer NULL in old->initial_value: SUCCESS
+[check_started.pointer_dereference.68] line 35 dereference failure: pointer invalid in old->initial_value: SUCCESS
+[check_started.pointer_dereference.69] line 35 dereference failure: deallocated dynamic object in old->initial_value: SUCCESS
+[check_started.pointer_dereference.70] line 35 dereference failure: dead object in old->initial_value: SUCCESS
+[check_started.pointer_dereference.71] line 35 dereference failure: pointer outside object bounds in old->initial_value: SUCCESS
+[check_started.pointer_dereference.72] line 35 dereference failure: invalid integer address in old->initial_value: SUCCESS
+[check_started.assertion.8] line 36 R25 started: n_p, n_a, v_a, agreed_value, me, peers, timer unchanged: SUCCESS
+[check_started.assertion.9] line 38 R25 started: exactly three outgoing messages: SUCCESS
+[check_started.pointer_dereference.73] line 38 dereference failure: pointer NULL in node->response: SUCCESS
+[check_started.pointer_dereference.74] line 38 dereference failure: pointer invalid in node->response: SUCCESS
+[check_started.pointer_dereference.75] line 38 dereference failure: deallocated dynamic object in node->response: SUCCESS
+[check_started.pointer_dereference.76] line 38 dereference failure: dead object in node->response: SUCCESS
+[check_started.pointer_dereference.77] line 38 dereference failure: pointer outside object bounds in node->response: SUCCESS
+[check_started.pointer_dereference.78] line 38 dereference failure: invalid integer address in node->response: SUCCESS
+[check_started.pointer_dereference.79] line 38 dereference failure: pointer NULL in node->response: SUCCESS
+[check_started.pointer_dereference.80] line 38 dereference failure: pointer invalid in node->response: SUCCESS
+[check_started.pointer_dereference.81] line 38 dereference failure: deallocated dynamic object in node->response: SUCCESS
+[check_started.pointer_dereference.82] line 38 dereference failure: dead object in node->response: SUCCESS
+[check_started.pointer_dereference.83] line 38 dereference failure: pointer outside object bounds in node->response: SUCCESS
+[check_started.pointer_dereference.84] line 38 dereference failure: invalid integer address in node->response: SUCCESS
+[check_started.assertion.10] line 41 R25 started: one ProposeRequest per peer with the new n and session id: SUCCESS
+[check_started.pointer_arithmetic.1] line 41 pointer arithmetic: pointer NULL in node->response.items + (signed long int)0: SUCCESS
+[check_started.pointer_arithmetic.2] line 41 pointer arithmetic: pointer invalid in node->response.items + (signed long int)0: SUCCESS
+[check_started.pointer_arithmetic.3] line 41 pointer arithmetic: deallocated dynamic object in node->response.items + (signed long int)0: SUCCESS
+[check_started.pointer_arithmetic.4] line 41 pointer arithmetic: dead object in node->response.items + (signed long int)0: SUCCESS
+[check_started.pointer_arithmetic.5] line 41 pointer arithmetic: pointer outside object bounds in node->response.items + (signed long int)0: SUCCESS
+[check_started.pointer_arithmetic.6] line 41 pointer arithmetic: invalid integer address in node->response.items + (signed long int)0: SUCCESS
+[check_started.pointer_arithmetic.7] line 41 pointer arithmetic: pointer NULL in node->response.items + (signed long int)1: SUCCESS
+[check_started.pointer_arithmetic.8] line 41 pointer arithmetic: pointer invalid in node->response.items + (signed long int)1: SUCCESS
+[check_started.pointer_arithmetic.9] line 41 pointer arithmetic: deallocated dynamic object in node->response.items + (signed long int)1: SUCCESS
+[check_started.pointer_arithmetic.10] line 41 pointer arithmetic: dead object in node->response.items + (signed long int)1: SUCCESS
+[check_started.pointer_arithmetic.11] line 41 pointer arithmetic: pointer outside object bounds in node->response.items + (signed long int)1: SUCCESS
+[check_started.pointer_arithmetic.12] line 41 pointer arithmetic: invalid integer address in node->response.items + (signed long int)1: SUCCESS
+[check_started.pointer_arithmetic.13] line 41 pointer arithmetic: pointer NULL in node->response.items + (signed long int)2: SUCCESS
+[check_started.pointer_arithmetic.14] line 41 pointer arithmetic: pointer invalid in node->response.items + (signed long int)2: SUCCESS
+[check_started.pointer_arithmetic.15] line 41 pointer arithmetic: deallocated dynamic object in node->response.items + (signed long int)2: SUCCESS
+[check_started.pointer_arithmetic.16] line 41 pointer arithmetic: dead object in node->response.items + (signed long int)2: SUCCESS
+[check_started.pointer_arithmetic.17] line 41 pointer arithmetic: pointer outside object bounds in node->response.items + (signed long int)2: SUCCESS
+[check_started.pointer_arithmetic.18] line 41 pointer arithmetic: invalid integer address in node->response.items + (signed long int)2: SUCCESS
+[check_started.pointer_dereference.85] line 41 dereference failure: pointer NULL in node->response: SUCCESS
+[check_started.pointer_dereference.86] line 41 dereference failure: pointer invalid in node->response: SUCCESS
+[check_started.pointer_dereference.87] line 41 dereference failure: deallocated dynamic object in node->response: SUCCESS
+[check_started.pointer_dereference.88] line 41 dereference failure: dead object in node->response: SUCCESS
+[check_started.pointer_dereference.89] line 41 dereference failure: pointer outside object bounds in node->response: SUCCESS
+[check_started.pointer_dereference.90] line 41 dereference failure: invalid integer address in node->response: SUCCESS
+[check_started.pointer_dereference.91] line 41 dereference failure: pointer NULL in node->response: SUCCESS
+[check_started.pointer_dereference.92] line 41 dereference failure: pointer invalid in node->response: SUCCESS
+[check_started.pointer_dereference.93] line 41 dereference failure: deallocated dynamic object in node->response: SUCCESS
+[check_started.pointer_dereference.94] line 41 dereference failure: dead object in node->response: SUCCESS
+[check_started.pointer_dereference.95] line 41 dereference failure: pointer outside object bounds in node->response: SUCCESS
+[check_started.pointer_dereference.96] line 41 dereference failure: invalid integer address in node->response: SUCCESS
+[check_started.pointer_dereference.97] line 41 dereference failure: pointer NULL in node->response: SUCCESS
+[check_started.pointer_dereference.98] line 41 dereference failure: pointer invalid in node->response: SUCCESS
+[check_started.pointer_dereference.99] line 41 dereference failure: deallocated dynamic object in node->response: SUCCESS
+[check_started.pointer_dereference.100] line 41 dereference failure: dead object in node->response: SUCCESS
+[check_started.pointer_dereference.101] line 41 dereference failure: pointer outside object bounds in node->response: SUCCESS
+[check_started.pointer_dereference.102] line 41 dereference failure: invalid integer address in node->response: SUCCESS
+
+verify/cbmc/r25_propose.c function main
+[main.assertion.1] line 88 R25 trigger: input node untouched: SUCCESS
+[main.assertion.2] line 89 R25 trigger: PAXOS_OK (or PAXOS_NO_MEMORY when allocation may fail and the timer is set): SUCCESS
+[main.assertion.3] line 92 R25 trigger: disabled timer gives the nil list: SUCCESS
+[main.assertion.4] line 96 R25 trigger: no memory: no successor, nothing to free: SUCCESS
+[main.assertion.5] line 100 R25 trigger: exactly one successor: SUCCESS
+[main.assertion.6] line 104 R25 trigger: nil initial value: unchanged successor, nothing sent: SUCCESS
+[main.assertion.7] line 108 R25 trigger: successor owns its own response bits: SUCCESS
+
+verify/cbmc/r25_propose.c function prepare_matches
+[prepare_matches.array_bounds.1] line 16 array 'peers' lower bound in peers[pre->attr.me]: SUCCESS
+[prepare_matches.array_bounds.2] line 16 array 'peers' upper bound in peers[pre->attr.me]: SUCCESS
+[prepare_matches.pointer_dereference.1] line 16 dereference failure: pointer NULL in m->kind: SUCCESS
+[prepare_matches.pointer_dereference.2] line 16 dereference failure: pointer invalid in m->kind: SUCCESS
+[prepare_matches.pointer_dereference.3] line 16 dereference failure: deallocated dynamic object in m->kind: SUCCESS
+[prepare_matches.pointer_dereference.4] line 16 dereference failure: dead object in m->kind: SUCCESS
+[prepare_matches.pointer_dereference.5] line 16 dereference failure: pointer outside object bounds in m->kind: SUCCESS
+[prepare_matches.pointer_dereference.6] line 16 dereference failure: invalid integer address in m->kind: SUCCESS
+[prepare_matches.pointer_dereference.7] line 16 dereference failure: pointer NULL in m->from: SUCCESS
+[prepare_matches.pointer_dereference.8] line 16 dereference failure: pointer invalid in m->from: SUCCESS
+[prepare_matches.pointer_dereference.9] line 16 dereference failure: deallocated dynamic object in m->from: SUCCESS
+[prepare_matches.pointer_dereference.10] line 16 dereference failure: dead object in m->from: SUCCESS
+[prepare_matches.pointer_dereference.11] line 16 dereference failure: pointer outside object bounds in m->from: SUCCESS
+[prepare_matches.pointer_dereference.12] line 16 dereference failure: invalid integer address in m->from: SUCCESS
+[prepare_matches.pointer_dereference.13] line 16 dereference failure: pointer NULL in pre->attr: SUCCESS
+[prepare_matches.pointer_dereference.14] line 16 dereference failure: pointer invalid in pre->attr: SUCCESS
+[prepare_matches.pointer_dereference.15] line 16 dereference failure: deallocated dynamic object in pre->attr: SUCCESS
+[prepare_matches.pointer_dereference.16] line 16 dereference failure: dead object in pre->attr: SUCCESS
+[prepare_matches.pointer_dereference.17] line 16 dereference failure: pointer outside object bounds in pre->attr: SUCCESS
+[prepare_matches.pointer_dereference.18] line 16 dereference failure: invalid integer address in pre->attr: SUCCESS
+[prepare_matches.array_bounds.3] line 17 array 'peers' upper bound in peers[(signed long int)i]: SUCCESS
+[prepare_matches.pointer_dereference.19] line 17 dereference failure: pointer NULL in m->to: SUCCESS
+[prepare_matches.pointer_dereference.20] line 17 dereference failure: pointer invalid in m->to: SUCCESS
+[prepare_matches.pointer_dereference.21] line 17 dereference failure: deallocated dynamic object in m->to: SUCCESS
+[prepare_matches.pointer_dereference.22] line 17 dereference failure: dead object in m->to: SUCCESS
+[prepare_matches.pointer_dereference.23] line 17 dereference failure: pointer outside object bounds in m->to: SUCCESS
+[prepare_matches.pointer_dereference.24] line 17 dereference failure: invalid integer address in m->to: SUCCESS
+[prepare_matches.pointer_dereference.25] line 18 dereference failure: pointer NULL in pre->attr: SUCCESS
+[prepare_matches.pointer_dereference.26] line 18 dereference failure: pointer invalid in pre->attr: SUCCESS
+[prepare_matches.pointer_dereference.27] line 18 dereference failure: deallocated dynamic object in pre->attr: SUCCESS
+[prepare_matches.pointer_dereference.28] line 18 dereference failure: dead object in pre->attr: SUCCESS
+[prepare_matches.pointer_dereference.29] line 18 dereference failure: pointer outside object bounds in pre->attr: SUCCESS
+[prepare_matches.pointer_dereference.30] line 18 dereference failure: invalid integer address in pre->attr: SUCCESS
+[prepare_matches.pointer_dereference.31] line 18 dereference failure: pointer NULL in m->session_id: SUCCESS
+[prepare_matches.pointer_dereference.32] line 18 dereference failure: pointer invalid in m->session_id: SUCCESS
+[prepare_matches.pointer_dereference.33] line 18 dereference failure: deallocated dynamic object in m->session_id: SUCCESS
+[prepare_matches.pointer_dereference.34] line 18 dereference failure: dead object in m->session_id: SUCCESS
+[prepare_matches.pointer_dereference.35] line 18 dereference failure: pointer outside object bounds in m->session_id: SUCCESS
+[prepare_matches.pointer_dereference.36] line 18 dereference failure: invalid integer address in m->session_id: SUCCESS
+[prepare_matches.pointer_dereference.37] line 19 dereference failure: pointer NULL in pre->attr: SUCCESS
+[prepare_matches.pointer_dereference.38] line 19 dereference failure: pointer invalid in pre->attr: SUCCESS
+[prepare_matches.pointer_dereference.39] line 19 dereference failure: deallocated dynamic object in pre->attr: SUCCESS
+[prepare_matches.pointer_dereference.40] line 19 dereference failure: dead object in pre->attr: SUCCESS
+[prepare_matches.pointer_dereference.41] line 19 dereference failure: pointer outside object bounds in pre->attr: SUCCESS
+[prepare_matches.pointer_dereference.42] line 19 dereference failure: invalid integer address in pre->attr: SUCCESS
+[prepare_matches.pointer_dereference.43] line 19 dereference failure: pointer NULL in m->data: SUCCESS
+[prepare_matches.pointer_dereference.44] line 19 dereference failure: pointer invalid in m->data: SUCCESS
+[prepare_matches.pointer_dereference.45] line 19 dereference failure: deallocated dynamic object in m->data: SUCCESS
+[prepare_matches.pointer_dereference.46] line 19 dereference failure: dead object in m->data: SUCCESS
+[prepare_matches.pointer_dereference.47] line 19 dereference failure: pointer outside object bounds in m->data: SUCCESS
+[prepare_matches.pointer_dereference.48] line 19 dereference failure: invalid integer address in m->data: SUCCESS
+
+** 0 of 1193 failed (1 iterations)
+VERIFICATION SUCCESSFUL
+run_capped: finished wall=0.9s peak_rss=0.03GB cap=4GB limit=300s

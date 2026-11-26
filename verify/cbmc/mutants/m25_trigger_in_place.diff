@@ -1,0 +1,25 @@
+--- c1/paxos.c
++++ verify/cbmc/mutants/m25_trigger_in_place.c
+@@ -312,14 +312,14 @@
+         out->is_nil = true;
+         return PAXOS_OK;
+     }
+-    PaxosStatus status = paxos_server_copy(server, &out->nodes[0]);
+-    if (status != PAXOS_OK) {
+-        return status;
+-    }
+-    /* The source triggers a retry even when agreed_value is already set. */
+-    status = paxos_start_propose(&out->nodes[0]);
+-    if (status != PAXOS_OK) {
+-        paxos_server_free(&out->nodes[0]);
++    /* MUTANT m25_trigger_in_place: the proposal is started on the INPUT node,
++       which is then copied. */
++    PaxosStatus status = paxos_start_propose((PaxosServer *)server);
++    if (status != PAXOS_OK) {
++        return status;
++    }
++    status = paxos_server_copy(server, &out->nodes[0]);
++    if (status != PAXOS_OK) {
+         return status;
+     }
+     out->count = 1;

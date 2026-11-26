@@ -1,0 +1,38 @@
+=== RUN   TestMonitorSearch
+MON mode=clean monitor_quorum=2
+MON S1b/with-history progress: depth=1 states=2 edges=1 next_frontier=1 elapsed=0s peak_rss=6MB
+MON S1b/with-history progress: depth=2 states=6 edges=5 next_frontier=4 elapsed=0s peak_rss=6MB
+MON S1b/with-history progress: depth=3 states=19 edges=23 next_frontier=13 elapsed=0s peak_rss=6MB
+MON S1b/with-history progress: depth=4 states=56 edges=86 next_frontier=37 elapsed=0s peak_rss=6MB
+MON S1b/with-history progress: depth=5 states=155 edges=287 next_frontier=99 elapsed=0s peak_rss=7MB
+MON S1b/with-history progress: depth=6 states=383 edges=823 next_frontier=228 elapsed=0s peak_rss=9MB
+MON S1b/with-history progress: depth=7 states=835 edges=2025 next_frontier=452 elapsed=0s peak_rss=10MB
+MON S1b/with-history progress: depth=8 states=1661 edges=4367 next_frontier=826 elapsed=0s peak_rss=12MB
+MON S1b/with-history progress: depth=9 states=3170 edges=8704 next_frontier=1509 elapsed=0s peak_rss=14MB
+MON S1b/with-history progress: depth=10 states=6049 edges=17068 next_frontier=2879 elapsed=0s peak_rss=18MB
+MON S1b/with-history progress: depth=11 states=11516 edges=33921 next_frontier=5467 elapsed=0s peak_rss=25MB
+MON S1b/with-history progress: depth=12 states=21286 edges=66888 next_frontier=9770 elapsed=0s peak_rss=39MB
+MON S1b/with-history progress: depth=13 states=37763 edges=126586 next_frontier=16477 elapsed=1s peak_rss=64MB
+MON S1b/with-history progress: depth=14 states=64676 edges=228286 next_frontier=26913 elapsed=1s peak_rss=100MB
+MON S1b/hunt:terminal0 stopped_early=true states_discovered=97262 edges_generated=349817 depth_reached=14 time=2.10s peak_rss=149MB alarm_edges_so_far=0
+MON S1b/hunt:terminal0 shortest example (14 events): timer s1; prepare s1->s2; promise s2->s1; prepare s1->s3; promise s3->s1 #1/2; timer s1; prepare s1->s1; promise s1->s1; prepare s1->s3; promise s3->s1; prepare s1->s2; promise s2->s1; prepare s1->s1; promise s1->s1
+MON S1b/hunt:terminal0   event 1: timer s1 [successor 0 of 1; emits prepare s1->s1 (sid=1 N=1), prepare s1->s2 (sid=1 N=1), prepare s1->s3 (sid=1 N=1)]
+MON S1b/hunt:terminal0   event 2: deliver prepare s1->s2 (sid=1 N=1) [successor 0 of 1; emits promise s2->s1 (sid=1 ok=true Np=0 Na=0 Va=<nil>)]
+MON S1b/hunt:terminal0   event 3: deliver promise s2->s1 (sid=1 ok=true Np=0 Na=0 Va=<nil>) [successor 0 of 1; emits nothing]
+MON S1b/hunt:terminal0   event 4: deliver prepare s1->s3 (sid=1 N=1) [successor 0 of 1; emits promise s3->s1 (sid=1 ok=true Np=0 Na=0 Va=<nil>)]
+MON S1b/hunt:terminal0   event 5: deliver promise s3->s1 (sid=1 ok=true Np=0 Na=0 Va=<nil>) [successor 1 of 2; emits nothing]
+MON S1b/hunt:terminal0   event 6: timer s1 [successor 0 of 1; emits prepare s1->s1 (sid=2 N=1), prepare s1->s2 (sid=2 N=1), prepare s1->s3 (sid=2 N=1)]
+MON S1b/hunt:terminal0   event 7: deliver prepare s1->s1 (sid=1 N=1) [successor 0 of 1; emits promise s1->s1 (sid=1 ok=true Np=0 Na=0 Va=<nil>)]
+MON S1b/hunt:terminal0   event 8: deliver promise s1->s1 (sid=1 ok=true Np=0 Na=0 Va=<nil>) [successor 0 of 1; emits nothing]
+MON S1b/hunt:terminal0   event 9: deliver prepare s1->s3 (sid=2 N=1) [successor 0 of 1; emits promise s3->s1 (sid=2 ok=false Np=1 Na=0 Va=<nil>)]
+MON S1b/hunt:terminal0   event 10: deliver promise s3->s1 (sid=2 ok=false Np=1 Na=0 Va=<nil>) [successor 0 of 1; emits nothing]
+MON S1b/hunt:terminal0   event 11: deliver prepare s1->s2 (sid=2 N=1) [successor 0 of 1; emits promise s2->s1 (sid=2 ok=false Np=1 Na=0 Va=<nil>)]
+MON S1b/hunt:terminal0   event 12: deliver promise s2->s1 (sid=2 ok=false Np=1 Na=0 Va=<nil>) [successor 0 of 1; emits nothing]
+MON S1b/hunt:terminal0   event 13: deliver prepare s1->s1 (sid=2 N=1) [successor 0 of 1; emits promise s1->s1 (sid=2 ok=false Np=1 Na=0 Va=<nil>)]
+MON S1b/hunt:terminal0   event 14: deliver promise s1->s1 (sid=2 ok=false Np=1 Na=0 Va=<nil>) [successor 0 of 1; emits nothing]
+MON S1b/hunt:terminal0   end state: learned: s1=<nil> s2=<nil> s3=<nil>; votes={}
+--- PASS: TestMonitorSearch (2.10s)
+PASS
+ok  	coms4113/hw5/pkg/paxos	2.162s
+run_capped: finished wall=2.8s peak_rss=0.17GB cap=8GB limit=900s
+exit=0

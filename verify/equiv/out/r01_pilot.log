@@ -1,0 +1,5 @@
+=== RUN   TestPilotS0
+PILOT3 states=883 edges=2842 two_successor_steps=144 max_depth=16 max_pending=5 terminal=1 terminal_all_learned=1
+--- PASS: TestPilotS0 (0.01s)
+PASS
+ok  	coms4113/hw5/pkg/paxos	0.069s

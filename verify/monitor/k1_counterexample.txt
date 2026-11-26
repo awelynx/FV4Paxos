@@ -1,0 +1,18 @@
+# K1 counterexample found by verify/monitor (BFS, shortest path to the first alarm).
+# Valid only on the K1 mutant verify/monitor/mutants/server_k1.go
+# (both majority thresholds (total/2)+1 weakened to (total/2)).
+# Format: see the header of tests/scenarios.txt.
+init k1 v1 - -
+timer 0 0 0
+deliver 1 0 0 0
+deliver 2 1 0 0
+deliver 3 2 2 0
+deliver 4 3 0 0
+
+# The equally short variant predicted in the experiment plan (everything through s1).
+init k1_planned v1 - -
+timer 0 0 0
+deliver 1 0 0 0
+deliver 2 1 0 0
+deliver 3 2 0 0
+deliver 4 3 0 0

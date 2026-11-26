@@ -1,0 +1,91 @@
+# run: r51_S0_K1_p5_shortest
+# generate: spin -o2 -a -DS0 -DHIST -DMAJ=1 -DPROPSEL=5 paxos.pml
+# compile:  cc -O2 -w -DMEMLIM=4096 -DNOREDUCE -DSAFETY -DREACH -o pan pan.c
+# execute:  python3 verify/tools/run_capped.py --mem-gb 6 --time-s 600 -- ./pan -i -m10000
+pan:1: assertion violated (((5!=0)&&(5!=5))||ch[(h_m&3)]) (at depth 5)
+pan: wrote paxos.pml.trail
+pan: reducing search depth to 6
+pan: wrote paxos.pml.trail
+pan: reducing search depth to 6
+pan: wrote paxos.pml.trail
+pan: reducing search depth to 6
+pan: wrote paxos.pml.trail
+pan: reducing search depth to 6
+pan: wrote paxos.pml.trail
+pan: reducing search depth to 6
+pan: wrote paxos.pml.trail
+pan: reducing search depth to 6
+pan: wrote paxos.pml.trail
+pan: reducing search depth to 6
+pan: wrote paxos.pml.trail
+pan: reducing search depth to 6
+pan: wrote paxos.pml.trail
+pan: reducing search depth to 6
+pan: wrote paxos.pml.trail
+pan: reducing search depth to 6
+pan: wrote paxos.pml.trail
+pan: reducing search depth to 6
+pan: wrote paxos.pml.trail
+pan: reducing search depth to 6
+pan: wrote paxos.pml.trail
+pan: reducing search depth to 6
+pan: wrote paxos.pml.trail
+pan: reducing search depth to 6
+pan: wrote paxos.pml.trail
+pan: reducing search depth to 6
+pan: wrote paxos.pml.trail
+pan: reducing search depth to 6
+pan: wrote paxos.pml.trail
+pan: reducing search depth to 6
+pan: wrote paxos.pml.trail
+pan: reducing search depth to 6
+pan: wrote paxos.pml.trail
+pan: reducing search depth to 6
+pan: wrote paxos.pml.trail
+pan: reducing search depth to 6
+pan: wrote paxos.pml.trail
+pan: reducing search depth to 6
+pan: wrote paxos.pml.trail
+pan: reducing search depth to 6
+pan: wrote paxos.pml.trail
+pan: reducing search depth to 6
+pan: wrote paxos.pml.trail
+pan: reducing search depth to 6
+pan: wrote paxos.pml.trail
+pan: reducing search depth to 6
+pan: wrote paxos.pml.trail
+pan: reducing search depth to 6
+pan: wrote paxos.pml.trail
+pan: reducing search depth to 6
+
+(Spin Version 6.5.2 -- 6 December 2019)
+
+Full statespace search for:
+	never claim         	- (none specified)
+	assertion violations	+
+	cycle checks       	- (disabled by -DSAFETY)
+	invalid end states	+
+
+State-vector 100 byte, depth reached 5, errors: 27
+       99 states, stored
+      410 states, matched
+      509 transitions (= stored+matched)
+        0 atomic steps
+hash conflicts:         0 (resolved)
+
+Stats on memory usage (in Megabytes):
+    0.012	equivalent memory usage for states (stored*(State-vector + overhead))
+    0.683	actual memory usage for states
+  128.000	memory used for hash table (-w24)
+    0.000	memory used for DFS stack (-m6)
+  128.653	total actual memory usage
+
+
+unreached in proctype Sched
+	paxos.pml:590, state 4423, "-end-"
+	(1 of 4423 states)
+
+pan: elapsed time 0.01 seconds
+run_capped: finished wall=0.2s peak_rss=0.00GB cap=6GB limit=600s
+# exit status: 0
+# trail: out/r51_S0_K1_p5_shortest.trail (replay: tools/replay.sh)

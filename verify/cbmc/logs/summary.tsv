@@ -1,0 +1,56 @@
+run	verdict	expected	exit	wall_s	max_rss_MB	program_steps	variables	clauses	detail
+r20_version	INFO	INFO	0	0.00	6	NA	NA	NA	
+r20_smoke_pass	PASS	PASS	0	0.03	19	NA	NA	NA	** 0 of 1 failed (1 iterations)
+r20_smoke_fail	FAIL	FAIL	10	0.03	19	NA	NA	NA	** 1 of 1 failed (2 iterations) :: [main.assertion.1] line 13 assertion y < 100u: FAILURE;
+r21_show_loops	INFO	INFO	0	0.38	21	NA	NA	NA	
+r21_show_properties	INFO	INFO	0	0.41	21	NA	NA	NA	
+r21_orig_mayfail	PASS	PASS	0	0.78	48	5223	61639	65551	** 0 of 1345 failed (1 iterations)
+r21_orig_nofail	PASS	PASS	0	0.64	34	3428	44419	16851	** 0 of 1345 failed (1 iterations)
+r21_cover_goals	COVER	COVER	0	0.80	42	NA	NA	NA	** 10 of 10 covered (100.0%)
+r21_cover_assertions	COVER	COVER	0	0.48	39	NA	NA	NA	** 60 of 80 covered (75.0%)
+r21_cover_location	COVER	COVER	0	0.84	46	NA	NA	NA	** 206 of 359 covered (57.4%)
+r21_cover_branch	COVER	COVER	0	0.85	43	NA	NA	NA	** 51 of 125 covered (40.8%)
+r21_k4_mutant	FAIL	FAIL	10	0.84	55	5223	61640	9288	** 1 of 1345 failed (2 iterations) :: [main.assertion.22] line 191 R21 reply n_p equals pre-state n_p: FAILURE;
+r21_k4_mutant_nofail	FAIL	FAIL	10	0.68	33	3428	44486	2535	** 1 of 1345 failed (2 iterations) :: [main.assertion.22] line 191 R21 reply n_p equals pre-state n_p: FAILURE;
+r22_show_loops	INFO	INFO	0	0.47	21	NA	NA	NA	
+r22_split_k1	PASS	ANY	0	2.67	163	33754	277580	379673	** 0 of 1447 failed (1 iterations)
+r22_sliced_k1	PASS	ANY	0	2.54	109	34285	84386	200265	** 0 of 1447 failed (1 iterations)
+r22_mayfail_k1	FAIL	FAIL	10	19.14	1306	43543	3189937	340306	** 2 of 1449 failed (3 iterations) :: [main.assertion.1] line 179 R22 init returns PAXOS_OK: FAILURE;[main.assertion.3] line 213 R22 step returns PAXOS_OK: FAILURE;
+r22_sliced_k2	PASS	ANY	0	57.09	3188	447897	7205071	17910993	** 0 of 1451 failed (1 iterations)
+r22_nomem_k1	PASS	ANY	0	19.88	1301	44214	3255293	8348022	** 0 of 1449 failed (1 iterations)
+r22p_replay12	PASS	ANY	0	10.73	189	48499	525373	123884	** 0 of 1377 failed (1 iterations)
+r22p_replay12_cover	COVER	COVER	0	11.98	184	48502	525372	123876	** 6 of 16 covered (37.5%)
+r22_split_k2	PASS	ANY	0	105.30	6378	408122	17497500	43964807	** 0 of 1451 failed (1 iterations)
+r22_mayfail_k1_trace_init	FAIL	FAIL	10	13.42	1354	50553	3123486	80573	** 1 of 4 failed (2 iterations) :: [main.assertion.1] line 179 R22 init returns PAXOS_OK: FAILURE;
+r22_mayfail_k1_trace_step	FAIL	FAIL	10	11.87	1184	50553	3123488	48344	** 1 of 4 failed (2 iterations) :: [main.assertion.3] line 213 R22 step returns PAXOS_OK: FAILURE;
+r22p_m01_f1	PASS	ANY	0	4.97	283	72490	574099	534258	** 0 of 1447 failed (1 iterations)
+r22p_m02_f1	PASS	ANY	0	5.36	291	74763	595599	483797	** 0 of 1446 failed (1 iterations)
+r22p_m03_f1	PASS	ANY	0	5.72	286	74062	620918	504363	** 0 of 1446 failed (1 iterations)
+r22p_m04_f1	PASS	ANY	0	10.34	722	82595	1172084	4259470	** 0 of 1447 failed (1 iterations)
+r22p_m05_f1	PASS	ANY	0	9.07	369	105508	851658	537820	** 0 of 1446 failed (1 iterations)
+r22p_m06_f1	PASS	ANY	0	10.69	385	109556	895707	547999	** 0 of 1446 failed (1 iterations)
+r22p_m07_f1	PASS	ANY	0	12.01	383	108367	911585	547739	** 0 of 1446 failed (1 iterations)
+r22p_m08_f1	PASS	ANY	0	17.67	866	119760	1553050	4530973	** 0 of 1447 failed (1 iterations)
+r22p_m09_f1	PASS	ANY	0	16.03	470	135481	1139576	618180	** 0 of 1446 failed (1 iterations)
+r22p_m10_f1	PASS	ANY	0	15.89	450	129806	1107587	592979	** 0 of 1446 failed (1 iterations)
+r22p_m11_f1	PASS	ANY	0	16.23	442	129793	1110173	576130	** 0 of 1446 failed (1 iterations)
+r22p_m12_f1	PASS	ANY	0	16.72	428	121121	1050313	568805	** 0 of 1446 failed (1 iterations)
+r22_split_k3	DID-NOT-FINISH	ANY	124	600.10	945	NA	NA	NA	killed at the 600s limit; last phase: Starting Bounded Model Checking
+r22_split_k4	DID-NOT-FINISH	ANY	124	600.10	1008	NA	NA	NA	killed at the 600s limit; last phase: Starting Bounded Model Checking
+r22_split_k6	DID-NOT-FINISH	ANY	124	600.11	1130	NA	NA	NA	killed at the 600s limit; last phase: Starting Bounded Model Checking
+r22_count_k3	DID-NOT-FINISH	ANY	124	600.19	1990	NA	NA	NA	killed at the 600s limit; last phase: Starting Bounded Model Checking
+r22_sliced_k3	DID-NOT-FINISH	ANY	124	600.23	2359	NA	NA	NA	killed at the 600s limit; last phase: Starting Bounded Model Checking
+r22_sliced_k6	DID-NOT-FINISH	ANY	124	600.24	2991	NA	NA	NA	killed at the 600s limit; last phase: Starting Bounded Model Checking
+r22_sliced_k4	DID-NOT-FINISH	ANY	124	600.25	2549	NA	NA	NA	killed at the 600s limit; last phase: Starting Bounded Model Checking
+r22_orig_split_k1	PASS	ANY	0	2.53	229	30294	512038	169763	** 0 of 1447 failed (1 iterations)
+r22_unwind_probe_k1	FAIL	FAIL	10	0.45	27	1469	23416	1710	** 1 of 1447 failed (2 iterations) :: [paxos_schedule_init.unwind.0] line 17 unwinding assertion loop 0: FAILURE;
+r22_unwind_probe_k2	FAIL	FAIL	10	38.57	1913	445200	3674350	712962	** 1 of 1451 failed (2 iterations) :: [paxos_schedule_consistent.unwind.2] line 219 unwinding assertion loop 2: FAILURE;
+r22_count_k2	PASS	ANY	0	81.94	3876	819415	12646866	30048998	** 0 of 1457 failed (1 iterations)
+r22_cover_k2	COVER	COVER	0	90.59	4367	396462	17365151	545171	** 11 of 16 covered (68.8%)
+r22_literal_small_k1	PASS	ANY	0	135.14	6022	29464	15501256	71386767	** 0 of 1380 failed (1 iterations)
+r22_orig_split_k2	DID-NOT-FINISH	ANY	124	638.45	2389	341472	NA	NA	killed at the 600s limit; last phase: converting SSA
+r22_literal_orig_k2	DID-NOT-FINISH	ANY	124	639.22	8124	64110	NA	NA	killed at the 600s limit; last phase: Running propositional reduction
+r22_literal_small_k2	DID-NOT-FINISH	ANY	124	642.65	10998	101346	NA	NA	killed at the 600s limit; last phase: Runtime decision procedure: 246.228s
+r22p_m03_f2	DID-NOT-FINISH	ANY	124	603.20	4688	989352	14566908	50053645	killed at the 600s limit; last phase: Runtime Post-process: 4.15974s
+r22p_m05_f2	DID-NOT-FINISH	ANY	124	604.54	5095	1443747	18118008	48708091	killed at the 600s limit; last phase: Runtime Post-process: 5.46469s
+r22_nomem_k2	DID-NOT-FINISH	ANY	124	604.61	22461	626780	NA	NA	killed at the 600s limit; last phase: Runtime decision procedure: 516.138s

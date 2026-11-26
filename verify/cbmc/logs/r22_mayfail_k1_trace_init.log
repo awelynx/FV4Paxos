@@ -1,0 +1,1399 @@
+CBMC version 6.11.0 (cbmc-6.11.0) 64-bit arm64 macos
+Type-checking paxos
+Type-checking r22_schedule
+Type-checking schedule
+Generating GOTO Program
+Adding CPROVER library (arm64)
+Removal of function pointers and virtual functions
+Removing unused functions
+Dropping 21 of 71 functions (50 used)
+Generic Property Instrumentation
+Running with 16 object bits, 48 offset bits (user-specified)
+Starting Bounded Model Checking
+loop identifier r22_step.3 provided with unwindset does not match any loop
+Unwinding loop strlen.0 iteration 1 file <builtin-library-strlen> line 18 function strlen thread 0
+Unwinding loop strlen.0 iteration 2 file <builtin-library-strlen> line 18 function strlen thread 0
+Unwinding loop paxos_schedule_free.0 iteration 1 file verify/cbmc/sched_small/schedule.c line 31 function paxos_schedule_free thread 0
+Unwinding loop paxos_schedule_free.0 iteration 2 file verify/cbmc/sched_small/schedule.c line 31 function paxos_schedule_free thread 0
+Unwinding loop paxos_schedule_free.0 iteration 3 file verify/cbmc/sched_small/schedule.c line 31 function paxos_schedule_free thread 0
+Unwinding loop paxos_schedule_init.0 iteration 1 file verify/cbmc/sched_small/schedule.c line 17 function paxos_schedule_init thread 0
+Unwinding loop paxos_schedule_free.0 iteration 1 file verify/cbmc/sched_small/schedule.c line 31 function paxos_schedule_free thread 0
+Unwinding loop paxos_schedule_free.0 iteration 2 file verify/cbmc/sched_small/schedule.c line 31 function paxos_schedule_free thread 0
+Unwinding loop paxos_schedule_free.0 iteration 3 file verify/cbmc/sched_small/schedule.c line 31 function paxos_schedule_free thread 0
+Unwinding loop paxos_schedule_init.0 iteration 2 file verify/cbmc/sched_small/schedule.c line 17 function paxos_schedule_init thread 0
+Unwinding loop paxos_schedule_free.0 iteration 1 file verify/cbmc/sched_small/schedule.c line 31 function paxos_schedule_free thread 0
+Unwinding loop paxos_schedule_free.0 iteration 2 file verify/cbmc/sched_small/schedule.c line 31 function paxos_schedule_free thread 0
+Unwinding loop paxos_schedule_free.0 iteration 3 file verify/cbmc/sched_small/schedule.c line 31 function paxos_schedule_free thread 0
+Unwinding loop paxos_schedule_init.0 iteration 3 file verify/cbmc/sched_small/schedule.c line 17 function paxos_schedule_init thread 0
+Unwinding loop paxos_schedule_consistent.0 iteration 1 file verify/cbmc/sched_small/schedule.c line 212 function paxos_schedule_consistent thread 0
+Unwinding loop paxos_schedule_consistent.0 iteration 2 file verify/cbmc/sched_small/schedule.c line 212 function paxos_schedule_consistent thread 0
+Unwinding loop paxos_schedule_consistent.0 iteration 3 file verify/cbmc/sched_small/schedule.c line 212 function paxos_schedule_consistent thread 0
+Unwinding loop paxos_schedule_consistent.1 iteration 1 file verify/cbmc/sched_small/schedule.c line 201 function paxos_schedule_consistent thread 0
+Unwinding loop paxos_schedule_consistent.0 iteration 1 file verify/cbmc/sched_small/schedule.c line 212 function paxos_schedule_consistent thread 0
+Unwinding loop paxos_schedule_consistent.0 iteration 2 file verify/cbmc/sched_small/schedule.c line 212 function paxos_schedule_consistent thread 0
+Unwinding loop paxos_schedule_consistent.0 iteration 3 file verify/cbmc/sched_small/schedule.c line 212 function paxos_schedule_consistent thread 0
+Unwinding loop paxos_schedule_consistent.1 iteration 2 file verify/cbmc/sched_small/schedule.c line 201 function paxos_schedule_consistent thread 0
+Unwinding loop paxos_schedule_consistent.0 iteration 1 file verify/cbmc/sched_small/schedule.c line 212 function paxos_schedule_consistent thread 0
+Unwinding loop paxos_schedule_consistent.0 iteration 2 file verify/cbmc/sched_small/schedule.c line 212 function paxos_schedule_consistent thread 0
+Unwinding loop paxos_schedule_consistent.0 iteration 3 file verify/cbmc/sched_small/schedule.c line 212 function paxos_schedule_consistent thread 0
+Unwinding loop paxos_schedule_consistent.1 iteration 3 file verify/cbmc/sched_small/schedule.c line 201 function paxos_schedule_consistent thread 0
+Unwinding loop r22_step.2 iteration 1 file verify/cbmc/r22_schedule.c line 121 function r22_step thread 0
+Unwinding loop r22_step.2 iteration 2 file verify/cbmc/r22_schedule.c line 121 function r22_step thread 0
+Unwinding loop r22_step.2 iteration 3 file verify/cbmc/r22_schedule.c line 121 function r22_step thread 0
+Unwinding loop broadcast.0 iteration 1 file c1/paxos.c line 229 function broadcast thread 0
+Unwinding loop broadcast.0 iteration 2 file c1/paxos.c line 229 function broadcast thread 0
+Unwinding loop broadcast.0 iteration 3 file c1/paxos.c line 229 function broadcast thread 0
+Not unwinding loop broadcast.0 iteration 4 file c1/paxos.c line 229 function broadcast thread 0
+Unwinding loop append_pending.0 iteration 1 file verify/cbmc/sched_small/schedule.c line 105 function append_pending thread 0
+Unwinding loop append_pending.0 iteration 2 file verify/cbmc/sched_small/schedule.c line 105 function append_pending thread 0
+Unwinding loop append_pending.0 iteration 3 file verify/cbmc/sched_small/schedule.c line 105 function append_pending thread 0
+Not unwinding loop append_pending.0 iteration 4 file verify/cbmc/sched_small/schedule.c line 105 function append_pending thread 0
+Unwinding loop paxos_successors_free.0 iteration 1 file c1/paxos.c line 156 function paxos_successors_free thread 0
+Unwinding loop paxos_successors_free.0 iteration 2 file c1/paxos.c line 156 function paxos_successors_free thread 0
+Unwinding loop paxos_successors_free.0 iteration 3 file c1/paxos.c line 156 function paxos_successors_free thread 0
+Unwinding loop r22_step.1 iteration 1 file verify/cbmc/r22_schedule.c line 129 function r22_step thread 0
+Unwinding loop append_pending.0 iteration 1 file verify/cbmc/sched_small/schedule.c line 105 function append_pending thread 0
+Unwinding loop append_pending.0 iteration 2 file verify/cbmc/sched_small/schedule.c line 105 function append_pending thread 0
+Unwinding loop append_pending.0 iteration 3 file verify/cbmc/sched_small/schedule.c line 105 function append_pending thread 0
+Not unwinding loop append_pending.0 iteration 4 file verify/cbmc/sched_small/schedule.c line 105 function append_pending thread 0
+Unwinding loop paxos_successors_free.0 iteration 1 file c1/paxos.c line 156 function paxos_successors_free thread 0
+Unwinding loop paxos_successors_free.0 iteration 2 file c1/paxos.c line 156 function paxos_successors_free thread 0
+Unwinding loop paxos_successors_free.0 iteration 3 file c1/paxos.c line 156 function paxos_successors_free thread 0
+Unwinding loop r22_step.1 iteration 2 file verify/cbmc/r22_schedule.c line 129 function r22_step thread 0
+Unwinding loop append_pending.0 iteration 1 file verify/cbmc/sched_small/schedule.c line 105 function append_pending thread 0
+Unwinding loop append_pending.0 iteration 2 file verify/cbmc/sched_small/schedule.c line 105 function append_pending thread 0
+Unwinding loop append_pending.0 iteration 3 file verify/cbmc/sched_small/schedule.c line 105 function append_pending thread 0
+Not unwinding loop append_pending.0 iteration 4 file verify/cbmc/sched_small/schedule.c line 105 function append_pending thread 0
+Unwinding loop paxos_successors_free.0 iteration 1 file c1/paxos.c line 156 function paxos_successors_free thread 0
+Unwinding loop paxos_successors_free.0 iteration 2 file c1/paxos.c line 156 function paxos_successors_free thread 0
+Unwinding loop paxos_successors_free.0 iteration 3 file c1/paxos.c line 156 function paxos_successors_free thread 0
+Unwinding loop r22_step.1 iteration 3 file verify/cbmc/r22_schedule.c line 129 function r22_step thread 0
+Unwinding loop r22_step.2 iteration 4 file verify/cbmc/r22_schedule.c line 121 function r22_step thread 0
+Unwinding loop strlen.0 iteration 1 file <builtin-library-strlen> line 18 function strlen thread 0
+Unwinding loop strlen.0 iteration 2 file <builtin-library-strlen> line 18 function strlen thread 0
+Unwinding loop broadcast.0 iteration 1 file c1/paxos.c line 229 function broadcast thread 0
+Unwinding loop broadcast.0 iteration 2 file c1/paxos.c line 229 function broadcast thread 0
+Unwinding loop broadcast.0 iteration 3 file c1/paxos.c line 229 function broadcast thread 0
+Not unwinding loop broadcast.0 iteration 4 file c1/paxos.c line 229 function broadcast thread 0
+Unwinding loop append_pending.0 iteration 1 file verify/cbmc/sched_small/schedule.c line 105 function append_pending thread 0
+Unwinding loop append_pending.0 iteration 2 file verify/cbmc/sched_small/schedule.c line 105 function append_pending thread 0
+Unwinding loop append_pending.0 iteration 3 file verify/cbmc/sched_small/schedule.c line 105 function append_pending thread 0
+Not unwinding loop append_pending.0 iteration 4 file verify/cbmc/sched_small/schedule.c line 105 function append_pending thread 0
+Unwinding loop r22_step.1 iteration 1 file verify/cbmc/r22_schedule.c line 129 function r22_step thread 0
+Unwinding loop strlen.0 iteration 1 file <builtin-library-strlen> line 18 function strlen thread 0
+Unwinding loop strlen.0 iteration 2 file <builtin-library-strlen> line 18 function strlen thread 0
+Unwinding loop broadcast.0 iteration 1 file c1/paxos.c line 229 function broadcast thread 0
+Unwinding loop broadcast.0 iteration 2 file c1/paxos.c line 229 function broadcast thread 0
+Unwinding loop broadcast.0 iteration 3 file c1/paxos.c line 229 function broadcast thread 0
+Not unwinding loop broadcast.0 iteration 4 file c1/paxos.c line 229 function broadcast thread 0
+Unwinding loop append_pending.0 iteration 1 file verify/cbmc/sched_small/schedule.c line 105 function append_pending thread 0
+Unwinding loop append_pending.0 iteration 2 file verify/cbmc/sched_small/schedule.c line 105 function append_pending thread 0
+Unwinding loop append_pending.0 iteration 3 file verify/cbmc/sched_small/schedule.c line 105 function append_pending thread 0
+Not unwinding loop append_pending.0 iteration 4 file verify/cbmc/sched_small/schedule.c line 105 function append_pending thread 0
+Unwinding loop r22_step.1 iteration 2 file verify/cbmc/r22_schedule.c line 129 function r22_step thread 0
+Unwinding loop strlen.0 iteration 1 file <builtin-library-strlen> line 18 function strlen thread 0
+Unwinding loop strlen.0 iteration 2 file <builtin-library-strlen> line 18 function strlen thread 0
+Unwinding loop broadcast.0 iteration 1 file c1/paxos.c line 229 function broadcast thread 0
+Unwinding loop broadcast.0 iteration 2 file c1/paxos.c line 229 function broadcast thread 0
+Unwinding loop broadcast.0 iteration 3 file c1/paxos.c line 229 function broadcast thread 0
+Not unwinding loop broadcast.0 iteration 4 file c1/paxos.c line 229 function broadcast thread 0
+Unwinding loop append_pending.0 iteration 1 file verify/cbmc/sched_small/schedule.c line 105 function append_pending thread 0
+Unwinding loop append_pending.0 iteration 2 file verify/cbmc/sched_small/schedule.c line 105 function append_pending thread 0
+Unwinding loop append_pending.0 iteration 3 file verify/cbmc/sched_small/schedule.c line 105 function append_pending thread 0
+Not unwinding loop append_pending.0 iteration 4 file verify/cbmc/sched_small/schedule.c line 105 function append_pending thread 0
+Unwinding loop r22_step.1 iteration 3 file verify/cbmc/r22_schedule.c line 129 function r22_step thread 0
+Unwinding loop r22_step.2 iteration 5 file verify/cbmc/r22_schedule.c line 121 function r22_step thread 0
+Unwinding loop strlen.0 iteration 1 file <builtin-library-strlen> line 18 function strlen thread 0
+Unwinding loop strlen.0 iteration 2 file <builtin-library-strlen> line 18 function strlen thread 0
+Unwinding loop broadcast.0 iteration 1 file c1/paxos.c line 229 function broadcast thread 0
+Unwinding loop broadcast.0 iteration 2 file c1/paxos.c line 229 function broadcast thread 0
+Unwinding loop broadcast.0 iteration 3 file c1/paxos.c line 229 function broadcast thread 0
+Not unwinding loop broadcast.0 iteration 4 file c1/paxos.c line 229 function broadcast thread 0
+Unwinding loop append_pending.0 iteration 1 file verify/cbmc/sched_small/schedule.c line 105 function append_pending thread 0
+Unwinding loop append_pending.0 iteration 2 file verify/cbmc/sched_small/schedule.c line 105 function append_pending thread 0
+Unwinding loop append_pending.0 iteration 3 file verify/cbmc/sched_small/schedule.c line 105 function append_pending thread 0
+Not unwinding loop append_pending.0 iteration 4 file verify/cbmc/sched_small/schedule.c line 105 function append_pending thread 0
+Unwinding loop r22_step.1 iteration 1 file verify/cbmc/r22_schedule.c line 129 function r22_step thread 0
+Unwinding loop strlen.0 iteration 1 file <builtin-library-strlen> line 18 function strlen thread 0
+Unwinding loop strlen.0 iteration 2 file <builtin-library-strlen> line 18 function strlen thread 0
+Unwinding loop broadcast.0 iteration 1 file c1/paxos.c line 229 function broadcast thread 0
+Unwinding loop broadcast.0 iteration 2 file c1/paxos.c line 229 function broadcast thread 0
+Unwinding loop broadcast.0 iteration 3 file c1/paxos.c line 229 function broadcast thread 0
+Not unwinding loop broadcast.0 iteration 4 file c1/paxos.c line 229 function broadcast thread 0
+Unwinding loop append_pending.0 iteration 1 file verify/cbmc/sched_small/schedule.c line 105 function append_pending thread 0
+Unwinding loop append_pending.0 iteration 2 file verify/cbmc/sched_small/schedule.c line 105 function append_pending thread 0
+Unwinding loop append_pending.0 iteration 3 file verify/cbmc/sched_small/schedule.c line 105 function append_pending thread 0
+Not unwinding loop append_pending.0 iteration 4 file verify/cbmc/sched_small/schedule.c line 105 function append_pending thread 0
+Unwinding loop r22_step.1 iteration 2 file verify/cbmc/r22_schedule.c line 129 function r22_step thread 0
+Unwinding loop strlen.0 iteration 1 file <builtin-library-strlen> line 18 function strlen thread 0
+Unwinding loop strlen.0 iteration 2 file <builtin-library-strlen> line 18 function strlen thread 0
+Unwinding loop broadcast.0 iteration 1 file c1/paxos.c line 229 function broadcast thread 0
+Unwinding loop broadcast.0 iteration 2 file c1/paxos.c line 229 function broadcast thread 0
+Unwinding loop broadcast.0 iteration 3 file c1/paxos.c line 229 function broadcast thread 0
+Not unwinding loop broadcast.0 iteration 4 file c1/paxos.c line 229 function broadcast thread 0
+Unwinding loop append_pending.0 iteration 1 file verify/cbmc/sched_small/schedule.c line 105 function append_pending thread 0
+Unwinding loop append_pending.0 iteration 2 file verify/cbmc/sched_small/schedule.c line 105 function append_pending thread 0
+Unwinding loop append_pending.0 iteration 3 file verify/cbmc/sched_small/schedule.c line 105 function append_pending thread 0
+Not unwinding loop append_pending.0 iteration 4 file verify/cbmc/sched_small/schedule.c line 105 function append_pending thread 0
+Unwinding loop r22_step.1 iteration 3 file verify/cbmc/r22_schedule.c line 129 function r22_step thread 0
+Unwinding loop r22_step.2 iteration 6 file verify/cbmc/r22_schedule.c line 121 function r22_step thread 0
+Unwinding loop paxos_schedule_consistent.0 iteration 1 file verify/cbmc/sched_small/schedule.c line 212 function paxos_schedule_consistent thread 0
+Unwinding loop paxos_schedule_consistent.0 iteration 2 file verify/cbmc/sched_small/schedule.c line 212 function paxos_schedule_consistent thread 0
+Unwinding loop paxos_schedule_consistent.0 iteration 3 file verify/cbmc/sched_small/schedule.c line 212 function paxos_schedule_consistent thread 0
+Unwinding loop paxos_schedule_consistent.1 iteration 1 file verify/cbmc/sched_small/schedule.c line 201 function paxos_schedule_consistent thread 0
+Unwinding loop paxos_schedule_consistent.0 iteration 1 file verify/cbmc/sched_small/schedule.c line 212 function paxos_schedule_consistent thread 0
+Unwinding loop paxos_schedule_consistent.0 iteration 2 file verify/cbmc/sched_small/schedule.c line 212 function paxos_schedule_consistent thread 0
+Unwinding loop paxos_schedule_consistent.0 iteration 3 file verify/cbmc/sched_small/schedule.c line 212 function paxos_schedule_consistent thread 0
+Unwinding loop paxos_schedule_consistent.1 iteration 2 file verify/cbmc/sched_small/schedule.c line 201 function paxos_schedule_consistent thread 0
+Unwinding loop paxos_schedule_consistent.0 iteration 1 file verify/cbmc/sched_small/schedule.c line 212 function paxos_schedule_consistent thread 0
+Unwinding loop paxos_schedule_consistent.0 iteration 2 file verify/cbmc/sched_small/schedule.c line 212 function paxos_schedule_consistent thread 0
+Unwinding loop paxos_schedule_consistent.0 iteration 3 file verify/cbmc/sched_small/schedule.c line 212 function paxos_schedule_consistent thread 0
+Unwinding loop paxos_schedule_consistent.1 iteration 3 file verify/cbmc/sched_small/schedule.c line 201 function paxos_schedule_consistent thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 1 file verify/cbmc/sched_small/schedule.c line 47 function peer_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 2 file verify/cbmc/sched_small/schedule.c line 47 function peer_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 3 file verify/cbmc/sched_small/schedule.c line 47 function peer_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 1 file verify/cbmc/sched_small/schedule.c line 47 function peer_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 2 file verify/cbmc/sched_small/schedule.c line 47 function peer_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 3 file verify/cbmc/sched_small/schedule.c line 47 function peer_index thread 0
+Unwinding loop paxos_schedule_consistent.2 iteration 1 file verify/cbmc/sched_small/schedule.c line 219 function paxos_schedule_consistent thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 1 file verify/cbmc/sched_small/schedule.c line 47 function peer_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 2 file verify/cbmc/sched_small/schedule.c line 47 function peer_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 3 file verify/cbmc/sched_small/schedule.c line 47 function peer_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 1 file verify/cbmc/sched_small/schedule.c line 47 function peer_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 2 file verify/cbmc/sched_small/schedule.c line 47 function peer_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 3 file verify/cbmc/sched_small/schedule.c line 47 function peer_index thread 0
+Unwinding loop paxos_schedule_consistent.2 iteration 2 file verify/cbmc/sched_small/schedule.c line 219 function paxos_schedule_consistent thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 1 file verify/cbmc/sched_small/schedule.c line 47 function peer_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 2 file verify/cbmc/sched_small/schedule.c line 47 function peer_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 3 file verify/cbmc/sched_small/schedule.c line 47 function peer_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 1 file verify/cbmc/sched_small/schedule.c line 47 function peer_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 2 file verify/cbmc/sched_small/schedule.c line 47 function peer_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 3 file verify/cbmc/sched_small/schedule.c line 47 function peer_index thread 0
+Unwinding loop paxos_schedule_consistent.2 iteration 3 file verify/cbmc/sched_small/schedule.c line 219 function paxos_schedule_consistent thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 1 file verify/cbmc/sched_small/schedule.c line 47 function peer_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 2 file verify/cbmc/sched_small/schedule.c line 47 function peer_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 3 file verify/cbmc/sched_small/schedule.c line 47 function peer_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 1 file verify/cbmc/sched_small/schedule.c line 47 function peer_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 2 file verify/cbmc/sched_small/schedule.c line 47 function peer_index thread 0
+Unwinding loop memcmp.0 iteration 1 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop memcmp.0 iteration 2 file <builtin-library-memcmp> line 25 function memcmp thread 0
+Unwinding loop peer_index.0 iteration 3 file verify/cbmc/sched_small/schedule.c line 47 function peer_index thread 0
+Not unwinding loop paxos_schedule_consistent.2 iteration 4 file verify/cbmc/sched_small/schedule.c line 219 function paxos_schedule_consistent thread 0
+Unwinding loop main.0 iteration 1 file verify/cbmc/r22_schedule.c line 183 function main thread 0
+Unwinding loop paxos_schedule_free.0 iteration 1 file verify/cbmc/sched_small/schedule.c line 31 function paxos_schedule_free thread 0
+Unwinding loop paxos_schedule_free.0 iteration 2 file verify/cbmc/sched_small/schedule.c line 31 function paxos_schedule_free thread 0
+Unwinding loop paxos_schedule_free.0 iteration 3 file verify/cbmc/sched_small/schedule.c line 31 function paxos_schedule_free thread 0
+Runtime Symex: 1.42874s
+size of program expression: 50553 steps
+simple slicing removed 2333 assignments
+Generated 18 VCC(s), 18 remaining after simplification
+Runtime Postprocess Equation: 0.00666283s
+Passing problem to propositional reduction
+converting SSA
+Runtime Convert SSA: 0.96429s
+Running propositional reduction
+Runtime Post-process: 1.00221s
+3123485 variables, 7787226 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Solver: 10.3622s
+Runtime decision procedure: 11.3275s
+Building error trace
+Running propositional reduction
+3123486 variables, 80573 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Solver: 1.9041e-05s
+Runtime decision procedure: 5.7e-05s
+
+** Results:
+c1/paxos.c function broadcast
+[broadcast.unwind.0] line 229 unwinding assertion loop 0: SUCCESS
+
+verify/cbmc/r22_schedule.c function main
+[main.assertion.1] line 179 R22 init returns PAXOS_OK: FAILURE
+
+verify/cbmc/sched_small/schedule.c function append_pending
+[append_pending.unwind.0] line 105 unwinding assertion loop 0: SUCCESS
+
+verify/cbmc/sched_small/schedule.c function paxos_schedule_consistent
+[paxos_schedule_consistent.unwind.2] line 219 unwinding assertion loop 2: SUCCESS
+
+Trace for main.assertion.1:
+  5: peers[0l]={ .data="s1", .length=2ul } ({ 00000000 00000010 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000010 })
+  5: peers[0l].data="s1" (00000000 00000010 00000000 00000000 00000000 00000000 00000000 00000000)
+  5: peers[0l].length=2ul (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000010)
+  5: peers[1l]={ .data="s2", .length=2ul } ({ 00000000 00000011 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000010 })
+  5: peers[1l].data="s2" (00000000 00000011 00000000 00000000 00000000 00000000 00000000 00000000)
+  5: peers[1l].length=2ul (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000010)
+  5: peers[2l]={ .data="s3", .length=2ul } ({ 00000000 00000100 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000010 })
+  5: peers[2l].data="s3" (00000000 00000100 00000000 00000000 00000000 00000000 00000000 00000000)
+  5: peers[2l].length=2ul (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000010)
+  59: r22_prefix[0l]={ 3, 0 } ({ 00000011, 00000000 })
+  59: r22_prefix[0l][0l]=3 (00000011)
+  59: r22_prefix[0l][1l]=0 (00000000)
+  59: r22_prefix[1l]={ 0, 0 } ({ 00000000, 00000000 })
+  59: r22_prefix[1l][0l]=0 (00000000)
+  59: r22_prefix[1l][1l]=0 (00000000)
+  59: r22_prefix[2l]={ 0, 1 } ({ 00000000, 00000001 })
+  59: r22_prefix[2l][0l]=0 (00000000)
+  59: r22_prefix[2l][1l]=1 (00000001)
+  59: r22_prefix[3l]={ 0, 0 } ({ 00000000, 00000000 })
+  59: r22_prefix[3l][0l]=0 (00000000)
+  59: r22_prefix[3l][1l]=0 (00000000)
+  59: r22_prefix[4l]={ 0, 1 } ({ 00000000, 00000001 })
+  59: r22_prefix[4l][0l]=0 (00000000)
+  59: r22_prefix[4l][1l]=1 (00000001)
+  59: r22_prefix[5l]={ 0, 2 } ({ 00000000, 00000010 })
+  59: r22_prefix[5l][0l]=0 (00000000)
+  59: r22_prefix[5l][1l]=2 (00000010)
+  59: r22_prefix[6l]={ 0, 3 } ({ 00000000, 00000011 })
+  59: r22_prefix[6l][0l]=0 (00000000)
+  59: r22_prefix[6l][1l]=3 (00000011)
+  59: r22_prefix[7l]={ 0, 2 } ({ 00000000, 00000010 })
+  59: r22_prefix[7l][0l]=0 (00000000)
+  59: r22_prefix[7l][1l]=2 (00000010)
+  59: r22_prefix[8l]={ 0, 2 } ({ 00000000, 00000010 })
+  59: r22_prefix[8l][0l]=0 (00000000)
+  59: r22_prefix[8l][1l]=2 (00000010)
+  59: r22_prefix[9l]={ 0, 4 } ({ 00000000, 00000100 })
+  59: r22_prefix[9l][0l]=0 (00000000)
+  59: r22_prefix[9l][1l]=4 (00000100)
+  59: r22_prefix[10l]={ 0, 3 } ({ 00000000, 00000011 })
+  59: r22_prefix[10l][0l]=0 (00000000)
+  59: r22_prefix[10l][1l]=3 (00000011)
+  59: r22_prefix[11l]={ 0, 2 } ({ 00000000, 00000010 })
+  59: r22_prefix[11l][0l]=0 (00000000)
+  59: r22_prefix[11l][1l]=2 (00000010)
+
+↳ verify/cbmc/r22_schedule.c:166 main()
+
+↳ verify/cbmc/r22_schedule.c:169 paxos_schedule_init(&schedule!0@1)
+  16: schedule.nodes={ { .response={ .items=((PaxosMessage *)NULL), .count=0ul }, .attribute={ .peers=((const PaxosAddress *)NULL), .peer_count=0ul, .me=0l,
+    .n_p=0l, .n_a=0l, .v_a={ .kind=/*enum*/PAXOS_VALUE_NIL, .$pad1=0, .data={ .text={ .data=((char *)NULL), .length=0ul } } }, .agreed_value={ .kind=/*enum*/PAXOS_VALUE_NIL, .$pad1=0, .data={ .text={ .data=((char *)NULL), .length=0ul } } },
+    .proposer={ .n=0l, .phase=/*enum*/PAXOS_PHASE_NONE, .$pad2=0,
+    .n_a_max=0l, .value={ .kind=/*enum*/PAXOS_VALUE_NIL, .$pad1=0, .data={ .text={ .data=((char *)NULL), .length=0ul } } }, .success_count=0l,
+    .response_count=0l, .responses=((_Bool *)NULL),
+    .responses_count=0ul, .session_id=0l,
+    .initial_value={ .kind=/*enum*/PAXOS_VALUE_NIL, .$pad1=0, .data={ .text={ .data=((char *)NULL), .length=0ul } } } },
+    .timeout=((const PaxosTimeoutTimer *)NULL) } }, 
+    { .response={ .items=((PaxosMessage *)NULL), .count=0ul }, .attribute={ .peers=((const PaxosAddress *)NULL), .peer_count=0ul, .me=0l,
+    .n_p=0l, .n_a=0l, .v_a={ .kind=/*enum*/PAXOS_VALUE_NIL, .$pad1=0, .data={ .text={ .data=((char *)NULL), .length=0ul } } }, .agreed_value={ .kind=/*enum*/PAXOS_VALUE_NIL, .$pad1=0, .data={ .text={ .data=((char *)NULL), .length=0ul } } },
+    .proposer={ .n=0l, .phase=/*enum*/PAXOS_PHASE_NONE, .$pad2=0,
+    .n_a_max=0l, .value={ .kind=/*enum*/PAXOS_VALUE_NIL, .$pad1=0, .data={ .text={ .data=((char *)NULL), .length=0ul } } }, .success_count=0l,
+    .response_count=0l, .responses=((_Bool *)NULL),
+    .responses_count=0ul, .session_id=0l,
+    .initial_value={ .kind=/*enum*/PAXOS_VALUE_NIL, .$pad1=0, .data={ .text={ .data=((char *)NULL), .length=0ul } } } },
+    .timeout=((const PaxosTimeoutTimer *)NULL) } }, 
+    { .response={ .items=((PaxosMessage *)NULL), .count=0ul }, .attribute={ .peers=((const PaxosAddress *)NULL), .peer_count=0ul, .me=0l,
+    .n_p=0l, .n_a=0l, .v_a={ .kind=/*enum*/PAXOS_VALUE_NIL, .$pad1=0, .data={ .text={ .data=((char *)NULL), .length=0ul } } }, .agreed_value={ .kind=/*enum*/PAXOS_VALUE_NIL, .$pad1=0, .data={ .text={ .data=((char *)NULL), .length=0ul } } },
+    .proposer={ .n=0l, .phase=/*enum*/PAXOS_PHASE_NONE, .$pad2=0,
+    .n_a_max=0l, .value={ .kind=/*enum*/PAXOS_VALUE_NIL, .$pad1=0, .data={ .text={ .data=((char *)NULL), .length=0ul } } }, .success_count=0l,
+    .response_count=0l, .responses=((_Bool *)NULL),
+    .responses_count=0ul, .session_id=0l,
+    .initial_value={ .kind=/*enum*/PAXOS_VALUE_NIL, .$pad1=0, .data={ .text={ .data=((char *)NULL), .length=0ul } } } },
+    .timeout=((const PaxosTimeoutTimer *)NULL) } } } ({ { { 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 }, { 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, { 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000, { 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 } }, { 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000, { 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 } }, { 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, { 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000, { 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 } }, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, { 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000, { 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 } } }, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 } }, { { 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 }, { 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, { 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000, { 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 } }, { 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000, { 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 } }, { 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, { 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000, { 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 } }, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, { 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000, { 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 } } }, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 } }, { { 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 }, { 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, { 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000, { 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 } }, { 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000, { 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 } }, { 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, { 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000, { 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 } }, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, { 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000, { 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 } } }, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 } } })
+  16: schedule.nodes[0l]={ .response={ .items=((PaxosMessage *)NULL), .count=0ul }, .attribute={ .peers=((const PaxosAddress *)NULL), .peer_count=0ul, .me=0l,
+    .n_p=0l, .n_a=0l, .v_a={ .kind=/*enum*/PAXOS_VALUE_NIL, .$pad1=0, .data={ .text={ .data=((char *)NULL), .length=0ul } } }, .agreed_value={ .kind=/*enum*/PAXOS_VALUE_NIL, .$pad1=0, .data={ .text={ .data=((char *)NULL), .length=0ul } } },
+    .proposer={ .n=0l, .phase=/*enum*/PAXOS_PHASE_NONE, .$pad2=0,
+    .n_a_max=0l, .value={ .kind=/*enum*/PAXOS_VALUE_NIL, .$pad1=0, .data={ .text={ .data=((char *)NULL), .length=0ul } } }, .success_count=0l,
+    .response_count=0l, .responses=((_Bool *)NULL),
+    .responses_count=0ul, .session_id=0l,
+    .initial_value={ .kind=/*enum*/PAXOS_VALUE_NIL, .$pad1=0, .data={ .text={ .data=((char *)NULL), .length=0ul } } } },
+    .timeout=((const PaxosTimeoutTimer *)NULL) } } ({ { 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 }, { 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, { 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000, { 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 } }, { 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000, { 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 } }, { 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, { 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000, { 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 } }, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, { 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000, { 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 } } }, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 } })
+  16: schedule.nodes[0l].response={ .items=((PaxosMessage *)NULL), .count=0ul } ({ 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 })
+  16: schedule.nodes[0l].response.items=((PaxosMessage *)NULL) (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  16: schedule.nodes[0l].response.count=0ul (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  16: schedule.nodes[0l].attribute={ .peers=((const PaxosAddress *)NULL), .peer_count=0ul, .me=0l,
+    .n_p=0l, .n_a=0l, .v_a={ .kind=/*enum*/PAXOS_VALUE_NIL, .$pad1=0, .data={ .text={ .data=((char *)NULL), .length=0ul } } }, .agreed_value={ .kind=/*enum*/PAXOS_VALUE_NIL, .$pad1=0, .data={ .text={ .data=((char *)NULL), .length=0ul } } },
+    .proposer={ .n=0l, .phase=/*enum*/PAXOS_PHASE_NONE, .$pad2=0,
+    .n_a_max=0l, .value={ .kind=/*enum*/PAXOS_VALUE_NIL, .$pad1=0, .data={ .text={ .data=((char *)NULL), .length=0ul } } }, .success_count=0l,
+    .response_count=0l, .responses=((_Bool *)NULL),
+    .responses_count=0ul, .session_id=0l,
+    .initial_value={ .kind=/*enum*/PAXOS_VALUE_NIL, .$pad1=0, .data={ .text={ .data=((char *)NULL), .length=0ul } } } },
+    .timeout=((const PaxosTimeoutTimer *)NULL) } ({ 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, { 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000, { 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 } }, { 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000, { 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 } }, { 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, { 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000, { 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 } }, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, { 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000, { 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 } } }, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 })
+  16: schedule.nodes[0l].attribute.peers=((const PaxosAddress *)NULL) (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  16: schedule.nodes[0l].attribute.peer_count=0ul (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  16: schedule.nodes[0l].attribute.me=0l (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  16: schedule.nodes[0l].attribute.n_p=0l (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  16: schedule.nodes[0l].attribute.n_a=0l (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  16: schedule.nodes[0l].attribute.v_a={ .kind=/*enum*/PAXOS_VALUE_NIL, .$pad1=0, .data={ .text={ .data=((char *)NULL), .length=0ul } } } ({ 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000, { 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 } })
+  16: schedule.nodes[0l].attribute.v_a.kind=/*enum*/PAXOS_VALUE_NIL (00000000 00000000 00000000 00000000)
+  16: schedule.nodes[0l].attribute.v_a.$pad1=0 (00000000 00000000 00000000 00000000)
+  16: schedule.nodes[0l].attribute.v_a.data={ .text={ .data=((char *)NULL), .length=0ul } } ({ 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 })
+  16: schedule.nodes[0l].attribute.v_a.data.text={ .data=((char *)NULL), .length=0ul } ({ 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 })
+  16: schedule.nodes[0l].attribute.v_a.data.text.data=((char *)NULL) (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  16: schedule.nodes[0l].attribute.v_a.data.text.length=0ul (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  16: schedule.nodes[0l].attribute.v_a.data.integer=0l (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  16: schedule.nodes[0l].attribute.v_a.data.boolean=FALSE (00000000)
+  16: schedule.nodes[0l].attribute.agreed_value={ .kind=/*enum*/PAXOS_VALUE_NIL, .$pad1=0, .data={ .text={ .data=((char *)NULL), .length=0ul } } } ({ 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000, { 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 } })
+  16: schedule.nodes[0l].attribute.agreed_value.kind=/*enum*/PAXOS_VALUE_NIL (00000000 00000000 00000000 00000000)
+  16: schedule.nodes[0l].attribute.agreed_value.$pad1=0 (00000000 00000000 00000000 00000000)
+  16: schedule.nodes[0l].attribute.agreed_value.data={ .text={ .data=((char *)NULL), .length=0ul } } ({ 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 })
+  16: schedule.nodes[0l].attribute.agreed_value.data.text={ .data=((char *)NULL), .length=0ul } ({ 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 })
+  16: schedule.nodes[0l].attribute.agreed_value.data.text.data=((char *)NULL) (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  16: schedule.nodes[0l].attribute.agreed_value.data.text.length=0ul (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  16: schedule.nodes[0l].attribute.agreed_value.data.integer=0l (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  16: schedule.nodes[0l].attribute.agreed_value.data.boolean=FALSE (00000000)
+  16: schedule.nodes[0l].attribute.proposer={ .n=0l, .phase=/*enum*/PAXOS_PHASE_NONE, .$pad2=0,
+    .n_a_max=0l, .value={ .kind=/*enum*/PAXOS_VALUE_NIL, .$pad1=0, .data={ .text={ .data=((char *)NULL), .length=0ul } } }, .success_count=0l,
+    .response_count=0l, .responses=((_Bool *)NULL),
+    .responses_count=0ul, .session_id=0l,
+    .initial_value={ .kind=/*enum*/PAXOS_VALUE_NIL, .$pad1=0, .data={ .text={ .data=((char *)NULL), .length=0ul } } } } ({ 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, { 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000, { 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 } }, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, { 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000, { 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 } } })
+  16: schedule.nodes[0l].attribute.proposer.n=0l (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  16: schedule.nodes[0l].attribute.proposer.phase=/*enum*/PAXOS_PHASE_NONE (00000000 00000000 00000000 00000000)
+  16: schedule.nodes[0l].attribute.proposer.$pad2=0 (00000000 00000000 00000000 00000000)
+  16: schedule.nodes[0l].attribute.proposer.n_a_max=0l (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  16: schedule.nodes[0l].attribute.proposer.value={ .kind=/*enum*/PAXOS_VALUE_NIL, .$pad1=0, .data={ .text={ .data=((char *)NULL), .length=0ul } } } ({ 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000, { 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 } })
+  16: schedule.nodes[0l].attribute.proposer.value.kind=/*enum*/PAXOS_VALUE_NIL (00000000 00000000 00000000 00000000)
+  16: schedule.nodes[0l].attribute.proposer.value.$pad1=0 (00000000 00000000 00000000 00000000)
+  16: schedule.nodes[0l].attribute.proposer.value.data={ .text={ .data=((char *)NULL), .length=0ul } } ({ 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 })
+  16: schedule.nodes[0l].attribute.proposer.value.data.text={ .data=((char *)NULL), .length=0ul } ({ 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 })
+  16: schedule.nodes[0l].attribute.proposer.value.data.text.data=((char *)NULL) (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  16: schedule.nodes[0l].attribute.proposer.value.data.text.length=0ul (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  16: schedule.nodes[0l].attribute.proposer.value.data.integer=0l (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  16: schedule.nodes[0l].attribute.proposer.value.data.boolean=FALSE (00000000)
+  16: schedule.nodes[0l].attribute.proposer.success_count=0l (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  16: schedule.nodes[0l].attribute.proposer.response_count=0l (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  16: schedule.nodes[0l].attribute.proposer.responses=((_Bool *)NULL) (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  16: schedule.nodes[0l].attribute.proposer.responses_count=0ul (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  16: schedule.nodes[0l].attribute.proposer.session_id=0l (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  16: schedule.nodes[0l].attribute.proposer.initial_value={ .kind=/*enum*/PAXOS_VALUE_NIL, .$pad1=0, .data={ .text={ .data=((char *)NULL), .length=0ul } } } ({ 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000, { 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 } })
+  16: schedule.nodes[0l].attribute.proposer.initial_value.kind=/*enum*/PAXOS_VALUE_NIL (00000000 00000000 00000000 00000000)
+  16: schedule.nodes[0l].attribute.proposer.initial_value.$pad1=0 (00000000 00000000 00000000 00000000)
+  16: schedule.nodes[0l].attribute.proposer.initial_value.data={ .text={ .data=((char *)NULL), .length=0ul } } ({ 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 })
+  16: schedule.nodes[0l].attribute.proposer.initial_value.data.text={ .data=((char *)NULL), .length=0ul } ({ 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 })
+  16: schedule.nodes[0l].attribute.proposer.initial_value.data.text.data=((char *)NULL) (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  16: schedule.nodes[0l].attribute.proposer.initial_value.data.text.length=0ul (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  16: schedule.nodes[0l].attribute.proposer.initial_value.data.integer=0l (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  16: schedule.nodes[0l].attribute.proposer.initial_value.data.boolean=FALSE (00000000)
+  16: schedule.nodes[0l].attribute.timeout=((const PaxosTimeoutTimer *)NULL) (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  16: schedule.nodes[1l]={ .response={ .items=((PaxosMessage *)NULL), .count=0ul }, .attribute={ .peers=((const PaxosAddress *)NULL), .peer_count=0ul, .me=0l,
+    .n_p=0l, .n_a=0l, .v_a={ .kind=/*enum*/PAXOS_VALUE_NIL, .$pad1=0, .data={ .text={ .data=((char *)NULL), .length=0ul } } }, .agreed_value={ .kind=/*enum*/PAXOS_VALUE_NIL, .$pad1=0, .data={ .text={ .data=((char *)NULL), .length=0ul } } },
+    .proposer={ .n=0l, .phase=/*enum*/PAXOS_PHASE_NONE, .$pad2=0,
+    .n_a_max=0l, .value={ .kind=/*enum*/PAXOS_VALUE_NIL, .$pad1=0, .data={ .text={ .data=((char *)NULL), .length=0ul } } }, .success_count=0l,
+    .response_count=0l, .responses=((_Bool *)NULL),
+    .responses_count=0ul, .session_id=0l,
+    .initial_value={ .kind=/*enum*/PAXOS_VALUE_NIL, .$pad1=0, .data={ .text={ .data=((char *)NULL), .length=0ul } } } },
+    .timeout=((const PaxosTimeoutTimer *)NULL) } } ({ { 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 }, { 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, { 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000, { 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 } }, { 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000, { 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 } }, { 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, { 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000, { 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 } }, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, { 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000, { 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 } } }, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 } })
+  16: schedule.nodes[1l].response={ .items=((PaxosMessage *)NULL), .count=0ul } ({ 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 })
+  16: schedule.nodes[1l].response.items=((PaxosMessage *)NULL) (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  16: schedule.nodes[1l].response.count=0ul (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  16: schedule.nodes[1l].attribute={ .peers=((const PaxosAddress *)NULL), .peer_count=0ul, .me=0l,
+    .n_p=0l, .n_a=0l, .v_a={ .kind=/*enum*/PAXOS_VALUE_NIL, .$pad1=0, .data={ .text={ .data=((char *)NULL), .length=0ul } } }, .agreed_value={ .kind=/*enum*/PAXOS_VALUE_NIL, .$pad1=0, .data={ .text={ .data=((char *)NULL), .length=0ul } } },
+    .proposer={ .n=0l, .phase=/*enum*/PAXOS_PHASE_NONE, .$pad2=0,
+    .n_a_max=0l, .value={ .kind=/*enum*/PAXOS_VALUE_NIL, .$pad1=0, .data={ .text={ .data=((char *)NULL), .length=0ul } } }, .success_count=0l,
+    .response_count=0l, .responses=((_Bool *)NULL),
+    .responses_count=0ul, .session_id=0l,
+    .initial_value={ .kind=/*enum*/PAXOS_VALUE_NIL, .$pad1=0, .data={ .text={ .data=((char *)NULL), .length=0ul } } } },
+    .timeout=((const PaxosTimeoutTimer *)NULL) } ({ 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, { 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000, { 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 } }, { 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000, { 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 } }, { 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, { 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000, { 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 } }, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, { 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000, { 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 } } }, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 })
+  16: schedule.nodes[1l].attribute.peers=((const PaxosAddress *)NULL) (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  16: schedule.nodes[1l].attribute.peer_count=0ul (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  16: schedule.nodes[1l].attribute.me=0l (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  16: schedule.nodes[1l].attribute.n_p=0l (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  16: schedule.nodes[1l].attribute.n_a=0l (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  16: schedule.nodes[1l].attribute.v_a={ .kind=/*enum*/PAXOS_VALUE_NIL, .$pad1=0, .data={ .text={ .data=((char *)NULL), .length=0ul } } } ({ 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000, { 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 } })
+  16: schedule.nodes[1l].attribute.v_a.kind=/*enum*/PAXOS_VALUE_NIL (00000000 00000000 00000000 00000000)
+  16: schedule.nodes[1l].attribute.v_a.$pad1=0 (00000000 00000000 00000000 00000000)
+  16: schedule.nodes[1l].attribute.v_a.data={ .text={ .data=((char *)NULL), .length=0ul } } ({ 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 })
+  16: schedule.nodes[1l].attribute.v_a.data.text={ .data=((char *)NULL), .length=0ul } ({ 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 })
+  16: schedule.nodes[1l].attribute.v_a.data.text.data=((char *)NULL) (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  16: schedule.nodes[1l].attribute.v_a.data.text.length=0ul (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  16: schedule.nodes[1l].attribute.v_a.data.integer=0l (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  16: schedule.nodes[1l].attribute.v_a.data.boolean=FALSE (00000000)
+  16: schedule.nodes[1l].attribute.agreed_value={ .kind=/*enum*/PAXOS_VALUE_NIL, .$pad1=0, .data={ .text={ .data=((char *)NULL), .length=0ul } } } ({ 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000, { 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 } })
+  16: schedule.nodes[1l].attribute.agreed_value.kind=/*enum*/PAXOS_VALUE_NIL (00000000 00000000 00000000 00000000)
+  16: schedule.nodes[1l].attribute.agreed_value.$pad1=0 (00000000 00000000 00000000 00000000)
+  16: schedule.nodes[1l].attribute.agreed_value.data={ .text={ .data=((char *)NULL), .length=0ul } } ({ 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 })
+  16: schedule.nodes[1l].attribute.agreed_value.data.text={ .data=((char *)NULL), .length=0ul } ({ 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 })
+  16: schedule.nodes[1l].attribute.agreed_value.data.text.data=((char *)NULL) (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  16: schedule.nodes[1l].attribute.agreed_value.data.text.length=0ul (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  16: schedule.nodes[1l].attribute.agreed_value.data.integer=0l (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  16: schedule.nodes[1l].attribute.agreed_value.data.boolean=FALSE (00000000)
+  16: schedule.nodes[1l].attribute.proposer={ .n=0l, .phase=/*enum*/PAXOS_PHASE_NONE, .$pad2=0,
+    .n_a_max=0l, .value={ .kind=/*enum*/PAXOS_VALUE_NIL, .$pad1=0, .data={ .text={ .data=((char *)NULL), .length=0ul } } }, .success_count=0l,
+    .response_count=0l, .responses=((_Bool *)NULL),
+    .responses_count=0ul, .session_id=0l,
+    .initial_value={ .kind=/*enum*/PAXOS_VALUE_NIL, .$pad1=0, .data={ .text={ .data=((char *)NULL), .length=0ul } } } } ({ 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, { 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000, { 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 } }, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, { 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000, { 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 } } })
+  16: schedule.nodes[1l].attribute.proposer.n=0l (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  16: schedule.nodes[1l].attribute.proposer.phase=/*enum*/PAXOS_PHASE_NONE (00000000 00000000 00000000 00000000)
+  16: schedule.nodes[1l].attribute.proposer.$pad2=0 (00000000 00000000 00000000 00000000)
+  16: schedule.nodes[1l].attribute.proposer.n_a_max=0l (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  16: schedule.nodes[1l].attribute.proposer.value={ .kind=/*enum*/PAXOS_VALUE_NIL, .$pad1=0, .data={ .text={ .data=((char *)NULL), .length=0ul } } } ({ 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000, { 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 } })
+  16: schedule.nodes[1l].attribute.proposer.value.kind=/*enum*/PAXOS_VALUE_NIL (00000000 00000000 00000000 00000000)
+  16: schedule.nodes[1l].attribute.proposer.value.$pad1=0 (00000000 00000000 00000000 00000000)
+  16: schedule.nodes[1l].attribute.proposer.value.data={ .text={ .data=((char *)NULL), .length=0ul } } ({ 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 })
+  16: schedule.nodes[1l].attribute.proposer.value.data.text={ .data=((char *)NULL), .length=0ul } ({ 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 })
+  16: schedule.nodes[1l].attribute.proposer.value.data.text.data=((char *)NULL) (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  16: schedule.nodes[1l].attribute.proposer.value.data.text.length=0ul (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  16: schedule.nodes[1l].attribute.proposer.value.data.integer=0l (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  16: schedule.nodes[1l].attribute.proposer.value.data.boolean=FALSE (00000000)
+  16: schedule.nodes[1l].attribute.proposer.success_count=0l (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  16: schedule.nodes[1l].attribute.proposer.response_count=0l (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  16: schedule.nodes[1l].attribute.proposer.responses=((_Bool *)NULL) (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  16: schedule.nodes[1l].attribute.proposer.responses_count=0ul (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  16: schedule.nodes[1l].attribute.proposer.session_id=0l (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  16: schedule.nodes[1l].attribute.proposer.initial_value={ .kind=/*enum*/PAXOS_VALUE_NIL, .$pad1=0, .data={ .text={ .data=((char *)NULL), .length=0ul } } } ({ 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000, { 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 } })
+  16: schedule.nodes[1l].attribute.proposer.initial_value.kind=/*enum*/PAXOS_VALUE_NIL (00000000 00000000 00000000 00000000)
+  16: schedule.nodes[1l].attribute.proposer.initial_value.$pad1=0 (00000000 00000000 00000000 00000000)
+  16: schedule.nodes[1l].attribute.proposer.initial_value.data={ .text={ .data=((char *)NULL), .length=0ul } } ({ 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 })
+  16: schedule.nodes[1l].attribute.proposer.initial_value.data.text={ .data=((char *)NULL), .length=0ul } ({ 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 })
+  16: schedule.nodes[1l].attribute.proposer.initial_value.data.text.data=((char *)NULL) (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  16: schedule.nodes[1l].attribute.proposer.initial_value.data.text.length=0ul (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  16: schedule.nodes[1l].attribute.proposer.initial_value.data.integer=0l (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  16: schedule.nodes[1l].attribute.proposer.initial_value.data.boolean=FALSE (00000000)
+  16: schedule.nodes[1l].attribute.timeout=((const PaxosTimeoutTimer *)NULL) (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  16: schedule.nodes[2l]={ .response={ .items=((PaxosMessage *)NULL), .count=0ul }, .attribute={ .peers=((const PaxosAddress *)NULL), .peer_count=0ul, .me=0l,
+    .n_p=0l, .n_a=0l, .v_a={ .kind=/*enum*/PAXOS_VALUE_NIL, .$pad1=0, .data={ .text={ .data=((char *)NULL), .length=0ul } } }, .agreed_value={ .kind=/*enum*/PAXOS_VALUE_NIL, .$pad1=0, .data={ .text={ .data=((char *)NULL), .length=0ul } } },
+    .proposer={ .n=0l, .phase=/*enum*/PAXOS_PHASE_NONE, .$pad2=0,
+    .n_a_max=0l, .value={ .kind=/*enum*/PAXOS_VALUE_NIL, .$pad1=0, .data={ .text={ .data=((char *)NULL), .length=0ul } } }, .success_count=0l,
+    .response_count=0l, .responses=((_Bool *)NULL),
+    .responses_count=0ul, .session_id=0l,
+    .initial_value={ .kind=/*enum*/PAXOS_VALUE_NIL, .$pad1=0, .data={ .text={ .data=((char *)NULL), .length=0ul } } } },
+    .timeout=((const PaxosTimeoutTimer *)NULL) } } ({ { 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 }, { 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, { 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000, { 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 } }, { 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000, { 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 } }, { 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, { 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000, { 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 } }, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, { 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000, { 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 } } }, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 } })
+  16: schedule.nodes[2l].response={ .items=((PaxosMessage *)NULL), .count=0ul } ({ 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 })
+  16: schedule.nodes[2l].response.items=((PaxosMessage *)NULL) (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  16: schedule.nodes[2l].response.count=0ul (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  16: schedule.nodes[2l].attribute={ .peers=((const PaxosAddress *)NULL), .peer_count=0ul, .me=0l,
+    .n_p=0l, .n_a=0l, .v_a={ .kind=/*enum*/PAXOS_VALUE_NIL, .$pad1=0, .data={ .text={ .data=((char *)NULL), .length=0ul } } }, .agreed_value={ .kind=/*enum*/PAXOS_VALUE_NIL, .$pad1=0, .data={ .text={ .data=((char *)NULL), .length=0ul } } },
+    .proposer={ .n=0l, .phase=/*enum*/PAXOS_PHASE_NONE, .$pad2=0,
+    .n_a_max=0l, .value={ .kind=/*enum*/PAXOS_VALUE_NIL, .$pad1=0, .data={ .text={ .data=((char *)NULL), .length=0ul } } }, .success_count=0l,
+    .response_count=0l, .responses=((_Bool *)NULL),
+    .responses_count=0ul, .session_id=0l,
+    .initial_value={ .kind=/*enum*/PAXOS_VALUE_NIL, .$pad1=0, .data={ .text={ .data=((char *)NULL), .length=0ul } } } },
+    .timeout=((const PaxosTimeoutTimer *)NULL) } ({ 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, { 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000, { 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 } }, { 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000, { 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 } }, { 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, { 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000, { 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 } }, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, { 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000, { 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 } } }, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 })
+  16: schedule.nodes[2l].attribute.peers=((const PaxosAddress *)NULL) (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  16: schedule.nodes[2l].attribute.peer_count=0ul (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  16: schedule.nodes[2l].attribute.me=0l (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  16: schedule.nodes[2l].attribute.n_p=0l (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  16: schedule.nodes[2l].attribute.n_a=0l (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  16: schedule.nodes[2l].attribute.v_a={ .kind=/*enum*/PAXOS_VALUE_NIL, .$pad1=0, .data={ .text={ .data=((char *)NULL), .length=0ul } } } ({ 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000, { 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 } })
+  16: schedule.nodes[2l].attribute.v_a.kind=/*enum*/PAXOS_VALUE_NIL (00000000 00000000 00000000 00000000)
+  16: schedule.nodes[2l].attribute.v_a.$pad1=0 (00000000 00000000 00000000 00000000)
+  16: schedule.nodes[2l].attribute.v_a.data={ .text={ .data=((char *)NULL), .length=0ul } } ({ 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 })
+  16: schedule.nodes[2l].attribute.v_a.data.text={ .data=((char *)NULL), .length=0ul } ({ 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 })
+  16: schedule.nodes[2l].attribute.v_a.data.text.data=((char *)NULL) (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  16: schedule.nodes[2l].attribute.v_a.data.text.length=0ul (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  16: schedule.nodes[2l].attribute.v_a.data.integer=0l (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  16: schedule.nodes[2l].attribute.v_a.data.boolean=FALSE (00000000)
+  16: schedule.nodes[2l].attribute.agreed_value={ .kind=/*enum*/PAXOS_VALUE_NIL, .$pad1=0, .data={ .text={ .data=((char *)NULL), .length=0ul } } } ({ 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000, { 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 } })
+  16: schedule.nodes[2l].attribute.agreed_value.kind=/*enum*/PAXOS_VALUE_NIL (00000000 00000000 00000000 00000000)
+  16: schedule.nodes[2l].attribute.agreed_value.$pad1=0 (00000000 00000000 00000000 00000000)
+  16: schedule.nodes[2l].attribute.agreed_value.data={ .text={ .data=((char *)NULL), .length=0ul } } ({ 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 })
+  16: schedule.nodes[2l].attribute.agreed_value.data.text={ .data=((char *)NULL), .length=0ul } ({ 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 })
+  16: schedule.nodes[2l].attribute.agreed_value.data.text.data=((char *)NULL) (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  16: schedule.nodes[2l].attribute.agreed_value.data.text.length=0ul (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  16: schedule.nodes[2l].attribute.agreed_value.data.integer=0l (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  16: schedule.nodes[2l].attribute.agreed_value.data.boolean=FALSE (00000000)
+  16: schedule.nodes[2l].attribute.proposer={ .n=0l, .phase=/*enum*/PAXOS_PHASE_NONE, .$pad2=0,
+    .n_a_max=0l, .value={ .kind=/*enum*/PAXOS_VALUE_NIL, .$pad1=0, .data={ .text={ .data=((char *)NULL), .length=0ul } } }, .success_count=0l,
+    .response_count=0l, .responses=((_Bool *)NULL),
+    .responses_count=0ul, .session_id=0l,
+    .initial_value={ .kind=/*enum*/PAXOS_VALUE_NIL, .$pad1=0, .data={ .text={ .data=((char *)NULL), .length=0ul } } } } ({ 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, { 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000, { 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 } }, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, { 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000, { 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 } } })
+  16: schedule.nodes[2l].attribute.proposer.n=0l (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  16: schedule.nodes[2l].attribute.proposer.phase=/*enum*/PAXOS_PHASE_NONE (00000000 00000000 00000000 00000000)
+  16: schedule.nodes[2l].attribute.proposer.$pad2=0 (00000000 00000000 00000000 00000000)
+  16: schedule.nodes[2l].attribute.proposer.n_a_max=0l (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  16: schedule.nodes[2l].attribute.proposer.value={ .kind=/*enum*/PAXOS_VALUE_NIL, .$pad1=0, .data={ .text={ .data=((char *)NULL), .length=0ul } } } ({ 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000, { 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 } })
+  16: schedule.nodes[2l].attribute.proposer.value.kind=/*enum*/PAXOS_VALUE_NIL (00000000 00000000 00000000 00000000)
+  16: schedule.nodes[2l].attribute.proposer.value.$pad1=0 (00000000 00000000 00000000 00000000)
+  16: schedule.nodes[2l].attribute.proposer.value.data={ .text={ .data=((char *)NULL), .length=0ul } } ({ 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 })
+  16: schedule.nodes[2l].attribute.proposer.value.data.text={ .data=((char *)NULL), .length=0ul } ({ 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 })
+  16: schedule.nodes[2l].attribute.proposer.value.data.text.data=((char *)NULL) (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  16: schedule.nodes[2l].attribute.proposer.value.data.text.length=0ul (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  16: schedule.nodes[2l].attribute.proposer.value.data.integer=0l (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  16: schedule.nodes[2l].attribute.proposer.value.data.boolean=FALSE (00000000)
+  16: schedule.nodes[2l].attribute.proposer.success_count=0l (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  16: schedule.nodes[2l].attribute.proposer.response_count=0l (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  16: schedule.nodes[2l].attribute.proposer.responses=((_Bool *)NULL) (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  16: schedule.nodes[2l].attribute.proposer.responses_count=0ul (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  16: schedule.nodes[2l].attribute.proposer.session_id=0l (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  16: schedule.nodes[2l].attribute.proposer.initial_value={ .kind=/*enum*/PAXOS_VALUE_NIL, .$pad1=0, .data={ .text={ .data=((char *)NULL), .length=0ul } } } ({ 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000, { 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 } })
+  16: schedule.nodes[2l].attribute.proposer.initial_value.kind=/*enum*/PAXOS_VALUE_NIL (00000000 00000000 00000000 00000000)
+  16: schedule.nodes[2l].attribute.proposer.initial_value.$pad1=0 (00000000 00000000 00000000 00000000)
+  16: schedule.nodes[2l].attribute.proposer.initial_value.data={ .text={ .data=((char *)NULL), .length=0ul } } ({ 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 })
+  16: schedule.nodes[2l].attribute.proposer.initial_value.data.text={ .data=((char *)NULL), .length=0ul } ({ 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 })
+  16: schedule.nodes[2l].attribute.proposer.initial_value.data.text.data=((char *)NULL) (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  16: schedule.nodes[2l].attribute.proposer.initial_value.data.text.length=0ul (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  16: schedule.nodes[2l].attribute.proposer.initial_value.data.integer=0l (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  16: schedule.nodes[2l].attribute.proposer.initial_value.data.boolean=FALSE (00000000)
+  16: schedule.nodes[2l].attribute.timeout=((const PaxosTimeoutTimer *)NULL) (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  16: schedule.pending={ { .kind=/*enum*/PAXOS_UNKNOWN_MESSAGE, .$pad1=0, .from={ .data=((char *)NULL), .length=0ul },
+    .to={ .data=((char *)NULL), .length=0ul },
+    .session_id=0l,
+    .data={ .propose_request={ .n=0l } } }, 
+    { .kind=/*enum*/PAXOS_UNKNOWN_MESSAGE, .$pad1=0, .from={ .data=((char *)NULL), .length=0ul },
+    .to={ .data=((char *)NULL), .length=0ul },
+    .session_id=0l,
+    .data={ .propose_request={ .n=0l } } }, 
+    { .kind=/*enum*/PAXOS_UNKNOWN_MESSAGE, .$pad1=0, .from={ .data=((char *)NULL), .length=0ul },
+    .to={ .data=((char *)NULL), .length=0ul },
+    .session_id=0l,
+    .data={ .propose_request={ .n=0l } } } } ({ { 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000, { 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 }, { 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 }, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, { 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 } }, { 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000, { 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 }, { 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 }, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, { 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 } }, { 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000, { 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 }, { 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 }, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, { 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 } } })
+  16: schedule.pending[0l]={ .kind=/*enum*/PAXOS_UNKNOWN_MESSAGE, .$pad1=0, .from={ .data=((char *)NULL), .length=0ul },
+    .to={ .data=((char *)NULL), .length=0ul },
+    .session_id=0l,
+    .data={ .propose_request={ .n=0l } } } ({ 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000, { 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 }, { 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 }, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, { 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 } })
+  16: schedule.pending[0l].kind=/*enum*/PAXOS_UNKNOWN_MESSAGE (00000000 00000000 00000000 00000000)
+  16: schedule.pending[0l].$pad1=0 (00000000 00000000 00000000 00000000)
+  16: schedule.pending[0l].from={ .data=((char *)NULL), .length=0ul } ({ 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 })
+  16: schedule.pending[0l].from.data=((char *)NULL) (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  16: schedule.pending[0l].from.length=0ul (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  16: schedule.pending[0l].to={ .data=((char *)NULL), .length=0ul } ({ 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 })
+  16: schedule.pending[0l].to.data=((char *)NULL) (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  16: schedule.pending[0l].to.length=0ul (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  16: schedule.pending[0l].session_id=0l (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  16: schedule.pending[0l].data={ .propose_request={ .n=0l } } ({ 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 })
+  16: schedule.pending[0l].data.propose_request={ .n=0l } ({ 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 })
+  16: schedule.pending[0l].data.propose_request.n=0l (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  16: schedule.pending[0l].data.propose_response={ .ok=FALSE, .$pad1=0, .n_p=0l, .n_a=0l, .v_a={ .kind=/*enum*/PAXOS_VALUE_NIL, .$pad1=0, .data={ .text={ .data=((char *)NULL), .length=0ul } } } } ({ 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, { 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000, { 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 } } })
+  16: schedule.pending[0l].data.propose_response.ok=FALSE (00000000)
+  16: schedule.pending[0l].data.propose_response.$pad1=0 (00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  16: schedule.pending[0l].data.propose_response.n_p=0l (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  16: schedule.pending[0l].data.propose_response.n_a=0l (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  16: schedule.pending[0l].data.propose_response.v_a={ .kind=/*enum*/PAXOS_VALUE_NIL, .$pad1=0, .data={ .text={ .data=((char *)NULL), .length=0ul } } } ({ 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000, { 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 } })
+  16: schedule.pending[0l].data.propose_response.v_a.kind=/*enum*/PAXOS_VALUE_NIL (00000000 00000000 00000000 00000000)
+  16: schedule.pending[0l].data.propose_response.v_a.$pad1=0 (00000000 00000000 00000000 00000000)
+  16: schedule.pending[0l].data.propose_response.v_a.data={ .text={ .data=((char *)NULL), .length=0ul } } ({ 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 })
+  16: schedule.pending[0l].data.propose_response.v_a.data.text={ .data=((char *)NULL), .length=0ul } ({ 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 })
+  16: schedule.pending[0l].data.propose_response.v_a.data.text.data=((char *)NULL) (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  16: schedule.pending[0l].data.propose_response.v_a.data.text.length=0ul (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  16: schedule.pending[0l].data.propose_response.v_a.data.integer=0l (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  16: schedule.pending[0l].data.propose_response.v_a.data.boolean=FALSE (00000000)
+  16: schedule.pending[0l].data.accept_request={ .n=0l, .value={ .kind=/*enum*/PAXOS_VALUE_NIL, .$pad1=0, .data={ .text={ .data=((char *)NULL), .length=0ul } } } } ({ 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, { 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000, { 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 } } })
+  16: schedule.pending[0l].data.accept_request.n=0l (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  16: schedule.pending[0l].data.accept_request.value={ .kind=/*enum*/PAXOS_VALUE_NIL, .$pad1=0, .data={ .text={ .data=((char *)NULL), .length=0ul } } } ({ 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000, { 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 } })
+  16: schedule.pending[0l].data.accept_request.value.kind=/*enum*/PAXOS_VALUE_NIL (00000000 00000000 00000000 00000000)
+  16: schedule.pending[0l].data.accept_request.value.$pad1=0 (00000000 00000000 00000000 00000000)
+  16: schedule.pending[0l].data.accept_request.value.data={ .text={ .data=((char *)NULL), .length=0ul } } ({ 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 })
+  16: schedule.pending[0l].data.accept_request.value.data.text={ .data=((char *)NULL), .length=0ul } ({ 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 })
+  16: schedule.pending[0l].data.accept_request.value.data.text.data=((char *)NULL) (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  16: schedule.pending[0l].data.accept_request.value.data.text.length=0ul (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  16: schedule.pending[0l].data.accept_request.value.data.integer=0l (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  16: schedule.pending[0l].data.accept_request.value.data.boolean=FALSE (00000000)
+  16: schedule.pending[0l].data.accept_response={ .ok=FALSE, .$pad1=0, .n_p=0l } ({ 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 })
+  16: schedule.pending[0l].data.accept_response.ok=FALSE (00000000)
+  16: schedule.pending[0l].data.accept_response.$pad1=0 (00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  16: schedule.pending[0l].data.accept_response.n_p=0l (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  16: schedule.pending[0l].data.decide_request={ .value={ .kind=/*enum*/PAXOS_VALUE_NIL, .$pad1=0, .data={ .text={ .data=((char *)NULL), .length=0ul } } } } ({ { 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000, { 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 } } })
+  16: schedule.pending[0l].data.decide_request.value={ .kind=/*enum*/PAXOS_VALUE_NIL, .$pad1=0, .data={ .text={ .data=((char *)NULL), .length=0ul } } } ({ 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000, { 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 } })
+  16: schedule.pending[0l].data.decide_request.value.kind=/*enum*/PAXOS_VALUE_NIL (00000000 00000000 00000000 00000000)
+  16: schedule.pending[0l].data.decide_request.value.$pad1=0 (00000000 00000000 00000000 00000000)
+  16: schedule.pending[0l].data.decide_request.value.data={ .text={ .data=((char *)NULL), .length=0ul } } ({ 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 })
+  16: schedule.pending[0l].data.decide_request.value.data.text={ .data=((char *)NULL), .length=0ul } ({ 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 })
+  16: schedule.pending[0l].data.decide_request.value.data.text.data=((char *)NULL) (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  16: schedule.pending[0l].data.decide_request.value.data.text.length=0ul (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  16: schedule.pending[0l].data.decide_request.value.data.integer=0l (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  16: schedule.pending[0l].data.decide_request.value.data.boolean=FALSE (00000000)
+  16: schedule.pending[0l].data.decide_response={ .ok=FALSE } ({ 00000000 })
+  16: schedule.pending[0l].data.decide_response.ok=FALSE (00000000)
+  16: schedule.pending[1l]={ .kind=/*enum*/PAXOS_UNKNOWN_MESSAGE, .$pad1=0, .from={ .data=((char *)NULL), .length=0ul },
+    .to={ .data=((char *)NULL), .length=0ul },
+    .session_id=0l,
+    .data={ .propose_request={ .n=0l } } } ({ 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000, { 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 }, { 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 }, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, { 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 } })
+  16: schedule.pending[1l].kind=/*enum*/PAXOS_UNKNOWN_MESSAGE (00000000 00000000 00000000 00000000)
+  16: schedule.pending[1l].$pad1=0 (00000000 00000000 00000000 00000000)
+  16: schedule.pending[1l].from={ .data=((char *)NULL), .length=0ul } ({ 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 })
+  16: schedule.pending[1l].from.data=((char *)NULL) (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  16: schedule.pending[1l].from.length=0ul (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  16: schedule.pending[1l].to={ .data=((char *)NULL), .length=0ul } ({ 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 })
+  16: schedule.pending[1l].to.data=((char *)NULL) (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  16: schedule.pending[1l].to.length=0ul (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  16: schedule.pending[1l].session_id=0l (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  16: schedule.pending[1l].data={ .propose_request={ .n=0l } } ({ 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 })
+  16: schedule.pending[1l].data.propose_request={ .n=0l } ({ 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 })
+  16: schedule.pending[1l].data.propose_request.n=0l (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  16: schedule.pending[1l].data.propose_response={ .ok=FALSE, .$pad1=0, .n_p=0l, .n_a=0l, .v_a={ .kind=/*enum*/PAXOS_VALUE_NIL, .$pad1=0, .data={ .text={ .data=((char *)NULL), .length=0ul } } } } ({ 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, { 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000, { 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 } } })
+  16: schedule.pending[1l].data.propose_response.ok=FALSE (00000000)
+  16: schedule.pending[1l].data.propose_response.$pad1=0 (00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  16: schedule.pending[1l].data.propose_response.n_p=0l (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  16: schedule.pending[1l].data.propose_response.n_a=0l (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  16: schedule.pending[1l].data.propose_response.v_a={ .kind=/*enum*/PAXOS_VALUE_NIL, .$pad1=0, .data={ .text={ .data=((char *)NULL), .length=0ul } } } ({ 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000, { 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 } })
+  16: schedule.pending[1l].data.propose_response.v_a.kind=/*enum*/PAXOS_VALUE_NIL (00000000 00000000 00000000 00000000)
+  16: schedule.pending[1l].data.propose_response.v_a.$pad1=0 (00000000 00000000 00000000 00000000)
+  16: schedule.pending[1l].data.propose_response.v_a.data={ .text={ .data=((char *)NULL), .length=0ul } } ({ 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 })
+  16: schedule.pending[1l].data.propose_response.v_a.data.text={ .data=((char *)NULL), .length=0ul } ({ 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 })
+  16: schedule.pending[1l].data.propose_response.v_a.data.text.data=((char *)NULL) (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  16: schedule.pending[1l].data.propose_response.v_a.data.text.length=0ul (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  16: schedule.pending[1l].data.propose_response.v_a.data.integer=0l (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  16: schedule.pending[1l].data.propose_response.v_a.data.boolean=FALSE (00000000)
+  16: schedule.pending[1l].data.accept_request={ .n=0l, .value={ .kind=/*enum*/PAXOS_VALUE_NIL, .$pad1=0, .data={ .text={ .data=((char *)NULL), .length=0ul } } } } ({ 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, { 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000, { 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 } } })
+  16: schedule.pending[1l].data.accept_request.n=0l (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  16: schedule.pending[1l].data.accept_request.value={ .kind=/*enum*/PAXOS_VALUE_NIL, .$pad1=0, .data={ .text={ .data=((char *)NULL), .length=0ul } } } ({ 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000, { 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 } })
+  16: schedule.pending[1l].data.accept_request.value.kind=/*enum*/PAXOS_VALUE_NIL (00000000 00000000 00000000 00000000)
+  16: schedule.pending[1l].data.accept_request.value.$pad1=0 (00000000 00000000 00000000 00000000)
+  16: schedule.pending[1l].data.accept_request.value.data={ .text={ .data=((char *)NULL), .length=0ul } } ({ 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 })
+  16: schedule.pending[1l].data.accept_request.value.data.text={ .data=((char *)NULL), .length=0ul } ({ 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 })
+  16: schedule.pending[1l].data.accept_request.value.data.text.data=((char *)NULL) (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  16: schedule.pending[1l].data.accept_request.value.data.text.length=0ul (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  16: schedule.pending[1l].data.accept_request.value.data.integer=0l (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  16: schedule.pending[1l].data.accept_request.value.data.boolean=FALSE (00000000)
+  16: schedule.pending[1l].data.accept_response={ .ok=FALSE, .$pad1=0, .n_p=0l } ({ 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 })
+  16: schedule.pending[1l].data.accept_response.ok=FALSE (00000000)
+  16: schedule.pending[1l].data.accept_response.$pad1=0 (00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  16: schedule.pending[1l].data.accept_response.n_p=0l (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  16: schedule.pending[1l].data.decide_request={ .value={ .kind=/*enum*/PAXOS_VALUE_NIL, .$pad1=0, .data={ .text={ .data=((char *)NULL), .length=0ul } } } } ({ { 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000, { 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 } } })
+  16: schedule.pending[1l].data.decide_request.value={ .kind=/*enum*/PAXOS_VALUE_NIL, .$pad1=0, .data={ .text={ .data=((char *)NULL), .length=0ul } } } ({ 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000, { 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 } })
+  16: schedule.pending[1l].data.decide_request.value.kind=/*enum*/PAXOS_VALUE_NIL (00000000 00000000 00000000 00000000)
+  16: schedule.pending[1l].data.decide_request.value.$pad1=0 (00000000 00000000 00000000 00000000)
+  16: schedule.pending[1l].data.decide_request.value.data={ .text={ .data=((char *)NULL), .length=0ul } } ({ 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 })
+  16: schedule.pending[1l].data.decide_request.value.data.text={ .data=((char *)NULL), .length=0ul } ({ 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 })
+  16: schedule.pending[1l].data.decide_request.value.data.text.data=((char *)NULL) (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  16: schedule.pending[1l].data.decide_request.value.data.text.length=0ul (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  16: schedule.pending[1l].data.decide_request.value.data.integer=0l (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  16: schedule.pending[1l].data.decide_request.value.data.boolean=FALSE (00000000)
+  16: schedule.pending[1l].data.decide_response={ .ok=FALSE } ({ 00000000 })
+  16: schedule.pending[1l].data.decide_response.ok=FALSE (00000000)
+  16: schedule.pending[2l]={ .kind=/*enum*/PAXOS_UNKNOWN_MESSAGE, .$pad1=0, .from={ .data=((char *)NULL), .length=0ul },
+    .to={ .data=((char *)NULL), .length=0ul },
+    .session_id=0l,
+    .data={ .propose_request={ .n=0l } } } ({ 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000, { 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 }, { 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 }, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, { 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 } })
+  16: schedule.pending[2l].kind=/*enum*/PAXOS_UNKNOWN_MESSAGE (00000000 00000000 00000000 00000000)
+  16: schedule.pending[2l].$pad1=0 (00000000 00000000 00000000 00000000)
+  16: schedule.pending[2l].from={ .data=((char *)NULL), .length=0ul } ({ 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 })
+  16: schedule.pending[2l].from.data=((char *)NULL) (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  16: schedule.pending[2l].from.length=0ul (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  16: schedule.pending[2l].to={ .data=((char *)NULL), .length=0ul } ({ 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 })
+  16: schedule.pending[2l].to.data=((char *)NULL) (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  16: schedule.pending[2l].to.length=0ul (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  16: schedule.pending[2l].session_id=0l (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  16: schedule.pending[2l].data={ .propose_request={ .n=0l } } ({ 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 })
+  16: schedule.pending[2l].data.propose_request={ .n=0l } ({ 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 })
+  16: schedule.pending[2l].data.propose_request.n=0l (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  16: schedule.pending[2l].data.propose_response={ .ok=FALSE, .$pad1=0, .n_p=0l, .n_a=0l, .v_a={ .kind=/*enum*/PAXOS_VALUE_NIL, .$pad1=0, .data={ .text={ .data=((char *)NULL), .length=0ul } } } } ({ 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, { 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000, { 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 } } })
+  16: schedule.pending[2l].data.propose_response.ok=FALSE (00000000)
+  16: schedule.pending[2l].data.propose_response.$pad1=0 (00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  16: schedule.pending[2l].data.propose_response.n_p=0l (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  16: schedule.pending[2l].data.propose_response.n_a=0l (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  16: schedule.pending[2l].data.propose_response.v_a={ .kind=/*enum*/PAXOS_VALUE_NIL, .$pad1=0, .data={ .text={ .data=((char *)NULL), .length=0ul } } } ({ 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000, { 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 } })
+  16: schedule.pending[2l].data.propose_response.v_a.kind=/*enum*/PAXOS_VALUE_NIL (00000000 00000000 00000000 00000000)
+  16: schedule.pending[2l].data.propose_response.v_a.$pad1=0 (00000000 00000000 00000000 00000000)
+  16: schedule.pending[2l].data.propose_response.v_a.data={ .text={ .data=((char *)NULL), .length=0ul } } ({ 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 })
+  16: schedule.pending[2l].data.propose_response.v_a.data.text={ .data=((char *)NULL), .length=0ul } ({ 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 })
+  16: schedule.pending[2l].data.propose_response.v_a.data.text.data=((char *)NULL) (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  16: schedule.pending[2l].data.propose_response.v_a.data.text.length=0ul (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  16: schedule.pending[2l].data.propose_response.v_a.data.integer=0l (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  16: schedule.pending[2l].data.propose_response.v_a.data.boolean=FALSE (00000000)
+  16: schedule.pending[2l].data.accept_request={ .n=0l, .value={ .kind=/*enum*/PAXOS_VALUE_NIL, .$pad1=0, .data={ .text={ .data=((char *)NULL), .length=0ul } } } } ({ 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, { 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000, { 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 } } })
+  16: schedule.pending[2l].data.accept_request.n=0l (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  16: schedule.pending[2l].data.accept_request.value={ .kind=/*enum*/PAXOS_VALUE_NIL, .$pad1=0, .data={ .text={ .data=((char *)NULL), .length=0ul } } } ({ 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000, { 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 } })
+  16: schedule.pending[2l].data.accept_request.value.kind=/*enum*/PAXOS_VALUE_NIL (00000000 00000000 00000000 00000000)
+  16: schedule.pending[2l].data.accept_request.value.$pad1=0 (00000000 00000000 00000000 00000000)
+  16: schedule.pending[2l].data.accept_request.value.data={ .text={ .data=((char *)NULL), .length=0ul } } ({ 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 })
+  16: schedule.pending[2l].data.accept_request.value.data.text={ .data=((char *)NULL), .length=0ul } ({ 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 })
+  16: schedule.pending[2l].data.accept_request.value.data.text.data=((char *)NULL) (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  16: schedule.pending[2l].data.accept_request.value.data.text.length=0ul (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  16: schedule.pending[2l].data.accept_request.value.data.integer=0l (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  16: schedule.pending[2l].data.accept_request.value.data.boolean=FALSE (00000000)
+  16: schedule.pending[2l].data.accept_response={ .ok=FALSE, .$pad1=0, .n_p=0l } ({ 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 })
+  16: schedule.pending[2l].data.accept_response.ok=FALSE (00000000)
+  16: schedule.pending[2l].data.accept_response.$pad1=0 (00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  16: schedule.pending[2l].data.accept_response.n_p=0l (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  16: schedule.pending[2l].data.decide_request={ .value={ .kind=/*enum*/PAXOS_VALUE_NIL, .$pad1=0, .data={ .text={ .data=((char *)NULL), .length=0ul } } } } ({ { 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000, { 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 } } })
+  16: schedule.pending[2l].data.decide_request.value={ .kind=/*enum*/PAXOS_VALUE_NIL, .$pad1=0, .data={ .text={ .data=((char *)NULL), .length=0ul } } } ({ 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000, { 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 } })
+  16: schedule.pending[2l].data.decide_request.value.kind=/*enum*/PAXOS_VALUE_NIL (00000000 00000000 00000000 00000000)
+  16: schedule.pending[2l].data.decide_request.value.$pad1=0 (00000000 00000000 00000000 00000000)
+  16: schedule.pending[2l].data.decide_request.value.data={ .text={ .data=((char *)NULL), .length=0ul } } ({ 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 })
+  16: schedule.pending[2l].data.decide_request.value.data.text={ .data=((char *)NULL), .length=0ul } ({ 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 })
+  16: schedule.pending[2l].data.decide_request.value.data.text.data=((char *)NULL) (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  16: schedule.pending[2l].data.decide_request.value.data.text.length=0ul (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  16: schedule.pending[2l].data.decide_request.value.data.integer=0l (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  16: schedule.pending[2l].data.decide_request.value.data.boolean=FALSE (00000000)
+  16: schedule.pending[2l].data.decide_response={ .ok=FALSE } ({ 00000000 })
+  16: schedule.pending[2l].data.decide_response.ok=FALSE (00000000)
+  16: schedule.pending_count=0ul (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  16: schedule.steps=0ul (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  17: i=0ul (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+
+↳ verify/cbmc/sched_small/schedule.c:18 proposal_value(/*enum*/PAXOS_EVENT_PROPOSE_V1)
+
+↳ verify/cbmc/sched_small/schedule.c:11 paxos_text("v1")
+
+↳ c1/paxos.c:15 strlen("v1")
+  17: len=0ul (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  18: len=1ul (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000001)
+  18: len=2ul (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000010)
+  19: goto_symex$$return_value$$strlen=2ul (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000010)
+↵
+  15: return_value_strlen=2ul (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000010)
+  15: goto_symex$$return_value$$paxos_text.data="v1" (00000000 00000110 00000000 00000000 00000000 00000000 00000000 00000000)
+  15: goto_symex$$return_value$$paxos_text.length=2ul (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000010)
+↵
+  11: return_value_paxos_text.data="v1" (00000000 00000110 00000000 00000000 00000000 00000000 00000000 00000000)
+  11: return_value_paxos_text.length=2ul (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000010)
+
+↳ verify/cbmc/sched_small/schedule.c:11 paxos_string({ .data="v1", .length=2ul })
+  25: goto_symex$$return_value$$paxos_string.kind=/*enum*/PAXOS_VALUE_STRING (00000000 00000000 00000000 00000001)
+  25: goto_symex$$return_value$$paxos_string.$pad1=0 (00000000 00000000 00000000 00000000)
+  25: goto_symex$$return_value$$paxos_string.data={ .text={ .data="v1", .length=2ul } } ({ 00000000 00000110 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000010 })
+  25: goto_symex$$return_value$$paxos_string.data.text={ .data="v1", .length=2ul } ({ 00000000 00000110 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000010 })
+  25: goto_symex$$return_value$$paxos_string.data.text.data="v1" (00000000 00000110 00000000 00000000 00000000 00000000 00000000 00000000)
+  25: goto_symex$$return_value$$paxos_string.data.text.length=2ul (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000010)
+  25: goto_symex$$return_value$$paxos_string.data.integer=1688849860263936l (00000000 00000110 00000000 00000000 00000000 00000000 00000000 00000000)
+  25: goto_symex$$return_value$$paxos_string.data.boolean=FALSE (00000000)
+↵
+  11: return_value_paxos_string.kind=/*enum*/PAXOS_VALUE_STRING (00000000 00000000 00000000 00000001)
+  11: return_value_paxos_string.$pad1=0 (00000000 00000000 00000000 00000000)
+  11: return_value_paxos_string.data={ .text={ .data="v1", .length=2ul } } ({ 00000000 00000110 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000010 })
+  11: return_value_paxos_string.data.text={ .data="v1", .length=2ul } ({ 00000000 00000110 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000010 })
+  11: return_value_paxos_string.data.text.data="v1" (00000000 00000110 00000000 00000000 00000000 00000000 00000000 00000000)
+  11: return_value_paxos_string.data.text.length=2ul (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000010)
+  11: return_value_paxos_string.data.integer=1688849860263936l (00000000 00000110 00000000 00000000 00000000 00000000 00000000 00000000)
+  11: return_value_paxos_string.data.boolean=FALSE (00000000)
+  11: goto_symex$$return_value$$proposal_value.kind=/*enum*/PAXOS_VALUE_STRING (00000000 00000000 00000000 00000001)
+  11: goto_symex$$return_value$$proposal_value.$pad1=0 (00000000 00000000 00000000 00000000)
+  11: goto_symex$$return_value$$proposal_value.data={ .text={ .data="v1", .length=2ul } } ({ 00000000 00000110 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000010 })
+  11: goto_symex$$return_value$$proposal_value.data.text={ .data="v1", .length=2ul } ({ 00000000 00000110 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000010 })
+  11: goto_symex$$return_value$$proposal_value.data.text.data="v1" (00000000 00000110 00000000 00000000 00000000 00000000 00000000 00000000)
+  11: goto_symex$$return_value$$proposal_value.data.text.length=2ul (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000010)
+  11: goto_symex$$return_value$$proposal_value.data.integer=1688849860263936l (00000000 00000110 00000000 00000000 00000000 00000000 00000000 00000000)
+  11: goto_symex$$return_value$$proposal_value.data.boolean=FALSE (00000000)
+↵
+  18: return_value_proposal_value.kind=/*enum*/PAXOS_VALUE_STRING (00000000 00000000 00000000 00000001)
+  18: return_value_proposal_value.$pad1=0 (00000000 00000000 00000000 00000000)
+  18: return_value_proposal_value.data={ .text={ .data="v1", .length=2ul } } ({ 00000000 00000110 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000010 })
+  18: return_value_proposal_value.data.text={ .data="v1", .length=2ul } ({ 00000000 00000110 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000010 })
+  18: return_value_proposal_value.data.text.data="v1" (00000000 00000110 00000000 00000000 00000000 00000000 00000000 00000000)
+  18: return_value_proposal_value.data.text.length=2ul (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000010)
+  18: return_value_proposal_value.data.integer=1688849860263936l (00000000 00000110 00000000 00000000 00000000 00000000 00000000 00000000)
+  18: return_value_proposal_value.data.boolean=FALSE (00000000)
+  18: tmp_if_expr.kind=/*enum*/PAXOS_VALUE_STRING (00000000 00000000 00000000 00000001)
+  18: tmp_if_expr.$pad1=0 (00000000 00000000 00000000 00000000)
+  18: tmp_if_expr.data={ .text={ .data="v1", .length=2ul } } ({ 00000000 00000110 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000010 })
+  18: tmp_if_expr.data.text={ .data="v1", .length=2ul } ({ 00000000 00000110 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000010 })
+  18: tmp_if_expr.data.text.data="v1" (00000000 00000110 00000000 00000000 00000000 00000000 00000000 00000000)
+  18: tmp_if_expr.data.text.length=2ul (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000010)
+  18: tmp_if_expr.data.integer=1688849860263936l (00000000 00000110 00000000 00000000 00000000 00000000 00000000 00000000)
+  18: tmp_if_expr.data.boolean=FALSE (00000000)
+  18: initial.kind=/*enum*/PAXOS_VALUE_STRING (00000000 00000000 00000000 00000001)
+  18: initial.$pad1=0 (00000000 00000000 00000000 00000000)
+  18: initial.data={ .text={ .data="v1", .length=2ul } } ({ 00000000 00000110 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000010 })
+  18: initial.data.text={ .data="v1", .length=2ul } ({ 00000000 00000110 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000010 })
+  18: initial.data.text.data="v1" (00000000 00000110 00000000 00000000 00000000 00000000 00000000 00000000)
+  18: initial.data.text.length=2ul (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000010)
+  18: initial.data.integer=1688849860263936l (00000000 00000110 00000000 00000000 00000000 00000000 00000000 00000000)
+  18: initial.data.boolean=FALSE (00000000)
+
+↳ verify/cbmc/sched_small/schedule.c:19 paxos_new_server(schedule!0@1.nodes, peers, 3ul, 0l, { .kind=/*enum*/PAXOS_VALUE_STRING, .$pad1=0, .data={ .text={ .data="v1", .length=2ul } } })
+  19: proposed_value.data.text={ .data="v1", .length=2ul } ({ 00000000 00000110 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000010 })
+  19: proposed_value.data.text.data="v1" (00000000 00000110 00000000 00000000 00000000 00000000 00000000 00000000)
+  19: proposed_value.data.text.length=2ul (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000010)
+  19: proposed_value.data.integer=1688849860263936l (00000000 00000110 00000000 00000000 00000000 00000000 00000000 00000000)
+  19: proposed_value.data.boolean=FALSE (00000000)
+  77: schedule.nodes[0l].response.items=((PaxosMessage *)NULL) (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  77: schedule.nodes[0l].response.count=0ul (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  77: schedule.nodes[0l].attribute.peers=((const PaxosAddress *)NULL) (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  77: schedule.nodes[0l].attribute.peer_count=0ul (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  77: schedule.nodes[0l].attribute.me=0l (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  77: schedule.nodes[0l].attribute.n_p=0l (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  77: schedule.nodes[0l].attribute.n_a=0l (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  77: schedule.nodes[0l].attribute.v_a.kind=/*enum*/PAXOS_VALUE_NIL (00000000 00000000 00000000 00000000)
+  77: schedule.nodes[0l].attribute.v_a.$pad1=0 (00000000 00000000 00000000 00000000)
+  77: schedule.nodes[0l].attribute.v_a.data={ .text={ .data=((char *)NULL), .length=0ul } } ({ 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 })
+  77: schedule.nodes[0l].attribute.v_a.data.text={ .data=((char *)NULL), .length=0ul } ({ 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 })
+  77: schedule.nodes[0l].attribute.v_a.data.text.data=((char *)NULL) (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  77: schedule.nodes[0l].attribute.v_a.data.text.length=0ul (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  77: schedule.nodes[0l].attribute.v_a.data.integer=0l (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  77: schedule.nodes[0l].attribute.v_a.data.boolean=FALSE (00000000)
+  77: schedule.nodes[0l].attribute.agreed_value.kind=/*enum*/PAXOS_VALUE_NIL (00000000 00000000 00000000 00000000)
+  77: schedule.nodes[0l].attribute.agreed_value.$pad1=0 (00000000 00000000 00000000 00000000)
+  77: schedule.nodes[0l].attribute.agreed_value.data={ .text={ .data=((char *)NULL), .length=0ul } } ({ 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 })
+  77: schedule.nodes[0l].attribute.agreed_value.data.text={ .data=((char *)NULL), .length=0ul } ({ 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 })
+  77: schedule.nodes[0l].attribute.agreed_value.data.text.data=((char *)NULL) (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  77: schedule.nodes[0l].attribute.agreed_value.data.text.length=0ul (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  77: schedule.nodes[0l].attribute.agreed_value.data.integer=0l (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  77: schedule.nodes[0l].attribute.agreed_value.data.boolean=FALSE (00000000)
+  77: schedule.nodes[0l].attribute.proposer.n=0l (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  77: schedule.nodes[0l].attribute.proposer.phase=/*enum*/PAXOS_PHASE_NONE (00000000 00000000 00000000 00000000)
+  77: schedule.nodes[0l].attribute.proposer.$pad2=0 (00000000 00000000 00000000 00000000)
+  77: schedule.nodes[0l].attribute.proposer.n_a_max=0l (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  77: schedule.nodes[0l].attribute.proposer.value.kind=/*enum*/PAXOS_VALUE_NIL (00000000 00000000 00000000 00000000)
+  77: schedule.nodes[0l].attribute.proposer.value.$pad1=0 (00000000 00000000 00000000 00000000)
+  77: schedule.nodes[0l].attribute.proposer.value.data={ .text={ .data=((char *)NULL), .length=0ul } } ({ 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 })
+  77: schedule.nodes[0l].attribute.proposer.value.data.text={ .data=((char *)NULL), .length=0ul } ({ 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 })
+  77: schedule.nodes[0l].attribute.proposer.value.data.text.data=((char *)NULL) (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  77: schedule.nodes[0l].attribute.proposer.value.data.text.length=0ul (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  77: schedule.nodes[0l].attribute.proposer.value.data.integer=0l (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  77: schedule.nodes[0l].attribute.proposer.value.data.boolean=FALSE (00000000)
+  77: schedule.nodes[0l].attribute.proposer.success_count=0l (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  77: schedule.nodes[0l].attribute.proposer.response_count=0l (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  77: schedule.nodes[0l].attribute.proposer.responses=((_Bool *)NULL) (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  77: schedule.nodes[0l].attribute.proposer.responses_count=0ul (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  77: schedule.nodes[0l].attribute.proposer.session_id=0l (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  77: schedule.nodes[0l].attribute.proposer.initial_value.kind=/*enum*/PAXOS_VALUE_NIL (00000000 00000000 00000000 00000000)
+  77: schedule.nodes[0l].attribute.proposer.initial_value.$pad1=0 (00000000 00000000 00000000 00000000)
+  77: schedule.nodes[0l].attribute.proposer.initial_value.data={ .text={ .data=((char *)NULL), .length=0ul } } ({ 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 })
+  77: schedule.nodes[0l].attribute.proposer.initial_value.data.text={ .data=((char *)NULL), .length=0ul } ({ 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 })
+  77: schedule.nodes[0l].attribute.proposer.initial_value.data.text.data=((char *)NULL) (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  77: schedule.nodes[0l].attribute.proposer.initial_value.data.text.length=0ul (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  77: schedule.nodes[0l].attribute.proposer.initial_value.data.integer=0l (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  77: schedule.nodes[0l].attribute.proposer.initial_value.data.boolean=FALSE (00000000)
+  77: schedule.nodes[0l].attribute.timeout=((const PaxosTimeoutTimer *)NULL) (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+
+↳ c1/paxos.c:81 new_responses(3ul)
+
+↳ c1/paxos.c:71 calloc(3ul, 1ul)
+  14: tmp_overflow_result={ .value=3ul, .overflow-*=FALSE } ({ 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000011, 0 })
+  14: tmp_overflow_result.value=3ul (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000011)
+  14: tmp_overflow_result.overflow-*=FALSE (0)
+  14: alloc_size=3ul (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000011)
+  19: return_value___VERIFIER_nondet___CPROVER_bool=FALSE (0)
+  19: should_malloc_fail=FALSE (0)
+  45: dynamic_object={ 0, 0, 0 } ({ 00000000, 00000000, 00000000 })
+  45: dynamic_object[0l]=0 (00000000)
+  45: dynamic_object[1l]=0 (00000000)
+  45: dynamic_object[2l]=0 (00000000)
+  45: malloc_value=(const void *)dynamic_object (00000000 00001001 00000000 00000000 00000000 00000000 00000000 00000000)
+  45: malloc_res=(const void *)dynamic_object (00000000 00001001 00000000 00000000 00000000 00000000 00000000 00000000)
+  48: return_value___VERIFIER_nondet___CPROVER_bool$1=FALSE (0)
+  48: record_malloc=FALSE (0)
+  49: __CPROVER_malloc_is_new_array=FALSE (0)
+  53: return_value___VERIFIER_nondet___CPROVER_bool$2=FALSE (0)
+  53: record_may_leak=FALSE (0)
+  54: __CPROVER_memory_leak=NULL (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  62: goto_symex$$return_value$$calloc=(const void *)dynamic_object (00000000 00001001 00000000 00000000 00000000 00000000 00000000 00000000)
+  62: __CPROVER_dead_object=(const void *)&alloc_size!0@1 (00000000 00001000 00000000 00000000 00000000 00000000 00000000 00000000)
+↵
+  71: return_value_calloc=(const void *)dynamic_object (00000000 00001001 00000000 00000000 00000000 00000000 00000000 00000000)
+  71: goto_symex$$return_value$$new_responses=(_Bool *)dynamic_object (00000000 00001001 00000000 00000000 00000000 00000000 00000000 00000000)
+↵
+  81: return_value_new_responses=(_Bool *)dynamic_object (00000000 00001001 00000000 00000000 00000000 00000000 00000000 00000000)
+  81: responses=(_Bool *)dynamic_object (00000000 00001001 00000000 00000000 00000000 00000000 00000000 00000000)
+  85: schedule.nodes[0l].attribute.peers=peers (00000000 00000111 00000000 00000000 00000000 00000000 00000000 00000000)
+  86: schedule.nodes[0l].attribute.peer_count=3ul (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000011)
+  87: schedule.nodes[0l].attribute.me=0l (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  88: schedule.nodes[0l].attribute.proposer.responses=(_Bool *)dynamic_object (00000000 00001001 00000000 00000000 00000000 00000000 00000000 00000000)
+  89: schedule.nodes[0l].attribute.proposer.responses_count=3ul (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000011)
+  90: schedule.nodes[0l].attribute.proposer.initial_value.kind=/*enum*/PAXOS_VALUE_STRING (00000000 00000000 00000000 00000001)
+  90: schedule.nodes[0l].attribute.proposer.initial_value.$pad1=0 (00000000 00000000 00000000 00000000)
+  90: schedule.nodes[0l].attribute.proposer.initial_value.data={ .text={ .data="v1", .length=2ul } } ({ 00000000 00000110 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000010 })
+  90: schedule.nodes[0l].attribute.proposer.initial_value.data.text={ .data="v1", .length=2ul } ({ 00000000 00000110 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000010 })
+  90: schedule.nodes[0l].attribute.proposer.initial_value.data.text.data="v1" (00000000 00000110 00000000 00000000 00000000 00000000 00000000 00000000)
+  90: schedule.nodes[0l].attribute.proposer.initial_value.data.text.length=2ul (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000010)
+  90: schedule.nodes[0l].attribute.proposer.initial_value.data.integer=1688849860263936l (00000000 00000110 00000000 00000000 00000000 00000000 00000000 00000000)
+  90: schedule.nodes[0l].attribute.proposer.initial_value.data.boolean=FALSE (00000000)
+  91: schedule.nodes[0l].attribute.timeout=&timeout_timer (00000000 00001010 00000000 00000000 00000000 00000000 00000000 00000000)
+  92: goto_symex$$return_value$$paxos_new_server=/*enum*/PAXOS_OK (00000000 00000000 00000000 00000000)
+↵
+  19: return_value_paxos_new_server=/*enum*/PAXOS_OK (00000000 00000000 00000000 00000000)
+  19: status=/*enum*/PAXOS_OK (00000000 00000000 00000000 00000000)
+  17: i=1ul (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000001)
+
+↳ verify/cbmc/sched_small/schedule.c:18 paxos_nil()
+  20: goto_symex$$return_value$$paxos_nil.kind=/*enum*/PAXOS_VALUE_NIL (00000000 00000000 00000000 00000000)
+  20: goto_symex$$return_value$$paxos_nil.$pad1=0 (00000000 00000000 00000000 00000000)
+  20: goto_symex$$return_value$$paxos_nil.data={ .text={ .data=((char *)NULL), .length=0ul } } ({ 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 })
+  20: goto_symex$$return_value$$paxos_nil.data.text={ .data=((char *)NULL), .length=0ul } ({ 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 })
+  20: goto_symex$$return_value$$paxos_nil.data.text.data=((char *)NULL) (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  20: goto_symex$$return_value$$paxos_nil.data.text.length=0ul (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  20: goto_symex$$return_value$$paxos_nil.data.integer=0l (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  20: goto_symex$$return_value$$paxos_nil.data.boolean=FALSE (00000000)
+↵
+  18: return_value_paxos_nil.kind=/*enum*/PAXOS_VALUE_NIL (00000000 00000000 00000000 00000000)
+  18: return_value_paxos_nil.$pad1=0 (00000000 00000000 00000000 00000000)
+  18: return_value_paxos_nil.data={ .text={ .data=((char *)NULL), .length=0ul } } ({ 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 })
+  18: return_value_paxos_nil.data.text={ .data=((char *)NULL), .length=0ul } ({ 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 })
+  18: return_value_paxos_nil.data.text.data=((char *)NULL) (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  18: return_value_paxos_nil.data.text.length=0ul (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  18: return_value_paxos_nil.data.integer=0l (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  18: return_value_paxos_nil.data.boolean=FALSE (00000000)
+  18: tmp_if_expr.kind=/*enum*/PAXOS_VALUE_NIL (00000000 00000000 00000000 00000000)
+  18: tmp_if_expr.$pad1=0 (00000000 00000000 00000000 00000000)
+  18: tmp_if_expr.data={ .text={ .data=((char *)NULL), .length=0ul } } ({ 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 })
+  18: tmp_if_expr.data.text={ .data=((char *)NULL), .length=0ul } ({ 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 })
+  18: tmp_if_expr.data.text.data=((char *)NULL) (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  18: tmp_if_expr.data.text.length=0ul (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  18: tmp_if_expr.data.integer=0l (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  18: tmp_if_expr.data.boolean=FALSE (00000000)
+  18: initial.kind=/*enum*/PAXOS_VALUE_NIL (00000000 00000000 00000000 00000000)
+  18: initial.$pad1=0 (00000000 00000000 00000000 00000000)
+  18: initial.data={ .text={ .data=((char *)NULL), .length=0ul } } ({ 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 })
+  18: initial.data.text={ .data=((char *)NULL), .length=0ul } ({ 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 })
+  18: initial.data.text.data=((char *)NULL) (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  18: initial.data.text.length=0ul (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  18: initial.data.integer=0l (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  18: initial.data.boolean=FALSE (00000000)
+
+↳ verify/cbmc/sched_small/schedule.c:19 paxos_new_server(schedule!0@1.nodes + 1l, peers, 3ul, 1l, { .kind=/*enum*/PAXOS_VALUE_NIL, .$pad1=0, .data={ .text={ .data=((char *)NULL), .length=0ul } } })
+  19: proposed_value.data.text={ .data=((char *)NULL), .length=0ul } ({ 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 })
+  19: proposed_value.data.text.data=((char *)NULL) (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  19: proposed_value.data.text.length=0ul (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  19: proposed_value.data.integer=0l (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  19: proposed_value.data.boolean=FALSE (00000000)
+  77: schedule.nodes[1l].response.items=((PaxosMessage *)NULL) (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  77: schedule.nodes[1l].response.count=0ul (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  77: schedule.nodes[1l].attribute.peers=((const PaxosAddress *)NULL) (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  77: schedule.nodes[1l].attribute.peer_count=0ul (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  77: schedule.nodes[1l].attribute.me=0l (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  77: schedule.nodes[1l].attribute.n_p=0l (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  77: schedule.nodes[1l].attribute.n_a=0l (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  77: schedule.nodes[1l].attribute.v_a.kind=/*enum*/PAXOS_VALUE_NIL (00000000 00000000 00000000 00000000)
+  77: schedule.nodes[1l].attribute.v_a.$pad1=0 (00000000 00000000 00000000 00000000)
+  77: schedule.nodes[1l].attribute.v_a.data={ .text={ .data=((char *)NULL), .length=0ul } } ({ 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 })
+  77: schedule.nodes[1l].attribute.v_a.data.text={ .data=((char *)NULL), .length=0ul } ({ 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 })
+  77: schedule.nodes[1l].attribute.v_a.data.text.data=((char *)NULL) (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  77: schedule.nodes[1l].attribute.v_a.data.text.length=0ul (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  77: schedule.nodes[1l].attribute.v_a.data.integer=0l (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  77: schedule.nodes[1l].attribute.v_a.data.boolean=FALSE (00000000)
+  77: schedule.nodes[1l].attribute.agreed_value.kind=/*enum*/PAXOS_VALUE_NIL (00000000 00000000 00000000 00000000)
+  77: schedule.nodes[1l].attribute.agreed_value.$pad1=0 (00000000 00000000 00000000 00000000)
+  77: schedule.nodes[1l].attribute.agreed_value.data={ .text={ .data=((char *)NULL), .length=0ul } } ({ 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 })
+  77: schedule.nodes[1l].attribute.agreed_value.data.text={ .data=((char *)NULL), .length=0ul } ({ 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 })
+  77: schedule.nodes[1l].attribute.agreed_value.data.text.data=((char *)NULL) (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  77: schedule.nodes[1l].attribute.agreed_value.data.text.length=0ul (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  77: schedule.nodes[1l].attribute.agreed_value.data.integer=0l (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  77: schedule.nodes[1l].attribute.agreed_value.data.boolean=FALSE (00000000)
+  77: schedule.nodes[1l].attribute.proposer.n=0l (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  77: schedule.nodes[1l].attribute.proposer.phase=/*enum*/PAXOS_PHASE_NONE (00000000 00000000 00000000 00000000)
+  77: schedule.nodes[1l].attribute.proposer.$pad2=0 (00000000 00000000 00000000 00000000)
+  77: schedule.nodes[1l].attribute.proposer.n_a_max=0l (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  77: schedule.nodes[1l].attribute.proposer.value.kind=/*enum*/PAXOS_VALUE_NIL (00000000 00000000 00000000 00000000)
+  77: schedule.nodes[1l].attribute.proposer.value.$pad1=0 (00000000 00000000 00000000 00000000)
+  77: schedule.nodes[1l].attribute.proposer.value.data={ .text={ .data=((char *)NULL), .length=0ul } } ({ 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 })
+  77: schedule.nodes[1l].attribute.proposer.value.data.text={ .data=((char *)NULL), .length=0ul } ({ 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 })
+  77: schedule.nodes[1l].attribute.proposer.value.data.text.data=((char *)NULL) (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  77: schedule.nodes[1l].attribute.proposer.value.data.text.length=0ul (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  77: schedule.nodes[1l].attribute.proposer.value.data.integer=0l (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  77: schedule.nodes[1l].attribute.proposer.value.data.boolean=FALSE (00000000)
+  77: schedule.nodes[1l].attribute.proposer.success_count=0l (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  77: schedule.nodes[1l].attribute.proposer.response_count=0l (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  77: schedule.nodes[1l].attribute.proposer.responses=((_Bool *)NULL) (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  77: schedule.nodes[1l].attribute.proposer.responses_count=0ul (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  77: schedule.nodes[1l].attribute.proposer.session_id=0l (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  77: schedule.nodes[1l].attribute.proposer.initial_value.kind=/*enum*/PAXOS_VALUE_NIL (00000000 00000000 00000000 00000000)
+  77: schedule.nodes[1l].attribute.proposer.initial_value.$pad1=0 (00000000 00000000 00000000 00000000)
+  77: schedule.nodes[1l].attribute.proposer.initial_value.data={ .text={ .data=((char *)NULL), .length=0ul } } ({ 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 })
+  77: schedule.nodes[1l].attribute.proposer.initial_value.data.text={ .data=((char *)NULL), .length=0ul } ({ 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 })
+  77: schedule.nodes[1l].attribute.proposer.initial_value.data.text.data=((char *)NULL) (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  77: schedule.nodes[1l].attribute.proposer.initial_value.data.text.length=0ul (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  77: schedule.nodes[1l].attribute.proposer.initial_value.data.integer=0l (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  77: schedule.nodes[1l].attribute.proposer.initial_value.data.boolean=FALSE (00000000)
+  77: schedule.nodes[1l].attribute.timeout=((const PaxosTimeoutTimer *)NULL) (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+
+↳ c1/paxos.c:81 new_responses(3ul)
+
+↳ c1/paxos.c:71 calloc(3ul, 1ul)
+  14: tmp_overflow_result={ .value=3ul, .overflow-*=FALSE } ({ 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000011, 0 })
+  14: tmp_overflow_result.value=3ul (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000011)
+  14: tmp_overflow_result.overflow-*=FALSE (0)
+  14: alloc_size=3ul (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000011)
+  19: return_value___VERIFIER_nondet___CPROVER_bool=FALSE (0)
+  19: should_malloc_fail=FALSE (0)
+  45: dynamic_object$0={ 0, 0, 0 } ({ 00000000, 00000000, 00000000 })
+  45: dynamic_object$0[0l]=0 (00000000)
+  45: dynamic_object$0[1l]=0 (00000000)
+  45: dynamic_object$0[2l]=0 (00000000)
+  45: malloc_value=(const void *)dynamic_object$0 (00000000 00001100 00000000 00000000 00000000 00000000 00000000 00000000)
+  45: malloc_res=(const void *)dynamic_object$0 (00000000 00001100 00000000 00000000 00000000 00000000 00000000 00000000)
+  48: return_value___VERIFIER_nondet___CPROVER_bool$1=FALSE (0)
+  48: record_malloc=FALSE (0)
+  49: __CPROVER_malloc_is_new_array=FALSE (0)
+  53: return_value___VERIFIER_nondet___CPROVER_bool$2=TRUE (1)
+  53: record_may_leak=TRUE (1)
+  54: __CPROVER_memory_leak=(const void *)dynamic_object$0 (00000000 00001100 00000000 00000000 00000000 00000000 00000000 00000000)
+  62: goto_symex$$return_value$$calloc=(const void *)dynamic_object$0 (00000000 00001100 00000000 00000000 00000000 00000000 00000000 00000000)
+  62: __CPROVER_dead_object=(const void *)&alloc_size!0@1 (00000000 00001000 00000000 00000000 00000000 00000000 00000000 00000000)
+↵
+  71: return_value_calloc=(const void *)dynamic_object$0 (00000000 00001100 00000000 00000000 00000000 00000000 00000000 00000000)
+  71: goto_symex$$return_value$$new_responses=(_Bool *)dynamic_object$0 (00000000 00001100 00000000 00000000 00000000 00000000 00000000 00000000)
+↵
+  81: return_value_new_responses=(_Bool *)dynamic_object$0 (00000000 00001100 00000000 00000000 00000000 00000000 00000000 00000000)
+  81: responses=(_Bool *)dynamic_object$0 (00000000 00001100 00000000 00000000 00000000 00000000 00000000 00000000)
+  85: schedule.nodes[1l].attribute.peers=peers (00000000 00000111 00000000 00000000 00000000 00000000 00000000 00000000)
+  86: schedule.nodes[1l].attribute.peer_count=3ul (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000011)
+  87: schedule.nodes[1l].attribute.me=1l (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000001)
+  88: schedule.nodes[1l].attribute.proposer.responses=(_Bool *)dynamic_object$0 (00000000 00001100 00000000 00000000 00000000 00000000 00000000 00000000)
+  89: schedule.nodes[1l].attribute.proposer.responses_count=3ul (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000011)
+  90: schedule.nodes[1l].attribute.proposer.initial_value.kind=/*enum*/PAXOS_VALUE_NIL (00000000 00000000 00000000 00000000)
+  90: schedule.nodes[1l].attribute.proposer.initial_value.$pad1=0 (00000000 00000000 00000000 00000000)
+  90: schedule.nodes[1l].attribute.proposer.initial_value.data={ .text={ .data=((char *)NULL), .length=0ul } } ({ 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 })
+  90: schedule.nodes[1l].attribute.proposer.initial_value.data.text={ .data=((char *)NULL), .length=0ul } ({ 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 })
+  90: schedule.nodes[1l].attribute.proposer.initial_value.data.text.data=((char *)NULL) (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  90: schedule.nodes[1l].attribute.proposer.initial_value.data.text.length=0ul (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  90: schedule.nodes[1l].attribute.proposer.initial_value.data.integer=0l (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  90: schedule.nodes[1l].attribute.proposer.initial_value.data.boolean=FALSE (00000000)
+  91: schedule.nodes[1l].attribute.timeout=&timeout_timer (00000000 00001010 00000000 00000000 00000000 00000000 00000000 00000000)
+  92: goto_symex$$return_value$$paxos_new_server=/*enum*/PAXOS_OK (00000000 00000000 00000000 00000000)
+↵
+  19: return_value_paxos_new_server=/*enum*/PAXOS_OK (00000000 00000000 00000000 00000000)
+  19: status=/*enum*/PAXOS_OK (00000000 00000000 00000000 00000000)
+  17: i=2ul (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000010)
+
+↳ verify/cbmc/sched_small/schedule.c:18 paxos_nil()
+  20: goto_symex$$return_value$$paxos_nil.kind=/*enum*/PAXOS_VALUE_NIL (00000000 00000000 00000000 00000000)
+  20: goto_symex$$return_value$$paxos_nil.$pad1=0 (00000000 00000000 00000000 00000000)
+  20: goto_symex$$return_value$$paxos_nil.data={ .text={ .data=((char *)NULL), .length=0ul } } ({ 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 })
+  20: goto_symex$$return_value$$paxos_nil.data.text={ .data=((char *)NULL), .length=0ul } ({ 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 })
+  20: goto_symex$$return_value$$paxos_nil.data.text.data=((char *)NULL) (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  20: goto_symex$$return_value$$paxos_nil.data.text.length=0ul (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  20: goto_symex$$return_value$$paxos_nil.data.integer=0l (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  20: goto_symex$$return_value$$paxos_nil.data.boolean=FALSE (00000000)
+↵
+  18: return_value_paxos_nil.kind=/*enum*/PAXOS_VALUE_NIL (00000000 00000000 00000000 00000000)
+  18: return_value_paxos_nil.$pad1=0 (00000000 00000000 00000000 00000000)
+  18: return_value_paxos_nil.data={ .text={ .data=((char *)NULL), .length=0ul } } ({ 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 })
+  18: return_value_paxos_nil.data.text={ .data=((char *)NULL), .length=0ul } ({ 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 })
+  18: return_value_paxos_nil.data.text.data=((char *)NULL) (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  18: return_value_paxos_nil.data.text.length=0ul (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  18: return_value_paxos_nil.data.integer=0l (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  18: return_value_paxos_nil.data.boolean=FALSE (00000000)
+  18: tmp_if_expr.kind=/*enum*/PAXOS_VALUE_NIL (00000000 00000000 00000000 00000000)
+  18: tmp_if_expr.$pad1=0 (00000000 00000000 00000000 00000000)
+  18: tmp_if_expr.data={ .text={ .data=((char *)NULL), .length=0ul } } ({ 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 })
+  18: tmp_if_expr.data.text={ .data=((char *)NULL), .length=0ul } ({ 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 })
+  18: tmp_if_expr.data.text.data=((char *)NULL) (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  18: tmp_if_expr.data.text.length=0ul (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  18: tmp_if_expr.data.integer=0l (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  18: tmp_if_expr.data.boolean=FALSE (00000000)
+  18: initial.kind=/*enum*/PAXOS_VALUE_NIL (00000000 00000000 00000000 00000000)
+  18: initial.$pad1=0 (00000000 00000000 00000000 00000000)
+  18: initial.data={ .text={ .data=((char *)NULL), .length=0ul } } ({ 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 })
+  18: initial.data.text={ .data=((char *)NULL), .length=0ul } ({ 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 })
+  18: initial.data.text.data=((char *)NULL) (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  18: initial.data.text.length=0ul (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  18: initial.data.integer=0l (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  18: initial.data.boolean=FALSE (00000000)
+
+↳ verify/cbmc/sched_small/schedule.c:19 paxos_new_server(schedule!0@1.nodes + 2l, peers, 3ul, 2l, { .kind=/*enum*/PAXOS_VALUE_NIL, .$pad1=0, .data={ .text={ .data=((char *)NULL), .length=0ul } } })
+  19: proposed_value.data.text={ .data=((char *)NULL), .length=0ul } ({ 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 })
+  19: proposed_value.data.text.data=((char *)NULL) (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  19: proposed_value.data.text.length=0ul (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  19: proposed_value.data.integer=0l (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  19: proposed_value.data.boolean=FALSE (00000000)
+  77: schedule.nodes[2l].response.items=((PaxosMessage *)NULL) (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  77: schedule.nodes[2l].response.count=0ul (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  77: schedule.nodes[2l].attribute.peers=((const PaxosAddress *)NULL) (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  77: schedule.nodes[2l].attribute.peer_count=0ul (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  77: schedule.nodes[2l].attribute.me=0l (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  77: schedule.nodes[2l].attribute.n_p=0l (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  77: schedule.nodes[2l].attribute.n_a=0l (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  77: schedule.nodes[2l].attribute.v_a.kind=/*enum*/PAXOS_VALUE_NIL (00000000 00000000 00000000 00000000)
+  77: schedule.nodes[2l].attribute.v_a.$pad1=0 (00000000 00000000 00000000 00000000)
+  77: schedule.nodes[2l].attribute.v_a.data={ .text={ .data=((char *)NULL), .length=0ul } } ({ 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 })
+  77: schedule.nodes[2l].attribute.v_a.data.text={ .data=((char *)NULL), .length=0ul } ({ 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 })
+  77: schedule.nodes[2l].attribute.v_a.data.text.data=((char *)NULL) (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  77: schedule.nodes[2l].attribute.v_a.data.text.length=0ul (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  77: schedule.nodes[2l].attribute.v_a.data.integer=0l (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  77: schedule.nodes[2l].attribute.v_a.data.boolean=FALSE (00000000)
+  77: schedule.nodes[2l].attribute.agreed_value.kind=/*enum*/PAXOS_VALUE_NIL (00000000 00000000 00000000 00000000)
+  77: schedule.nodes[2l].attribute.agreed_value.$pad1=0 (00000000 00000000 00000000 00000000)
+  77: schedule.nodes[2l].attribute.agreed_value.data={ .text={ .data=((char *)NULL), .length=0ul } } ({ 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 })
+  77: schedule.nodes[2l].attribute.agreed_value.data.text={ .data=((char *)NULL), .length=0ul } ({ 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 })
+  77: schedule.nodes[2l].attribute.agreed_value.data.text.data=((char *)NULL) (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  77: schedule.nodes[2l].attribute.agreed_value.data.text.length=0ul (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  77: schedule.nodes[2l].attribute.agreed_value.data.integer=0l (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  77: schedule.nodes[2l].attribute.agreed_value.data.boolean=FALSE (00000000)
+  77: schedule.nodes[2l].attribute.proposer.n=0l (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  77: schedule.nodes[2l].attribute.proposer.phase=/*enum*/PAXOS_PHASE_NONE (00000000 00000000 00000000 00000000)
+  77: schedule.nodes[2l].attribute.proposer.$pad2=0 (00000000 00000000 00000000 00000000)
+  77: schedule.nodes[2l].attribute.proposer.n_a_max=0l (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  77: schedule.nodes[2l].attribute.proposer.value.kind=/*enum*/PAXOS_VALUE_NIL (00000000 00000000 00000000 00000000)
+  77: schedule.nodes[2l].attribute.proposer.value.$pad1=0 (00000000 00000000 00000000 00000000)
+  77: schedule.nodes[2l].attribute.proposer.value.data={ .text={ .data=((char *)NULL), .length=0ul } } ({ 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 })
+  77: schedule.nodes[2l].attribute.proposer.value.data.text={ .data=((char *)NULL), .length=0ul } ({ 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 })
+  77: schedule.nodes[2l].attribute.proposer.value.data.text.data=((char *)NULL) (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  77: schedule.nodes[2l].attribute.proposer.value.data.text.length=0ul (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  77: schedule.nodes[2l].attribute.proposer.value.data.integer=0l (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  77: schedule.nodes[2l].attribute.proposer.value.data.boolean=FALSE (00000000)
+  77: schedule.nodes[2l].attribute.proposer.success_count=0l (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  77: schedule.nodes[2l].attribute.proposer.response_count=0l (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  77: schedule.nodes[2l].attribute.proposer.responses=((_Bool *)NULL) (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  77: schedule.nodes[2l].attribute.proposer.responses_count=0ul (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  77: schedule.nodes[2l].attribute.proposer.session_id=0l (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  77: schedule.nodes[2l].attribute.proposer.initial_value.kind=/*enum*/PAXOS_VALUE_NIL (00000000 00000000 00000000 00000000)
+  77: schedule.nodes[2l].attribute.proposer.initial_value.$pad1=0 (00000000 00000000 00000000 00000000)
+  77: schedule.nodes[2l].attribute.proposer.initial_value.data={ .text={ .data=((char *)NULL), .length=0ul } } ({ 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 })
+  77: schedule.nodes[2l].attribute.proposer.initial_value.data.text={ .data=((char *)NULL), .length=0ul } ({ 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 })
+  77: schedule.nodes[2l].attribute.proposer.initial_value.data.text.data=((char *)NULL) (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  77: schedule.nodes[2l].attribute.proposer.initial_value.data.text.length=0ul (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  77: schedule.nodes[2l].attribute.proposer.initial_value.data.integer=0l (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  77: schedule.nodes[2l].attribute.proposer.initial_value.data.boolean=FALSE (00000000)
+  77: schedule.nodes[2l].attribute.timeout=((const PaxosTimeoutTimer *)NULL) (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+
+↳ c1/paxos.c:81 new_responses(3ul)
+
+↳ c1/paxos.c:71 calloc(3ul, 1ul)
+  14: tmp_overflow_result={ .value=3ul, .overflow-*=FALSE } ({ 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000011, 0 })
+  14: tmp_overflow_result.value=3ul (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000011)
+  14: tmp_overflow_result.overflow-*=FALSE (0)
+  14: alloc_size=3ul (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000011)
+  19: return_value___VERIFIER_nondet___CPROVER_bool=TRUE (1)
+  19: should_malloc_fail=TRUE (1)
+  24: goto_symex$$return_value$$calloc=NULL (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  24: __CPROVER_dead_object=(const void *)&alloc_size!0@1 (00000000 00001000 00000000 00000000 00000000 00000000 00000000 00000000)
+↵
+  71: return_value_calloc=NULL (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  71: goto_symex$$return_value$$new_responses=((_Bool *)NULL) (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+↵
+  81: return_value_new_responses=((_Bool *)NULL) (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  81: responses=((_Bool *)NULL) (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  83: goto_symex$$return_value$$paxos_new_server=/*enum*/PAXOS_NO_MEMORY (00000000 00000000 00000000 00000001)
+↵
+  19: return_value_paxos_new_server=/*enum*/PAXOS_NO_MEMORY (00000000 00000000 00000000 00000001)
+  19: status=/*enum*/PAXOS_NO_MEMORY (00000000 00000000 00000000 00000001)
+
+↳ verify/cbmc/sched_small/schedule.c:22 paxos_schedule_free(&schedule!0@1)
+  31: i=0ul (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+
+↳ verify/cbmc/sched_small/schedule.c:32 paxos_server_free(schedule!0@1.nodes)
+
+↳ c1/paxos.c:149 paxos_message_list_free(&schedule!0@1.nodes[0l].response)
+
+↳ c1/paxos.c:143 free(NULL)
+↵
+  144: schedule.nodes[0l].response.items=((PaxosMessage *)NULL) (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  144: schedule.nodes[0l].response.count=0ul (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+↵
+
+↳ c1/paxos.c:150 free((const void *)dynamic_object)
+
+↳ <builtin-library-free>:43 __CPROVER_deallocate((const void *)dynamic_object)
+  6: return_value___VERIFIER_nondet___CPROVER_bool=FALSE (0)
+↵
+↵
+  151: schedule.nodes[0l].response.items=((PaxosMessage *)NULL) (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  151: schedule.nodes[0l].response.count=0ul (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  151: schedule.nodes[0l].attribute.peers=((const PaxosAddress *)NULL) (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  151: schedule.nodes[0l].attribute.peer_count=0ul (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  151: schedule.nodes[0l].attribute.me=0l (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  151: schedule.nodes[0l].attribute.n_p=0l (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  151: schedule.nodes[0l].attribute.n_a=0l (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  151: schedule.nodes[0l].attribute.v_a.kind=/*enum*/PAXOS_VALUE_NIL (00000000 00000000 00000000 00000000)
+  151: schedule.nodes[0l].attribute.v_a.$pad1=0 (00000000 00000000 00000000 00000000)
+  151: schedule.nodes[0l].attribute.v_a.data={ .text={ .data=((char *)NULL), .length=0ul } } ({ 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 })
+  151: schedule.nodes[0l].attribute.v_a.data.text={ .data=((char *)NULL), .length=0ul } ({ 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 })
+  151: schedule.nodes[0l].attribute.v_a.data.text.data=((char *)NULL) (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  151: schedule.nodes[0l].attribute.v_a.data.text.length=0ul (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  151: schedule.nodes[0l].attribute.v_a.data.integer=0l (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  151: schedule.nodes[0l].attribute.v_a.data.boolean=FALSE (00000000)
+  151: schedule.nodes[0l].attribute.agreed_value.kind=/*enum*/PAXOS_VALUE_NIL (00000000 00000000 00000000 00000000)
+  151: schedule.nodes[0l].attribute.agreed_value.$pad1=0 (00000000 00000000 00000000 00000000)
+  151: schedule.nodes[0l].attribute.agreed_value.data={ .text={ .data=((char *)NULL), .length=0ul } } ({ 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 })
+  151: schedule.nodes[0l].attribute.agreed_value.data.text={ .data=((char *)NULL), .length=0ul } ({ 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 })
+  151: schedule.nodes[0l].attribute.agreed_value.data.text.data=((char *)NULL) (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  151: schedule.nodes[0l].attribute.agreed_value.data.text.length=0ul (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  151: schedule.nodes[0l].attribute.agreed_value.data.integer=0l (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  151: schedule.nodes[0l].attribute.agreed_value.data.boolean=FALSE (00000000)
+  151: schedule.nodes[0l].attribute.proposer.n=0l (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  151: schedule.nodes[0l].attribute.proposer.phase=/*enum*/PAXOS_PHASE_NONE (00000000 00000000 00000000 00000000)
+  151: schedule.nodes[0l].attribute.proposer.$pad2=0 (00000000 00000000 00000000 00000000)
+  151: schedule.nodes[0l].attribute.proposer.n_a_max=0l (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  151: schedule.nodes[0l].attribute.proposer.value.kind=/*enum*/PAXOS_VALUE_NIL (00000000 00000000 00000000 00000000)
+  151: schedule.nodes[0l].attribute.proposer.value.$pad1=0 (00000000 00000000 00000000 00000000)
+  151: schedule.nodes[0l].attribute.proposer.value.data={ .text={ .data=((char *)NULL), .length=0ul } } ({ 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 })
+  151: schedule.nodes[0l].attribute.proposer.value.data.text={ .data=((char *)NULL), .length=0ul } ({ 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 })
+  151: schedule.nodes[0l].attribute.proposer.value.data.text.data=((char *)NULL) (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  151: schedule.nodes[0l].attribute.proposer.value.data.text.length=0ul (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  151: schedule.nodes[0l].attribute.proposer.value.data.integer=0l (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  151: schedule.nodes[0l].attribute.proposer.value.data.boolean=FALSE (00000000)
+  151: schedule.nodes[0l].attribute.proposer.success_count=0l (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  151: schedule.nodes[0l].attribute.proposer.response_count=0l (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  151: schedule.nodes[0l].attribute.proposer.responses=((_Bool *)NULL) (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  151: schedule.nodes[0l].attribute.proposer.responses_count=0ul (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  151: schedule.nodes[0l].attribute.proposer.session_id=0l (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  151: schedule.nodes[0l].attribute.proposer.initial_value.kind=/*enum*/PAXOS_VALUE_NIL (00000000 00000000 00000000 00000000)
+  151: schedule.nodes[0l].attribute.proposer.initial_value.$pad1=0 (00000000 00000000 00000000 00000000)
+  151: schedule.nodes[0l].attribute.proposer.initial_value.data={ .text={ .data=((char *)NULL), .length=0ul } } ({ 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 })
+  151: schedule.nodes[0l].attribute.proposer.initial_value.data.text={ .data=((char *)NULL), .length=0ul } ({ 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 })
+  151: schedule.nodes[0l].attribute.proposer.initial_value.data.text.data=((char *)NULL) (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  151: schedule.nodes[0l].attribute.proposer.initial_value.data.text.length=0ul (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  151: schedule.nodes[0l].attribute.proposer.initial_value.data.integer=0l (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  151: schedule.nodes[0l].attribute.proposer.initial_value.data.boolean=FALSE (00000000)
+  151: schedule.nodes[0l].attribute.timeout=((const PaxosTimeoutTimer *)NULL) (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+↵
+  31: i=1ul (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000001)
+
+↳ verify/cbmc/sched_small/schedule.c:32 paxos_server_free(schedule!0@1.nodes + 1l)
+
+↳ c1/paxos.c:149 paxos_message_list_free(&schedule!0@1.nodes[1l].response)
+
+↳ c1/paxos.c:143 free(NULL)
+↵
+  144: schedule.nodes[1l].response.items=((PaxosMessage *)NULL) (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  144: schedule.nodes[1l].response.count=0ul (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+↵
+
+↳ c1/paxos.c:150 free((const void *)dynamic_object$0)
+
+↳ <builtin-library-free>:43 __CPROVER_deallocate((const void *)dynamic_object$0)
+  6: return_value___VERIFIER_nondet___CPROVER_bool=FALSE (0)
+↵
+  47: __CPROVER_memory_leak=NULL (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+↵
+  151: schedule.nodes[1l].response.items=((PaxosMessage *)NULL) (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  151: schedule.nodes[1l].response.count=0ul (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  151: schedule.nodes[1l].attribute.peers=((const PaxosAddress *)NULL) (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  151: schedule.nodes[1l].attribute.peer_count=0ul (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  151: schedule.nodes[1l].attribute.me=0l (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  151: schedule.nodes[1l].attribute.n_p=0l (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  151: schedule.nodes[1l].attribute.n_a=0l (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  151: schedule.nodes[1l].attribute.v_a.kind=/*enum*/PAXOS_VALUE_NIL (00000000 00000000 00000000 00000000)
+  151: schedule.nodes[1l].attribute.v_a.$pad1=0 (00000000 00000000 00000000 00000000)
+  151: schedule.nodes[1l].attribute.v_a.data={ .text={ .data=((char *)NULL), .length=0ul } } ({ 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 })
+  151: schedule.nodes[1l].attribute.v_a.data.text={ .data=((char *)NULL), .length=0ul } ({ 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 })
+  151: schedule.nodes[1l].attribute.v_a.data.text.data=((char *)NULL) (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  151: schedule.nodes[1l].attribute.v_a.data.text.length=0ul (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  151: schedule.nodes[1l].attribute.v_a.data.integer=0l (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  151: schedule.nodes[1l].attribute.v_a.data.boolean=FALSE (00000000)
+  151: schedule.nodes[1l].attribute.agreed_value.kind=/*enum*/PAXOS_VALUE_NIL (00000000 00000000 00000000 00000000)
+  151: schedule.nodes[1l].attribute.agreed_value.$pad1=0 (00000000 00000000 00000000 00000000)
+  151: schedule.nodes[1l].attribute.agreed_value.data={ .text={ .data=((char *)NULL), .length=0ul } } ({ 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 })
+  151: schedule.nodes[1l].attribute.agreed_value.data.text={ .data=((char *)NULL), .length=0ul } ({ 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 })
+  151: schedule.nodes[1l].attribute.agreed_value.data.text.data=((char *)NULL) (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  151: schedule.nodes[1l].attribute.agreed_value.data.text.length=0ul (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  151: schedule.nodes[1l].attribute.agreed_value.data.integer=0l (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  151: schedule.nodes[1l].attribute.agreed_value.data.boolean=FALSE (00000000)
+  151: schedule.nodes[1l].attribute.proposer.n=0l (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  151: schedule.nodes[1l].attribute.proposer.phase=/*enum*/PAXOS_PHASE_NONE (00000000 00000000 00000000 00000000)
+  151: schedule.nodes[1l].attribute.proposer.$pad2=0 (00000000 00000000 00000000 00000000)
+  151: schedule.nodes[1l].attribute.proposer.n_a_max=0l (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  151: schedule.nodes[1l].attribute.proposer.value.kind=/*enum*/PAXOS_VALUE_NIL (00000000 00000000 00000000 00000000)
+  151: schedule.nodes[1l].attribute.proposer.value.$pad1=0 (00000000 00000000 00000000 00000000)
+  151: schedule.nodes[1l].attribute.proposer.value.data={ .text={ .data=((char *)NULL), .length=0ul } } ({ 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 })
+  151: schedule.nodes[1l].attribute.proposer.value.data.text={ .data=((char *)NULL), .length=0ul } ({ 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 })
+  151: schedule.nodes[1l].attribute.proposer.value.data.text.data=((char *)NULL) (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  151: schedule.nodes[1l].attribute.proposer.value.data.text.length=0ul (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  151: schedule.nodes[1l].attribute.proposer.value.data.integer=0l (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  151: schedule.nodes[1l].attribute.proposer.value.data.boolean=FALSE (00000000)
+  151: schedule.nodes[1l].attribute.proposer.success_count=0l (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  151: schedule.nodes[1l].attribute.proposer.response_count=0l (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  151: schedule.nodes[1l].attribute.proposer.responses=((_Bool *)NULL) (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  151: schedule.nodes[1l].attribute.proposer.responses_count=0ul (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  151: schedule.nodes[1l].attribute.proposer.session_id=0l (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  151: schedule.nodes[1l].attribute.proposer.initial_value.kind=/*enum*/PAXOS_VALUE_NIL (00000000 00000000 00000000 00000000)
+  151: schedule.nodes[1l].attribute.proposer.initial_value.$pad1=0 (00000000 00000000 00000000 00000000)
+  151: schedule.nodes[1l].attribute.proposer.initial_value.data={ .text={ .data=((char *)NULL), .length=0ul } } ({ 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 })
+  151: schedule.nodes[1l].attribute.proposer.initial_value.data.text={ .data=((char *)NULL), .length=0ul } ({ 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 })
+  151: schedule.nodes[1l].attribute.proposer.initial_value.data.text.data=((char *)NULL) (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  151: schedule.nodes[1l].attribute.proposer.initial_value.data.text.length=0ul (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  151: schedule.nodes[1l].attribute.proposer.initial_value.data.integer=0l (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  151: schedule.nodes[1l].attribute.proposer.initial_value.data.boolean=FALSE (00000000)
+  151: schedule.nodes[1l].attribute.timeout=((const PaxosTimeoutTimer *)NULL) (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+↵
+  31: i=2ul (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000010)
+
+↳ verify/cbmc/sched_small/schedule.c:32 paxos_server_free(schedule!0@1.nodes + 2l)
+
+↳ c1/paxos.c:149 paxos_message_list_free(&schedule!0@1.nodes[2l].response)
+
+↳ c1/paxos.c:143 free(NULL)
+↵
+  144: schedule.nodes[2l].response.items=((PaxosMessage *)NULL) (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  144: schedule.nodes[2l].response.count=0ul (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+↵
+
+↳ c1/paxos.c:150 free(NULL)
+↵
+  151: schedule.nodes[2l].response.items=((PaxosMessage *)NULL) (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  151: schedule.nodes[2l].response.count=0ul (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  151: schedule.nodes[2l].attribute.peers=((const PaxosAddress *)NULL) (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  151: schedule.nodes[2l].attribute.peer_count=0ul (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  151: schedule.nodes[2l].attribute.me=0l (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  151: schedule.nodes[2l].attribute.n_p=0l (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  151: schedule.nodes[2l].attribute.n_a=0l (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  151: schedule.nodes[2l].attribute.v_a.kind=/*enum*/PAXOS_VALUE_NIL (00000000 00000000 00000000 00000000)
+  151: schedule.nodes[2l].attribute.v_a.$pad1=0 (00000000 00000000 00000000 00000000)
+  151: schedule.nodes[2l].attribute.v_a.data={ .text={ .data=((char *)NULL), .length=0ul } } ({ 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 })
+  151: schedule.nodes[2l].attribute.v_a.data.text={ .data=((char *)NULL), .length=0ul } ({ 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 })
+  151: schedule.nodes[2l].attribute.v_a.data.text.data=((char *)NULL) (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  151: schedule.nodes[2l].attribute.v_a.data.text.length=0ul (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  151: schedule.nodes[2l].attribute.v_a.data.integer=0l (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  151: schedule.nodes[2l].attribute.v_a.data.boolean=FALSE (00000000)
+  151: schedule.nodes[2l].attribute.agreed_value.kind=/*enum*/PAXOS_VALUE_NIL (00000000 00000000 00000000 00000000)
+  151: schedule.nodes[2l].attribute.agreed_value.$pad1=0 (00000000 00000000 00000000 00000000)
+  151: schedule.nodes[2l].attribute.agreed_value.data={ .text={ .data=((char *)NULL), .length=0ul } } ({ 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 })
+  151: schedule.nodes[2l].attribute.agreed_value.data.text={ .data=((char *)NULL), .length=0ul } ({ 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 })
+  151: schedule.nodes[2l].attribute.agreed_value.data.text.data=((char *)NULL) (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  151: schedule.nodes[2l].attribute.agreed_value.data.text.length=0ul (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  151: schedule.nodes[2l].attribute.agreed_value.data.integer=0l (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  151: schedule.nodes[2l].attribute.agreed_value.data.boolean=FALSE (00000000)
+  151: schedule.nodes[2l].attribute.proposer.n=0l (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  151: schedule.nodes[2l].attribute.proposer.phase=/*enum*/PAXOS_PHASE_NONE (00000000 00000000 00000000 00000000)
+  151: schedule.nodes[2l].attribute.proposer.$pad2=0 (00000000 00000000 00000000 00000000)
+  151: schedule.nodes[2l].attribute.proposer.n_a_max=0l (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  151: schedule.nodes[2l].attribute.proposer.value.kind=/*enum*/PAXOS_VALUE_NIL (00000000 00000000 00000000 00000000)
+  151: schedule.nodes[2l].attribute.proposer.value.$pad1=0 (00000000 00000000 00000000 00000000)
+  151: schedule.nodes[2l].attribute.proposer.value.data={ .text={ .data=((char *)NULL), .length=0ul } } ({ 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 })
+  151: schedule.nodes[2l].attribute.proposer.value.data.text={ .data=((char *)NULL), .length=0ul } ({ 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 })
+  151: schedule.nodes[2l].attribute.proposer.value.data.text.data=((char *)NULL) (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  151: schedule.nodes[2l].attribute.proposer.value.data.text.length=0ul (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  151: schedule.nodes[2l].attribute.proposer.value.data.integer=0l (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  151: schedule.nodes[2l].attribute.proposer.value.data.boolean=FALSE (00000000)
+  151: schedule.nodes[2l].attribute.proposer.success_count=0l (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  151: schedule.nodes[2l].attribute.proposer.response_count=0l (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  151: schedule.nodes[2l].attribute.proposer.responses=((_Bool *)NULL) (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  151: schedule.nodes[2l].attribute.proposer.responses_count=0ul (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  151: schedule.nodes[2l].attribute.proposer.session_id=0l (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  151: schedule.nodes[2l].attribute.proposer.initial_value.kind=/*enum*/PAXOS_VALUE_NIL (00000000 00000000 00000000 00000000)
+  151: schedule.nodes[2l].attribute.proposer.initial_value.$pad1=0 (00000000 00000000 00000000 00000000)
+  151: schedule.nodes[2l].attribute.proposer.initial_value.data={ .text={ .data=((char *)NULL), .length=0ul } } ({ 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 })
+  151: schedule.nodes[2l].attribute.proposer.initial_value.data.text={ .data=((char *)NULL), .length=0ul } ({ 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000, 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 })
+  151: schedule.nodes[2l].attribute.proposer.initial_value.data.text.data=((char *)NULL) (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  151: schedule.nodes[2l].attribute.proposer.initial_value.data.text.length=0ul (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  151: schedule.nodes[2l].attribute.proposer.initial_value.data.integer=0l (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  151: schedule.nodes[2l].attribute.proposer.initial_value.data.boolean=FALSE (00000000)
+  151: schedule.nodes[2l].attribute.timeout=((const PaxosTimeoutTimer *)NULL) (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+↵
+  31: i=3ul (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000011)
+  34: schedule.pending_count=0ul (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+  35: schedule.steps=0ul (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+↵
+  23: goto_symex$$return_value$$paxos_schedule_init=/*enum*/PAXOS_NO_MEMORY (00000000 00000000 00000000 00000001)
+↵
+  169: return_value_paxos_schedule_init=/*enum*/PAXOS_NO_MEMORY (00000000 00000000 00000000 00000001)
+  169: status=/*enum*/PAXOS_NO_MEMORY (00000000 00000000 00000000 00000001)
+  179: check_ok=FALSE (00000000)
+
+Violated property:
+  file verify/cbmc/r22_schedule.c function main line 179 thread 0
+  R22 init returns PAXOS_OK
+  check_ok != FALSE
+
+
+
+** 1 of 4 failed (2 iterations)
+VERIFICATION FAILED

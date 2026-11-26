@@ -1,0 +1,35 @@
+**** WARNING: Use --unwinding-assertions to obtain sound verification results
+CBMC version 6.11.0 (cbmc-6.11.0) 64-bit arm64 macos
+Type-checking paxos
+Type-checking r25_propose
+Generating GOTO Program
+Adding CPROVER library (arm64)
+Removal of function pointers and virtual functions
+Removing unused functions
+Generic Property Instrumentation
+Rewriting existing assertions as assumptions
+Ignoring block 9 location 1228 paxos_server_copy (missing source location)
+Ignoring block 10 location 1241 paxos_server_copy (missing source location)
+Starting Bounded Model Checking
+Passing problem to propositional reduction
+converting SSA
+Running propositional reduction
+SAT checker: instance is SATISFIABLE
+Running propositional reduction
+SAT checker: instance is SATISFIABLE
+Running propositional reduction
+SAT checker: instance is SATISFIABLE
+Running propositional reduction
+SAT checker: instance is SATISFIABLE
+
+** coverage results:
+[main.coverage.1] file verify/cbmc/r25_propose.c line 116 function main condition '(signed int)status == 0 && !(timer_set != FALSE)': SATISFIED
+[main.coverage.2] file verify/cbmc/r25_propose.c line 117 function main condition '(signed int)status == 0 && timer_set != FALSE && !(has_value != FALSE)': SATISFIED
+[main.coverage.3] file verify/cbmc/r25_propose.c line 118 function main condition '(signed int)status == 0 && timer_set != FALSE && has_value != FALSE': SATISFIED
+[main.coverage.4] file verify/cbmc/r25_propose.c line 119 function main condition '(signed int)status == 1': SATISFIED
+[main.coverage.5] file verify/cbmc/r25_propose.c line 120 function main condition '(signed int)status == 0 && timer_set != FALSE && has_value != FALSE && pre.attr.n_p == 9223372036854775807ll': SATISFIED
+[main.coverage.6] file verify/cbmc/r25_propose.c line 122 function main condition '(signed int)status == 0 && timer_set != FALSE && has_value != FALSE && (signed int)pre.attr.agreed_value.kind != 0': SATISFIED
+[main.coverage.7] file verify/cbmc/r25_propose.c line 124 function main condition '1 != 0': SATISFIED
+
+** 7 of 7 covered (100.0%)
+run_capped: finished wall=1.8s peak_rss=0.12GB cap=4GB limit=300s

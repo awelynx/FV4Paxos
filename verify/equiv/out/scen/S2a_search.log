@@ -1,0 +1,4 @@
+EQUIV_SCN name=S2a mode=full finished=true states=152462 edges=796736 expanded=152462 frontier=0 max_depth=23 max_pending=8 terminal=4 deliveries=775722 duplicates=0 drops=0 timer_events=2 two_successor_handler_events=21012 distinct_local=1484 local_two_successors=52 local_TIMER=2 local_PRQ=302 local_PRS=896 local_ARQ=108 local_ARS=96 local_DRQ=80 node_states=204 messages=78 seconds=12.6 maxrss_mb=523
+EQUIV_EQ_GO nodes=204 node_pairs=41616 node_pairs_equal=272 messages=78 message_pairs=6084 message_pairs_equal=78
+PASS
+coverage: 50.4% of statements in ./pkg/paxos

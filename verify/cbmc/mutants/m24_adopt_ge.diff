@@ -1,0 +1,12 @@
+--- c1/paxos.c
++++ verify/cbmc/mutants/m24_adopt_ge.c
+@@ -448,7 +448,8 @@
+     proposer->responses[from] = true;
+     if (preparing && message->data.propose_response.ok) {
+         proposer->success_count = next_int(proposer->success_count);
+-        if (message->data.propose_response.n_a > proposer->n_a_max) {
++        /* MUTANT m24_adopt_ge: the value is adopted also when n_a == n_a_max. */
++        if (message->data.propose_response.n_a >= proposer->n_a_max) {
+             proposer->n_a_max = message->data.propose_response.n_a;
+             proposer->value = message->data.propose_response.v_a;
+         }
