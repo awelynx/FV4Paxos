@@ -1,0 +1,78 @@
+In file included from part_b/static/c0_snapshot.c:1:
+part_b/static/../../c0/paxos.c:108:9: warning: Call to function 'memcpy' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memcpy_s' in case of C11 [security.insecureAPI.DeprecatedOrUnsafeBufferHandling]
+  108 |         memcpy(responses, copy.proposer.responses, original_count * sizeof(*responses));
+      |         ^~~~~~
+part_b/static/../../c0/paxos.c:108:9: note: Call to function 'memcpy' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memcpy_s' in case of C11
+  108 |         memcpy(responses, copy.proposer.responses, original_count * sizeof(*responses));
+      |         ^~~~~~
+part_b/static/../../c0/paxos.c:134:9: warning: Call to function 'memcpy' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memcpy_s' in case of C11 [security.insecureAPI.DeprecatedOrUnsafeBufferHandling]
+  134 |         memcpy(items, response->items, count * sizeof(*items));
+      |         ^~~~~~
+part_b/static/../../c0/paxos.c:134:9: note: Call to function 'memcpy' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memcpy_s' in case of C11
+  134 |         memcpy(items, response->items, count * sizeof(*items));
+      |         ^~~~~~
+part_b/static/../../c0/paxos.c:385:5: warning: Call to function 'memset' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memset_s' in case of C11 [security.insecureAPI.DeprecatedOrUnsafeBufferHandling]
+  385 |     memset(proposer->responses, 0, proposer->responses_count * sizeof(*proposer->responses));
+      |     ^~~~~~
+part_b/static/../../c0/paxos.c:385:5: note: Call to function 'memset' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memset_s' in case of C11
+  385 |     memset(proposer->responses, 0, proposer->responses_count * sizeof(*proposer->responses));
+      |     ^~~~~~
+part_b/static/c0_snapshot.c:22:12: warning: Use of memory after it is released [unix.Malloc]
+   22 |     return snapshot.proposer.responses[0] ? 0 : 1;
+      |            ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+part_b/static/c0_snapshot.c:9:5: note: Taking false branch
+    9 |     if (paxos_new_server(&server, peers, 3, 0,
+      |     ^
+part_b/static/c0_snapshot.c:13:9: note: Calling 'paxos_start_propose'
+   13 |     if (paxos_start_propose(&server) != PAXOS_OK) {
+      |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+part_b/static/../../c0/paxos.c:222:33: note: Field 'kind' is not equal to PAXOS_VALUE_NIL
+  222 |     if (proposer->initial_value.kind == PAXOS_VALUE_NIL) {
+      |                                 ^
+part_b/static/../../c0/paxos.c:222:5: note: Taking false branch
+  222 |     if (proposer->initial_value.kind == PAXOS_VALUE_NIL) {
+      |     ^
+part_b/static/../../c0/paxos.c:227:23: note: Calling 'new_responses'
+  227 |     bool *responses = new_responses(server->attribute.peer_count);
+      |                       ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+part_b/static/../../c0/paxos.c:71:19: note: 'count' is not equal to 0
+   71 |     return calloc(count == 0 ? 1 : count, sizeof(bool));
+      |                   ^~~~~
+part_b/static/../../c0/paxos.c:71:19: note: '?' condition is false
+part_b/static/../../c0/paxos.c:71:12: note: Memory is allocated
+   71 |     return calloc(count == 0 ? 1 : count, sizeof(bool));
+      |            ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+part_b/static/../../c0/paxos.c:227:23: note: Returned allocated memory
+  227 |     bool *responses = new_responses(server->attribute.peer_count);
+      |                       ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+part_b/static/../../c0/paxos.c:228:9: note: Assuming 'responses' is not equal to NULL
+  228 |     if (responses == NULL) {
+      |         ^~~~~~~~~~~~~~~~~
+part_b/static/../../c0/paxos.c:228:5: note: Taking false branch
+  228 |     if (responses == NULL) {
+      |     ^
+part_b/static/../../c0/paxos.c:237:9: note: 'status' is not equal to PAXOS_NO_MEMORY
+  237 |     if (status == PAXOS_NO_MEMORY) {
+      |         ^~~~~~
+part_b/static/../../c0/paxos.c:237:5: note: Taking false branch
+  237 |     if (status == PAXOS_NO_MEMORY) {
+      |     ^
+part_b/static/c0_snapshot.c:13:9: note: Returned allocated memory
+   13 |     if (paxos_start_propose(&server) != PAXOS_OK) {
+      |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+part_b/static/c0_snapshot.c:13:5: note: Taking false branch
+   13 |     if (paxos_start_propose(&server) != PAXOS_OK) {
+      |     ^
+part_b/static/c0_snapshot.c:19:5: note: Calling 'paxos_server_free'
+   19 |     paxos_server_free(&server);
+      |     ^~~~~~~~~~~~~~~~~~~~~~~~~~
+part_b/static/../../c0/paxos.c:150:5: note: Memory is released
+  150 |     free(server->attribute.proposer.responses);
+      |     ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+part_b/static/c0_snapshot.c:19:5: note: Returning; memory was released
+   19 |     paxos_server_free(&server);
+      |     ^~~~~~~~~~~~~~~~~~~~~~~~~~
+part_b/static/c0_snapshot.c:22:12: note: Use of memory after it is released
+   22 |     return snapshot.proposer.responses[0] ? 0 : 1;
+      |            ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+4 warnings generated.

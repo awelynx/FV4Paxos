@@ -1,6 +1,26 @@
-# Paxos Go-to-C: Part C (verification and evaluation)
+# Paxos Go-to-C: Part B (static analysis and bounded model checking)
 
-This is Yuxuan Lin's experiment branch, `yuxuan/part-c-verify`. It is cut from Yian Fan's Part A handoff (`yian/part-a-handoff`, `06596fb`) and adds one directory, [`verify/`](verify/README.md). The Part A files are unchanged.
+This is Shurong Zhang's Part B branch, `shurong/part-b-analysis`. It is cut
+from `yuxuan/part-c-verify`, which already contains the complete Part A handoff.
+The Part B entry point is [`part_b/README.md`](part_b/README.md). It adds a
+reproducible Clang Static Analyzer comparison, a Windows resource-capped CBMC
+runner, a formal property catalogue, and recorded results. The inherited
+`c0/`, `c1/`, `fuzzing/`, `tests/`, `results/`, and `verify/` trees are not
+modified.
+
+## Part B: `part_b/`
+
+| Path | Purpose |
+| --- | --- |
+| `part_b/run_static.ps1` | Analyze C0, C1, the snapshot ownership probes, and selected mutants |
+| `part_b/run_cbmc.ps1` | Run smoke tests, handler contracts, mutants, bounded schedules, and decision replays |
+| `part_b/static/` | Single-translation-unit ownership probes for the C0/C1 snapshot API |
+| `part_b/PROPERTIES.md` | Agreement, validity, stability, ballot/quorum, memory-safety properties, assumptions, and bounds |
+| `part_b/results/` | Raw analyzer/CBMC logs and machine-readable summaries |
+
+## Inherited Part C workspace
+
+Yuxuan Lin's experiment branch, `yuxuan/part-c-verify`, is based on Yian Fan's Part A handoff (`yian/part-a-handoff`, `06596fb`) and provides [`verify/`](verify/README.md).
 
 ## Part C: `verify/`
 
